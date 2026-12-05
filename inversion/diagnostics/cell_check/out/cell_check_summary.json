@@ -1,0 +1,213 @@
+{
+ "inputs": {
+  "eval": [
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/common/cache/test_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5",
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/data/alex_mp_20/test.parquet",
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/pipeline_results_paper_k50_final_search/recon_strat_n50_recovered/N*/records.jsonl"
+  ],
+  "heldout": [
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/common/cache/test_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5",
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/data/alex_mp_20/test.parquet",
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/heldout/results_search/*/records.jsonl"
+  ],
+  "t3": [
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/t3_generated/data/t3_cache.h5",
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/t3_generated/data/t3_gt.parquet",
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/t3_generated/results_search/*/records.jsonl"
+  ],
+  "val": [
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/common/cache/val_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5",
+   "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/data/alex_mp_20/val.parquet",
+   "None"
+  ]
+ },
+ "tolerances": [
+  0.01,
+  0.1
+ ],
+ "sets": {
+  "eval": {
+   "rows": 950,
+   "sg_1_2": 35,
+   "no_recovered_cell": 20,
+   "evaluated": 896,
+   "recovered_cell_correct": 888,
+   "accepted_0.01": 804,
+   "accepted_0.01_correct_l0.02": 804,
+   "accepted_0.01_wrong_l0.02": 0,
+   "accepted_0.01_correct_l0.05": 804,
+   "accepted_0.01_wrong_l0.05": 0,
+   "rejected_0.01_but_recovered_correct": 84,
+   "accepted_0.1": 789,
+   "accepted_0.1_correct_l0.02": 787,
+   "accepted_0.1_wrong_l0.02": 2,
+   "accepted_0.1_correct_l0.05": 787,
+   "accepted_0.1_wrong_l0.05": 2,
+   "rejected_0.1_but_recovered_correct": 99,
+   "newly_accepted": 19,
+   "newly_accepted_correct_l0.02": 17,
+   "newly_accepted_wrong_l0.02": 2,
+   "newly_rejected": 34,
+   "newly_rejected_recovered_correct": 34,
+   "either_accepted": 823,
+   "either_accepted_correct_l0.02": 821,
+   "either_accepted_wrong_l0.02": 2,
+   "either_rejected_but_recovered_correct": 65,
+   "either_added_vs_0.01": 19,
+   "either_added_correct_l0.02": 17,
+   "either_added_wrong_l0.02": 2,
+   "prim_n_mismatch": 0,
+   "decoder_category_of_newly_accepted": {
+    "success": 11,
+    "coords": 3,
+    "timeout": 3,
+    "stopped": 1,
+    "nsg": 1
+   },
+   "decoder_category_of_newly_rejected": {
+    "success": 20,
+    "timeout": 6,
+    "enum": 3,
+    "select": 3,
+    "coords": 2
+   }
+  },
+  "heldout": {
+   "rows": 504,
+   "sg_1_2": 32,
+   "no_recovered_cell": 0,
+   "evaluated": 472,
+   "recovered_cell_correct": 456,
+   "accepted_0.01": 397,
+   "accepted_0.01_correct_l0.02": 394,
+   "accepted_0.01_wrong_l0.02": 3,
+   "accepted_0.01_correct_l0.05": 394,
+   "accepted_0.01_wrong_l0.05": 3,
+   "rejected_0.01_but_recovered_correct": 61,
+   "accepted_0.1": 379,
+   "accepted_0.1_correct_l0.02": 376,
+   "accepted_0.1_wrong_l0.02": 3,
+   "accepted_0.1_correct_l0.05": 376,
+   "accepted_0.1_wrong_l0.05": 3,
+   "rejected_0.1_but_recovered_correct": 79,
+   "newly_accepted": 19,
+   "newly_accepted_correct_l0.02": 19,
+   "newly_accepted_wrong_l0.02": 0,
+   "newly_rejected": 37,
+   "newly_rejected_recovered_correct": 37,
+   "either_accepted": 416,
+   "either_accepted_correct_l0.02": 413,
+   "either_accepted_wrong_l0.02": 3,
+   "either_rejected_but_recovered_correct": 42,
+   "either_added_vs_0.01": 19,
+   "either_added_correct_l0.02": 19,
+   "either_added_wrong_l0.02": 0,
+   "prim_n_mismatch": 0,
+   "decoder_category_of_newly_accepted": {
+    "success": 7,
+    "nsg": 5,
+    "rank": 4,
+    "enum": 2,
+    "stopped": 1
+   },
+   "decoder_category_of_newly_rejected": {
+    "success": 10,
+    "nsg": 9,
+    "enum": 7,
+    "timeout": 7,
+    "rank": 3,
+    "select": 1
+   }
+  },
+  "t3": {
+   "rows": 450,
+   "sg_1_2": 122,
+   "no_recovered_cell": 34,
+   "evaluated": 296,
+   "recovered_cell_correct": 294,
+   "accepted_0.01": 101,
+   "accepted_0.01_correct_l0.02": 97,
+   "accepted_0.01_wrong_l0.02": 4,
+   "accepted_0.01_correct_l0.05": 97,
+   "accepted_0.01_wrong_l0.05": 4,
+   "rejected_0.01_but_recovered_correct": 193,
+   "accepted_0.1": 207,
+   "accepted_0.1_correct_l0.02": 204,
+   "accepted_0.1_wrong_l0.02": 3,
+   "accepted_0.1_correct_l0.05": 204,
+   "accepted_0.1_wrong_l0.05": 3,
+   "rejected_0.1_but_recovered_correct": 88,
+   "newly_accepted": 141,
+   "newly_accepted_correct_l0.02": 139,
+   "newly_accepted_wrong_l0.02": 2,
+   "newly_rejected": 35,
+   "newly_rejected_recovered_correct": 35,
+   "either_accepted": 242,
+   "either_accepted_correct_l0.02": 236,
+   "either_accepted_wrong_l0.02": 6,
+   "either_rejected_but_recovered_correct": 53,
+   "either_added_vs_0.01": 141,
+   "either_added_correct_l0.02": 139,
+   "either_added_wrong_l0.02": 2,
+   "prim_n_mismatch": 0,
+   "decoder_category_of_newly_accepted": {
+    "success": 74,
+    "stopped": 20,
+    "nsg": 14,
+    "rank": 9,
+    "timeout": 9,
+    "enum": 7,
+    "coords": 4,
+    "select": 4
+   },
+   "decoder_category_of_newly_rejected": {
+    "nsg": 7,
+    "success": 6,
+    "timeout": 6,
+    "stopped": 5,
+    "enum": 5,
+    "select": 3,
+    "rank": 2,
+    "coords": 1
+   }
+  },
+  "val": {
+   "rows": 67509,
+   "sg_1_2": 1383,
+   "no_recovered_cell": 1562,
+   "evaluated": 64585,
+   "recovered_cell_correct": 63694,
+   "accepted_0.01": 59131,
+   "accepted_0.01_correct_l0.02": 58994,
+   "accepted_0.01_wrong_l0.02": 137,
+   "accepted_0.01_correct_l0.05": 59002,
+   "accepted_0.01_wrong_l0.05": 129,
+   "rejected_0.01_but_recovered_correct": 4663,
+   "accepted_0.1": 57026,
+   "accepted_0.1_correct_l0.02": 56857,
+   "accepted_0.1_wrong_l0.02": 169,
+   "accepted_0.1_correct_l0.05": 56865,
+   "accepted_0.1_wrong_l0.05": 161,
+   "rejected_0.1_but_recovered_correct": 6788,
+   "newly_accepted": 1388,
+   "newly_accepted_correct_l0.02": 1319,
+   "newly_accepted_wrong_l0.02": 69,
+   "newly_rejected": 3493,
+   "newly_rejected_recovered_correct": 3492,
+   "either_accepted": 60519,
+   "either_accepted_correct_l0.02": 60313,
+   "either_accepted_wrong_l0.02": 206,
+   "either_rejected_but_recovered_correct": 3296,
+   "either_added_vs_0.01": 1388,
+   "either_added_correct_l0.02": 1319,
+   "either_added_wrong_l0.02": 69,
+   "prim_n_mismatch": 0,
+   "decoder_category_of_newly_accepted": {
+    "n/a": 1388
+   },
+   "decoder_category_of_newly_rejected": {
+    "n/a": 3493
+   }
+  }
+ }
+}

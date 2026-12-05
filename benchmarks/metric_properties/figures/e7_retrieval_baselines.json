@@ -1,0 +1,202 @@
+{
+ "experiment": "E7_T3_retrieval_baselines",
+ "config": {
+  "parquet_dir": "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/data/alex_mp_20",
+  "splits": [
+   "train",
+   "val",
+   "test"
+  ],
+  "k": 100,
+  "k_lat": 100,
+  "seed": 17,
+  "t3_db": 100000,
+  "t3_queries": 300,
+  "levels": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.005,
+    0.01
+   ],
+   [
+    0.01,
+    0.02
+   ],
+   [
+    0.02,
+    0.05
+   ]
+  ],
+  "coulomb_n_atoms_max": 200,
+  "metrics": {
+   "R": "mean per-block L_inf over 4 R blocks",
+   "amd_shape": "mean L_inf over geo_shape + lat_shape blocks",
+   "amd_eucl": "Euclidean on geometric AMD rep (k=100)",
+   "xrd": "L_inf on 40-dim dhkl signature",
+   "coulomb": "Euclidean on Coulomb eigenspectrum (n_atoms_max=200)"
+  }
+ },
+ "db_size": 100000,
+ "per_level": {
+  "0.0|0.0": {
+   "sigma_lat": 0.0,
+   "sigma_pos": 0.0,
+   "R": {
+    "n_queries": 300,
+    "MRR": 1.0,
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 1.0
+   },
+   "amd_shape": {
+    "n_queries": 300,
+    "MRR": 1.0,
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 1.0
+   },
+   "amd_eucl": {
+    "n_queries": 300,
+    "MRR": 1.0,
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 1.0
+   },
+   "xrd": {
+    "n_queries": 300,
+    "MRR": 1.0,
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 1.0
+   },
+   "coulomb": {
+    "n_queries": 300,
+    "MRR": 1.0,
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 1.0
+   }
+  },
+  "0.005|0.01": {
+   "sigma_lat": 0.005,
+   "sigma_pos": 0.01,
+   "R": {
+    "n_queries": 300,
+    "MRR": 0.8878145645027015,
+    "top1": 0.85,
+    "top10": 0.9533333333333334,
+    "median_rank": 1.0
+   },
+   "amd_shape": {
+    "n_queries": 300,
+    "MRR": 0.8300895571391732,
+    "top1": 0.7733333333333333,
+    "top10": 0.9433333333333334,
+    "median_rank": 1.0
+   },
+   "amd_eucl": {
+    "n_queries": 300,
+    "MRR": 0.9405887948095029,
+    "top1": 0.9266666666666666,
+    "top10": 0.96,
+    "median_rank": 1.0
+   },
+   "xrd": {
+    "n_queries": 300,
+    "MRR": 0.19099161716737717,
+    "top1": 0.15333333333333332,
+    "top10": 0.27,
+    "median_rank": 21593.5
+   },
+   "coulomb": {
+    "n_queries": 300,
+    "MRR": 1.0,
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 1.0
+   }
+  },
+  "0.01|0.02": {
+   "sigma_lat": 0.01,
+   "sigma_pos": 0.02,
+   "R": {
+    "n_queries": 300,
+    "MRR": 0.7385077764095549,
+    "top1": 0.6533333333333333,
+    "top10": 0.89,
+    "median_rank": 1.0
+   },
+   "amd_shape": {
+    "n_queries": 300,
+    "MRR": 0.7240916517214441,
+    "top1": 0.6466666666666666,
+    "top10": 0.87,
+    "median_rank": 1.0
+   },
+   "amd_eucl": {
+    "n_queries": 300,
+    "MRR": 0.862837439795195,
+    "top1": 0.83,
+    "top10": 0.9166666666666666,
+    "median_rank": 1.0
+   },
+   "xrd": {
+    "n_queries": 300,
+    "MRR": 0.14883952222056093,
+    "top1": 0.11333333333333333,
+    "top10": 0.22333333333333333,
+    "median_rank": 21396.0
+   },
+   "coulomb": {
+    "n_queries": 300,
+    "MRR": 1.0,
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 1.0
+   }
+  },
+  "0.02|0.05": {
+   "sigma_lat": 0.02,
+   "sigma_pos": 0.05,
+   "R": {
+    "n_queries": 300,
+    "MRR": 0.5368468980668308,
+    "top1": 0.43333333333333335,
+    "top10": 0.7266666666666667,
+    "median_rank": 2.0
+   },
+   "amd_shape": {
+    "n_queries": 300,
+    "MRR": 0.5248025767936755,
+    "top1": 0.43,
+    "top10": 0.7,
+    "median_rank": 2.0
+   },
+   "amd_eucl": {
+    "n_queries": 300,
+    "MRR": 0.6747954419165761,
+    "top1": 0.5866666666666667,
+    "top10": 0.82,
+    "median_rank": 1.0
+   },
+   "xrd": {
+    "n_queries": 300,
+    "MRR": 0.11800383296181745,
+    "top1": 0.09,
+    "top10": 0.16,
+    "median_rank": 21476.0
+   },
+   "coulomb": {
+    "n_queries": 300,
+    "MRR": 1.0,
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 1.0
+   }
+  }
+ },
+ "wall_time_s": 1086.5
+}

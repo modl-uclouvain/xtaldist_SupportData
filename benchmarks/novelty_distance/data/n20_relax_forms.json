@@ -1,0 +1,422 @@
+{
+ "forms": {
+  "F0": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.9688171327242973,
+    "spearman_ehull_raw": 0.16929519793630646
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.843640891507742,
+    "spearman_ehull_raw": 0.5466239768929939
+   },
+   "gen_diffcsp": {
+    "n": 4999,
+    "spearman_e_drop": 0.8360616803196316,
+    "spearman_ehull_raw": 0.6339209079029677
+   },
+   "gen_diffcsppp": {
+    "n": 5000,
+    "spearman_e_drop": 0.8625081792279683,
+    "spearman_ehull_raw": 0.7073171776749307
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.6177629694145186,
+    "spearman_ehull_raw": 0.3803789310620676
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.7694528382341135,
+    "spearman_ehull_raw": 0.732701377715814
+   },
+   "gen_chemeleon": {
+    "n": 4999,
+    "spearman_e_drop": 0.8930072647289898,
+    "spearman_ehull_raw": 0.6376141801126501
+   },
+   "pooled_spearman_e_drop": 0.8691416914026631
+  },
+  "F1": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.9688925079157105,
+    "spearman_ehull_raw": 0.1700627680519365
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.8440755194438065,
+    "spearman_ehull_raw": 0.5469607053985057
+   },
+   "gen_diffcsp": {
+    "n": 4999,
+    "spearman_e_drop": 0.8360803332975366,
+    "spearman_ehull_raw": 0.6337595056448608
+   },
+   "gen_diffcsppp": {
+    "n": 5000,
+    "spearman_e_drop": 0.8625641304372821,
+    "spearman_ehull_raw": 0.7072043387226743
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.6178491388259655,
+    "spearman_ehull_raw": 0.38034830140299253
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.7704043038721721,
+    "spearman_ehull_raw": 0.733508546372657
+   },
+   "gen_chemeleon": {
+    "n": 4999,
+    "spearman_e_drop": 0.8929806753180333,
+    "spearman_ehull_raw": 0.6372981773549995
+   },
+   "pooled_spearman_e_drop": 0.869224268876606
+  },
+  "F3": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.9643931446668683,
+    "spearman_ehull_raw": 0.16411387745262526
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.8325950453028884,
+    "spearman_ehull_raw": 0.538312916440751
+   },
+   "gen_diffcsp": {
+    "n": 4999,
+    "spearman_e_drop": 0.8308791472656856,
+    "spearman_ehull_raw": 0.6313031264486836
+   },
+   "gen_diffcsppp": {
+    "n": 5000,
+    "spearman_e_drop": 0.8556466694522217,
+    "spearman_ehull_raw": 0.699489693056397
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.6114786941551477,
+    "spearman_ehull_raw": 0.374736914481364
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.7795474314058971,
+    "spearman_ehull_raw": 0.7461348708495311
+   },
+   "gen_chemeleon": {
+    "n": 4999,
+    "spearman_e_drop": 0.8867366351588821,
+    "spearman_ehull_raw": 0.6321601216449423
+   },
+   "pooled_spearman_e_drop": 0.8556488187467471
+  },
+  "F5": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.9528298429987223,
+    "spearman_ehull_raw": 0.17912402422645118
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.8276072606150635,
+    "spearman_ehull_raw": 0.5372722444047889
+   },
+   "gen_diffcsp": {
+    "n": 4999,
+    "spearman_e_drop": 0.8104851565348473,
+    "spearman_ehull_raw": 0.6013808348680296
+   },
+   "gen_diffcsppp": {
+    "n": 5000,
+    "spearman_e_drop": 0.8405254696968796,
+    "spearman_ehull_raw": 0.6870870652024004
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.6157458891418354,
+    "spearman_ehull_raw": 0.361234792913282
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.755108903772356,
+    "spearman_ehull_raw": 0.713389725495068
+   },
+   "gen_chemeleon": {
+    "n": 4999,
+    "spearman_e_drop": 0.8779144328004302,
+    "spearman_ehull_raw": 0.6255378801743766
+   },
+   "pooled_spearman_e_drop": 0.8638530811417032
+  },
+  "F6": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.9735345908134085,
+    "spearman_ehull_raw": 0.1729962011510322
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.8304661114789175,
+    "spearman_ehull_raw": 0.5078211030150985
+   },
+   "gen_diffcsp": {
+    "n": 4999,
+    "spearman_e_drop": 0.8378802428040074,
+    "spearman_ehull_raw": 0.6480984277539589
+   },
+   "gen_diffcsppp": {
+    "n": 5000,
+    "spearman_e_drop": 0.8753361981338549,
+    "spearman_ehull_raw": 0.7358810122938472
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.663815625752625,
+    "spearman_ehull_raw": 0.4155150241815141
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.7430999087639962,
+    "spearman_ehull_raw": 0.703626941442534
+   },
+   "gen_chemeleon": {
+    "n": 4999,
+    "spearman_e_drop": 0.8890648295678961,
+    "spearman_ehull_raw": 0.6492125241663766
+   },
+   "pooled_spearman_e_drop": 0.8938066788452057
+  },
+  "F7": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.960001873278008,
+    "spearman_ehull_raw": 0.16379671162944318
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.7546624409635708,
+    "spearman_ehull_raw": 0.45351595427339125
+   },
+   "gen_diffcsp": {
+    "n": 4999,
+    "spearman_e_drop": 0.7849277497540265,
+    "spearman_ehull_raw": 0.6159259430213873
+   },
+   "gen_diffcsppp": {
+    "n": 5000,
+    "spearman_e_drop": 0.8173770640355169,
+    "spearman_ehull_raw": 0.6889541241522275
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.5791370447334818,
+    "spearman_ehull_raw": 0.36715778204321986
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.7306903153396126,
+    "spearman_ehull_raw": 0.7036442117830897
+   },
+   "gen_chemeleon": {
+    "n": 4999,
+    "spearman_e_drop": 0.843076892628668,
+    "spearman_ehull_raw": 0.6169070279368023
+   },
+   "pooled_spearman_e_drop": 0.8319593687607264
+  },
+  "F9": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.8853077668185015,
+    "spearman_ehull_raw": 0.20012104506608064
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.7322599214450008,
+    "spearman_ehull_raw": 0.4624828961755443
+   },
+   "gen_diffcsp": {
+    "n": 5000,
+    "spearman_e_drop": 0.7253752000852047,
+    "spearman_ehull_raw": 0.5314039139904035
+   },
+   "gen_diffcsppp": {
+    "n": 4990,
+    "spearman_e_drop": 0.7894860187281628,
+    "spearman_ehull_raw": 0.6329281585894952
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.6053085037643401,
+    "spearman_ehull_raw": 0.3564529691406995
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.6764192900007715,
+    "spearman_ehull_raw": 0.6421368335301167
+   },
+   "gen_chemeleon": {
+    "n": 5000,
+    "spearman_e_drop": 0.797309255778138,
+    "spearman_ehull_raw": 0.5553431976133398
+   },
+   "pooled_spearman_e_drop": 0.8133285895306057
+  },
+  "F9i": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.8688305638527232,
+    "spearman_ehull_raw": 0.19687716480966125
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.5991859973746154,
+    "spearman_ehull_raw": 0.37350066672035026
+   },
+   "gen_diffcsp": {
+    "n": 5000,
+    "spearman_e_drop": 0.5966145970343013,
+    "spearman_ehull_raw": 0.4154631832782191
+   },
+   "gen_diffcsppp": {
+    "n": 4990,
+    "spearman_e_drop": 0.7135312865959381,
+    "spearman_ehull_raw": 0.5541803648938478
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.5070917863483523,
+    "spearman_ehull_raw": 0.3041817903967017
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.4586258236762084,
+    "spearman_ehull_raw": 0.4216462819853143
+   },
+   "gen_chemeleon": {
+    "n": 5000,
+    "spearman_e_drop": 0.6762665931103548,
+    "spearman_ehull_raw": 0.44810373906880635
+   },
+   "pooled_spearman_e_drop": 0.7215739246091845
+  },
+  "F9l": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.8805840063149005,
+    "spearman_ehull_raw": 0.20181697531389314
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.7067043463916701,
+    "spearman_ehull_raw": 0.4422664384411424
+   },
+   "gen_diffcsp": {
+    "n": 5000,
+    "spearman_e_drop": 0.6794955513635861,
+    "spearman_ehull_raw": 0.4880668391243926
+   },
+   "gen_diffcsppp": {
+    "n": 4990,
+    "spearman_e_drop": 0.7647868728017241,
+    "spearman_ehull_raw": 0.6076715707652394
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.5752776708191067,
+    "spearman_ehull_raw": 0.33508626454379703
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.6292842751873708,
+    "spearman_ehull_raw": 0.5921617378061099
+   },
+   "gen_chemeleon": {
+    "n": 5000,
+    "spearman_e_drop": 0.7652257096385149,
+    "spearman_ehull_raw": 0.5256914051801694
+   },
+   "pooled_spearman_e_drop": 0.792753488986092
+  },
+  "F9c": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.8853332484273038,
+    "spearman_ehull_raw": 0.20010709479146407
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.7322599214450008,
+    "spearman_ehull_raw": 0.4624828961755443
+   },
+   "gen_diffcsp": {
+    "n": 5000,
+    "spearman_e_drop": 0.7253743925274501,
+    "spearman_ehull_raw": 0.5314026782784629
+   },
+   "gen_diffcsppp": {
+    "n": 4990,
+    "spearman_e_drop": 0.780780693670379,
+    "spearman_ehull_raw": 0.6243061840596593
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.6053048407881936,
+    "spearman_ehull_raw": 0.3564487736111302
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.6764192900007715,
+    "spearman_ehull_raw": 0.6421368335301167
+   },
+   "gen_chemeleon": {
+    "n": 5000,
+    "spearman_e_drop": 0.7973092952362422,
+    "spearman_ehull_raw": 0.555347059647402
+   },
+   "pooled_spearman_e_drop": 0.8127528151992139
+  },
+  "F10": {
+   "test": {
+    "n": 5000,
+    "spearman_e_drop": 0.9783205416400174,
+    "spearman_ehull_raw": 0.17814368064296265
+   },
+   "gen_mattergen": {
+    "n": 5000,
+    "spearman_e_drop": 0.8402311021075402,
+    "spearman_ehull_raw": 0.5276571439843702
+   },
+   "gen_diffcsp": {
+    "n": 4999,
+    "spearman_e_drop": 0.8005661463037391,
+    "spearman_ehull_raw": 0.5925531179888139
+   },
+   "gen_diffcsppp": {
+    "n": 5000,
+    "spearman_e_drop": 0.850195316146524,
+    "spearman_ehull_raw": 0.697569522585042
+   },
+   "gen_cdvae": {
+    "n": 5000,
+    "spearman_e_drop": 0.609162599406504,
+    "spearman_ehull_raw": 0.3470129537171862
+   },
+   "gen_adit": {
+    "n": 5000,
+    "spearman_e_drop": 0.7300424141936965,
+    "spearman_ehull_raw": 0.6850522779309433
+   },
+   "gen_chemeleon": {
+    "n": 4999,
+    "spearman_e_drop": 0.8704950275281758,
+    "spearman_ehull_raw": 0.6185455505839335
+   },
+   "pooled_spearman_e_drop": 0.874465255540468
+  }
+ }
+}

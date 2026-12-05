@@ -1,0 +1,125 @@
+{
+ "run": "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/pipeline_results_paper_v20261117_reclat/recon_strat_n50_label",
+ "n": 950,
+ "overall": {
+  "success": 0.5210526315789473,
+  "timeout": 0.02526315789473684,
+  "no_lattice": 0.00631578947368421
+ },
+ "by_n": {
+  "2": {
+   "count": 50,
+   "success": 0.92,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "3": {
+   "count": 50,
+   "success": 0.94,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "4": {
+   "count": 50,
+   "success": 0.86,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "5": {
+   "count": 50,
+   "success": 0.58,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "6": {
+   "count": 50,
+   "success": 0.72,
+   "timeout": 0.0,
+   "no_lattice": 0.02
+  },
+  "7": {
+   "count": 50,
+   "success": 0.66,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "8": {
+   "count": 50,
+   "success": 0.72,
+   "timeout": 0.0,
+   "no_lattice": 0.02
+  },
+  "9": {
+   "count": 50,
+   "success": 0.5,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "10": {
+   "count": 50,
+   "success": 0.56,
+   "timeout": 0.0,
+   "no_lattice": 0.02
+  },
+  "11": {
+   "count": 50,
+   "success": 0.32,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "12": {
+   "count": 50,
+   "success": 0.2,
+   "timeout": 0.06,
+   "no_lattice": 0.0
+  },
+  "13": {
+   "count": 50,
+   "success": 0.48,
+   "timeout": 0.02,
+   "no_lattice": 0.0
+  },
+  "14": {
+   "count": 50,
+   "success": 0.32,
+   "timeout": 0.0,
+   "no_lattice": 0.02
+  },
+  "15": {
+   "count": 50,
+   "success": 0.38,
+   "timeout": 0.06,
+   "no_lattice": 0.04
+  },
+  "16": {
+   "count": 50,
+   "success": 0.22,
+   "timeout": 0.04,
+   "no_lattice": 0.0
+  },
+  "17": {
+   "count": 50,
+   "success": 0.48,
+   "timeout": 0.04,
+   "no_lattice": 0.0
+  },
+  "18": {
+   "count": 50,
+   "success": 0.32,
+   "timeout": 0.08,
+   "no_lattice": 0.0
+  },
+  "19": {
+   "count": 50,
+   "success": 0.46,
+   "timeout": 0.16,
+   "no_lattice": 0.0
+  },
+  "20": {
+   "count": 50,
+   "success": 0.26,
+   "timeout": 0.02,
+   "no_lattice": 0.0
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+  "experiment": "E4d_exact_degeneracies",
+  "config": {
+    "k": 100,
+    "k_lat": 100,
+    "symprec": 0.001,
+    "k_sweep": [
+      20,
+      50,
+      100,
+      200
+    ],
+    "figures_dir": "/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/metric_properties/figures",
+    "tag": ""
+  },
+  "resolve_tol": 1e-12,
+  "T1_chirality": {
+    "structure": "alpha-quartz SiO2",
+    "formula": "SiO2",
+    "n_sites": 9,
+    "spacegroup": "P3_121",
+    "sg_number": 152,
+    "sg_number_image": 154,
+    "is_sohncke_hence_chiral": true,
+    "partner_control_ok": true,
+    "gram_isometry_residual": 0.0,
+    "matcher_says_same_crystal": true,
+    "blocks": {
+      "geo_shape": 0.0,
+      "chem": 0.0,
+      "lat_shape": 0.0,
+      "gauss_1": 6.938893903907228e-18,
+      "gauss_2": 6.938893903907228e-18,
+      "gauss_3": 7.37257477290143e-18,
+      "gauss_5": 1.549684893484369e-16,
+      "gaussian": 1.549684893484369e-16
+    },
+    "max_any_block": 1.549684893484369e-16,
+    "k_lat_used": 100,
+    "separating_blocks": [],
+    "pdd": {
+      "pdd_linf_sorted_rows": 0.0,
+      "n_distinct_rows": [
+        4,
+        4
+      ],
+      "row_weights": [
+        [
+          0.2222222222222222,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.5555555555555556
+        ],
+        [
+          0.2222222222222222,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.5555555555555556
+        ]
+      ],
+      "weights_equal": true
+    },
+    "amd_explicit_max_abs": 0.0,
+    "degenerate": true
+  },
+  "T2_averaging_loss": {
+    "set_1": [
+      0,
+      1,
+      4,
+      7
+    ],
+    "set_2": [
+      0,
+      2,
+      5,
+      7
+    ],
+    "period": 16,
+    "lateral_spacing": 1064.0,
+    "max_neighbour_distance_used": 204.0,
+    "reduction_to_1d_valid": true,
+    "distinct_point_sets": true,
+    "matcher_says_same_crystal": false,
+    "amd_explicit_max_abs": 0.0,
+    "blocks": {
+      "geo_shape": 0.0,
+      "chem": 0.0,
+      "lat_shape": 0.0,
+      "gauss_1": 0.0,
+      "gauss_2": 0.0,
+      "gauss_3": 0.0,
+      "gauss_5": 0.0,
+      "gaussian": 0.0
+    },
+    "max_any_block": 0.0,
+    "k_lat_used": 50,
+    "separating_blocks": [],
+    "pdd": {
+      "pdd_linf_sorted_rows": 3.0,
+      "n_distinct_rows": [
+        4,
+        2
+      ],
+      "row_weights": [
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "weights_equal": false
+    },
+    "amd_degenerate": true,
+    "pdd_separates": true
+  },
+  "T2_k_sweep": [
+    {
+      "k": 20,
+      "amd_max_abs": 0.0,
+      "pdd_linf": 3.0,
+      "n_distinct_rows": [
+        4,
+        2
+      ],
+      "reduction_to_1d_valid": true
+    },
+    {
+      "k": 50,
+      "amd_max_abs": 0.0,
+      "pdd_linf": 3.0,
+      "n_distinct_rows": [
+        4,
+        2
+      ],
+      "reduction_to_1d_valid": true
+    },
+    {
+      "k": 100,
+      "amd_max_abs": 0.0,
+      "pdd_linf": 3.0,
+      "n_distinct_rows": [
+        4,
+        2
+      ],
+      "reduction_to_1d_valid": true
+    },
+    {
+      "k": 200,
+      "amd_max_abs": 0.0,
+      "pdd_linf": 3.0,
+      "n_distinct_rows": [
+        4,
+        2
+      ],
+      "reduction_to_1d_valid": true
+    }
+  ],
+  "verdict": {
+    "chirality_no_block_separates": true,
+    "averaging_loss_amd_degenerate": true,
+    "averaging_loss_pdd_separates": true
+  }
+}

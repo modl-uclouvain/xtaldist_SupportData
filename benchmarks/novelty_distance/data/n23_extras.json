@@ -1,0 +1,87 @@
+{
+ "flags": {
+  "C": {
+   "n": 5129,
+   "R_copy (R_formula<0.06, as generated)": 0.8672255800350945,
+   "R_near (relaxed form within 0.03 of training)": 0.8927666211737181,
+   "R_near_unrelaxed": 0.28095145252485865,
+   "tnovd_mem>0 (source in 20k ref)": 0.7444647043500912,
+   "n_in20": 3839,
+   "cftd_mem>0 (source in 10k ref)": 0.7752867570385819,
+   "n_in10": 1918
+  },
+  "D": {
+   "n": 571,
+   "R_copy (R_formula<0.06, as generated)": 0.28896672504378285,
+   "R_near (relaxed form within 0.03 of training)": 0.6795096322241682,
+   "R_near_unrelaxed": 0.6567425569176882,
+   "tnovd_mem>0 (source in 20k ref)": 0.1388235294117647,
+   "n_in20": 425,
+   "cftd_mem>0 (source in 10k ref)": 0.15306122448979592,
+   "n_in10": 196
+  }
+ },
+ "sun": {
+  "test": {
+   "n": 5000,
+   "stable_novel": 0.9022,
+   "SUN": 0.9006,
+   "tnovd_total": 0.32200154864540426,
+   "cftd_total": 0.0411620043276562,
+   "R_novel_relaxed": 0.222
+  },
+  "gen_mattergen": {
+   "n": 5000,
+   "stable_novel": 0.4564,
+   "SUN": 0.4538,
+   "tnovd_total": 0.3558208927811034,
+   "cftd_total": 0.04810088134816419,
+   "R_novel_relaxed": 0.2734
+  },
+  "gen_diffcsp": {
+   "n": 5000,
+   "stable_novel": 0.4088,
+   "SUN": 0.4042,
+   "tnovd_total": 0.3703087189452956,
+   "cftd_total": 0.10524443032266997,
+   "R_novel_relaxed": 0.0776
+  },
+  "gen_diffcsppp": {
+   "n": 5000,
+   "stable_novel": 0.309,
+   "SUN": 0.3048,
+   "tnovd_total": 0.3640649407480913,
+   "cftd_total": 0.13546257414651797,
+   "R_novel_relaxed": 0.046
+  },
+  "gen_cdvae": {
+   "n": 5000,
+   "stable_novel": 0.3342,
+   "SUN": 0.3326,
+   "tnovd_total": 0.43687307658992597,
+   "cftd_total": 0.12379214884793116,
+   "R_novel_relaxed": 0.011
+  },
+  "gen_adit": {
+   "n": 5000,
+   "stable_novel": 0.2244,
+   "SUN": 0.2206,
+   "tnovd_total": 0.36044990976229735,
+   "cftd_total": 0.14527524606554937,
+   "R_novel_relaxed": 0.01
+  },
+  "gen_chemeleon": {
+   "n": 5000,
+   "stable_novel": 0.4346,
+   "SUN": 0.4314,
+   "tnovd_total": 0.3473335739175917,
+   "cftd_total": 0.06639816834507972,
+   "R_novel_relaxed": 0.1114
+  }
+ },
+ "spearman_with_SUN": {
+  "tnovd_total": -0.642857142857143,
+  "cftd_total": -1.0,
+  "R_novel_relaxed": 0.9285714285714288
+ }
+}

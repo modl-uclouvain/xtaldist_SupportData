@@ -1,0 +1,700 @@
+{
+ "t0": 0.03,
+ "test_quantile_x": 0.9278,
+ "test_quantile_y": 0.732,
+ "forms": {
+  "F0": {
+   "t_x": 0.03,
+   "t_y": 0.03,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7058,
+     "near_unrelaxed": 0.0262,
+     "novel_relaxed": 0.222,
+     "novel_unrelaxed": 0.046,
+     "same_group_as_F0": 1.0
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2522,
+     "near_unrelaxed": 0.0274,
+     "novel_relaxed": 0.2734,
+     "novel_unrelaxed": 0.447,
+     "same_group_as_F0": 1.0
+    },
+    "gen_diffcsp": {
+     "n": 4999,
+     "near_relaxed": 0.2760552110422084,
+     "near_unrelaxed": 0.054210842168433686,
+     "novel_relaxed": 0.07761552310462093,
+     "novel_unrelaxed": 0.592118423684737,
+     "same_group_as_F0": 1.0
+    },
+    "gen_diffcsppp": {
+     "n": 5000,
+     "near_relaxed": 0.3064,
+     "near_unrelaxed": 0.1032,
+     "novel_relaxed": 0.046,
+     "novel_unrelaxed": 0.5444,
+     "same_group_as_F0": 1.0
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0042,
+     "near_unrelaxed": 0.0694,
+     "novel_relaxed": 0.011,
+     "novel_unrelaxed": 0.9154,
+     "same_group_as_F0": 1.0
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.314,
+     "near_unrelaxed": 0.3944,
+     "novel_relaxed": 0.01,
+     "novel_unrelaxed": 0.2816,
+     "same_group_as_F0": 1.0
+    },
+    "gen_chemeleon": {
+     "n": 4999,
+     "near_relaxed": 0.353870774154831,
+     "near_unrelaxed": 0.04560912182436487,
+     "novel_relaxed": 0.11142228445689138,
+     "novel_unrelaxed": 0.4890978195639128,
+     "same_group_as_F0": 1.0
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 1.0
+  },
+  "F1": {
+   "t_x": 0.030052219503889525,
+   "t_y": 0.030843652372893597,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7058,
+     "near_unrelaxed": 0.0262,
+     "novel_relaxed": 0.222,
+     "novel_unrelaxed": 0.046,
+     "same_group_as_F0": 0.9788
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2506,
+     "near_unrelaxed": 0.0274,
+     "novel_relaxed": 0.276,
+     "novel_unrelaxed": 0.446,
+     "same_group_as_F0": 0.984
+    },
+    "gen_diffcsp": {
+     "n": 4999,
+     "near_relaxed": 0.2816563312662532,
+     "near_unrelaxed": 0.05581116223244649,
+     "novel_relaxed": 0.07201440288057612,
+     "novel_unrelaxed": 0.5905181036207241,
+     "same_group_as_F0": 0.9791958391678336
+    },
+    "gen_diffcsppp": {
+     "n": 5000,
+     "near_relaxed": 0.3074,
+     "near_unrelaxed": 0.102,
+     "novel_relaxed": 0.0448,
+     "novel_unrelaxed": 0.5458,
+     "same_group_as_F0": 0.979
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0042,
+     "near_unrelaxed": 0.0716,
+     "novel_relaxed": 0.0112,
+     "novel_unrelaxed": 0.913,
+     "same_group_as_F0": 0.9932
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.3158,
+     "near_unrelaxed": 0.3972,
+     "novel_relaxed": 0.0094,
+     "novel_unrelaxed": 0.2776,
+     "same_group_as_F0": 0.9752
+    },
+    "gen_chemeleon": {
+     "n": 4999,
+     "near_relaxed": 0.35427085417083415,
+     "near_unrelaxed": 0.044608921784356874,
+     "novel_relaxed": 0.11182236447289458,
+     "novel_unrelaxed": 0.4892978595719144,
+     "same_group_as_F0": 0.9805961192238448
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 1.0
+  },
+  "F3": {
+   "t_x": 0.028198232273338387,
+   "t_y": 0.030178505618661183,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.704,
+     "near_unrelaxed": 0.028,
+     "novel_relaxed": 0.2238,
+     "novel_unrelaxed": 0.0442,
+     "same_group_as_F0": 0.959
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2392,
+     "near_unrelaxed": 0.0278,
+     "novel_relaxed": 0.2892,
+     "novel_unrelaxed": 0.4438,
+     "same_group_as_F0": 0.9438
+    },
+    "gen_diffcsp": {
+     "n": 4999,
+     "near_relaxed": 0.2578515703140628,
+     "near_unrelaxed": 0.05141028205641128,
+     "novel_relaxed": 0.09801960392078415,
+     "novel_unrelaxed": 0.5927185437087418,
+     "same_group_as_F0": 0.9443888777755551
+    },
+    "gen_diffcsppp": {
+     "n": 5000,
+     "near_relaxed": 0.3034,
+     "near_unrelaxed": 0.1008,
+     "novel_relaxed": 0.0602,
+     "novel_unrelaxed": 0.5356,
+     "same_group_as_F0": 0.9484
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0036,
+     "near_unrelaxed": 0.0654,
+     "novel_relaxed": 0.0102,
+     "novel_unrelaxed": 0.9208,
+     "same_group_as_F0": 0.9828
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.4438,
+     "near_unrelaxed": 0.283,
+     "novel_relaxed": 0.011,
+     "novel_unrelaxed": 0.2622,
+     "same_group_as_F0": 0.8236
+    },
+    "gen_chemeleon": {
+     "n": 4999,
+     "near_relaxed": 0.33526705341068214,
+     "near_unrelaxed": 0.04220844168833767,
+     "novel_relaxed": 0.135627125425085,
+     "novel_unrelaxed": 0.4868973794758952,
+     "same_group_as_F0": 0.9341868373674735
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 0.942857142857143
+  },
+  "F5": {
+   "t_x": 1.4270012779572299,
+   "t_y": 1.4021722660383578,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7054,
+     "near_unrelaxed": 0.0266,
+     "novel_relaxed": 0.2224,
+     "novel_unrelaxed": 0.0456,
+     "same_group_as_F0": 0.9164
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.245,
+     "near_unrelaxed": 0.0278,
+     "novel_relaxed": 0.274,
+     "novel_unrelaxed": 0.4532,
+     "same_group_as_F0": 0.9128
+    },
+    "gen_diffcsp": {
+     "n": 4999,
+     "near_relaxed": 0.26785357071414284,
+     "near_unrelaxed": 0.05081016203240648,
+     "novel_relaxed": 0.07441488297659532,
+     "novel_unrelaxed": 0.6069213842768554,
+     "same_group_as_F0": 0.9299859971994399
+    },
+    "gen_diffcsppp": {
+     "n": 5000,
+     "near_relaxed": 0.3064,
+     "near_unrelaxed": 0.0934,
+     "novel_relaxed": 0.04,
+     "novel_unrelaxed": 0.5602,
+     "same_group_as_F0": 0.9152
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0058,
+     "near_unrelaxed": 0.0648,
+     "novel_relaxed": 0.013,
+     "novel_unrelaxed": 0.9164,
+     "same_group_as_F0": 0.9684
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.2232,
+     "near_unrelaxed": 0.4602,
+     "novel_relaxed": 0.0078,
+     "novel_unrelaxed": 0.3088,
+     "same_group_as_F0": 0.8466
+    },
+    "gen_chemeleon": {
+     "n": 4999,
+     "near_relaxed": 0.34806961392278457,
+     "near_unrelaxed": 0.039407881576315265,
+     "novel_relaxed": 0.10562112422484497,
+     "novel_unrelaxed": 0.5069013802760552,
+     "same_group_as_F0": 0.917383476695339
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 1.0
+  },
+  "F6": {
+   "t_x": 0.009073433442092844,
+   "t_y": 0.013220830060363233,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7004,
+     "near_unrelaxed": 0.0316,
+     "novel_relaxed": 0.2274,
+     "novel_unrelaxed": 0.0406,
+     "same_group_as_F0": 0.8438
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2092,
+     "near_unrelaxed": 0.1114,
+     "novel_relaxed": 0.1688,
+     "novel_unrelaxed": 0.5106,
+     "same_group_as_F0": 0.6954
+    },
+    "gen_diffcsp": {
+     "n": 4999,
+     "near_relaxed": 0.22944588917783557,
+     "near_unrelaxed": 0.13962792558511702,
+     "novel_relaxed": 0.05001000200040008,
+     "novel_unrelaxed": 0.5809161832366473,
+     "same_group_as_F0": 0.8015603120624125
+    },
+    "gen_diffcsppp": {
+     "n": 5000,
+     "near_relaxed": 0.184,
+     "near_unrelaxed": 0.2266,
+     "novel_relaxed": 0.0192,
+     "novel_unrelaxed": 0.5702,
+     "same_group_as_F0": 0.7712
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.002,
+     "near_unrelaxed": 0.1308,
+     "novel_relaxed": 0.0186,
+     "novel_unrelaxed": 0.8486,
+     "same_group_as_F0": 0.8974
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.0442,
+     "near_unrelaxed": 0.714,
+     "novel_relaxed": 0.0012,
+     "novel_unrelaxed": 0.2406,
+     "same_group_as_F0": 0.6438
+    },
+    "gen_chemeleon": {
+     "n": 4999,
+     "near_relaxed": 0.3190638127625525,
+     "near_unrelaxed": 0.11222244448889777,
+     "novel_relaxed": 0.08761752350470094,
+     "novel_unrelaxed": 0.48109621924384877,
+     "same_group_as_F0": 0.7935587117423485
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 1.0
+  },
+  "F7": {
+   "t_x": 0.007277550349332502,
+   "t_y": 0.009312948431133576,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7004,
+     "near_unrelaxed": 0.0316,
+     "novel_relaxed": 0.2274,
+     "novel_unrelaxed": 0.0406,
+     "same_group_as_F0": 0.8194
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2126,
+     "near_unrelaxed": 0.1652,
+     "novel_relaxed": 0.167,
+     "novel_unrelaxed": 0.4552,
+     "same_group_as_F0": 0.623
+    },
+    "gen_diffcsp": {
+     "n": 4999,
+     "near_relaxed": 0.23464692938587717,
+     "near_unrelaxed": 0.1974394878975795,
+     "novel_relaxed": 0.054210842168433686,
+     "novel_unrelaxed": 0.5137027405481096,
+     "same_group_as_F0": 0.7363472694538907
+    },
+    "gen_diffcsppp": {
+     "n": 5000,
+     "near_relaxed": 0.1734,
+     "near_unrelaxed": 0.2638,
+     "novel_relaxed": 0.0206,
+     "novel_unrelaxed": 0.5422,
+     "same_group_as_F0": 0.7334
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0086,
+     "near_unrelaxed": 0.185,
+     "novel_relaxed": 0.0326,
+     "novel_unrelaxed": 0.7738,
+     "same_group_as_F0": 0.8256
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.2508,
+     "near_unrelaxed": 0.5398,
+     "novel_relaxed": 0.0022,
+     "novel_unrelaxed": 0.2072,
+     "same_group_as_F0": 0.8006
+    },
+    "gen_chemeleon": {
+     "n": 4999,
+     "near_relaxed": 0.33626725345069014,
+     "near_unrelaxed": 0.15843168633726745,
+     "novel_relaxed": 0.09281856371274255,
+     "novel_unrelaxed": 0.41248249649929986,
+     "same_group_as_F0": 0.7255451090218044
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 0.942857142857143
+  },
+  "F9": {
+   "t_x": 3.603237559300605,
+   "t_y": 4.063742379227035,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7062,
+     "near_unrelaxed": 0.0258,
+     "novel_relaxed": 0.2216,
+     "novel_unrelaxed": 0.0464,
+     "same_group_as_F0": 0.8044
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2762,
+     "near_unrelaxed": 0.0282,
+     "novel_relaxed": 0.3848,
+     "novel_unrelaxed": 0.3108,
+     "same_group_as_F0": 0.736
+    },
+    "gen_diffcsp": {
+     "n": 5000,
+     "near_relaxed": 0.2906,
+     "near_unrelaxed": 0.0498,
+     "novel_relaxed": 0.1752,
+     "novel_unrelaxed": 0.4844,
+     "same_group_as_F0": 0.787757551510302
+    },
+    "gen_diffcsppp": {
+     "n": 4990,
+     "near_relaxed": 0.3256513026052104,
+     "near_unrelaxed": 0.08577154308617234,
+     "novel_relaxed": 0.058316633266533066,
+     "novel_unrelaxed": 0.5302605210420842,
+     "same_group_as_F0": 0.8224448897795591
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0136,
+     "near_unrelaxed": 0.0892,
+     "novel_relaxed": 0.1188,
+     "novel_unrelaxed": 0.7784,
+     "same_group_as_F0": 0.8336
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.3494,
+     "near_unrelaxed": 0.3714,
+     "novel_relaxed": 0.0128,
+     "novel_unrelaxed": 0.2664,
+     "same_group_as_F0": 0.6966
+    },
+    "gen_chemeleon": {
+     "n": 5000,
+     "near_relaxed": 0.3776,
+     "near_unrelaxed": 0.0324,
+     "novel_relaxed": 0.2112,
+     "novel_unrelaxed": 0.3788,
+     "same_group_as_F0": 0.7611522304460893
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 0.942857142857143
+  },
+  "F9i": {
+   "t_x": 1.567681010869639,
+   "t_y": 1.3686560372246483,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7074,
+     "near_unrelaxed": 0.0246,
+     "novel_relaxed": 0.2204,
+     "novel_unrelaxed": 0.0476,
+     "same_group_as_F0": 0.7594
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.3776,
+     "near_unrelaxed": 0.0396,
+     "novel_relaxed": 0.4004,
+     "novel_unrelaxed": 0.1824,
+     "same_group_as_F0": 0.5676
+    },
+    "gen_diffcsp": {
+     "n": 5000,
+     "near_relaxed": 0.4122,
+     "near_unrelaxed": 0.0736,
+     "novel_relaxed": 0.2754,
+     "novel_unrelaxed": 0.2388,
+     "same_group_as_F0": 0.5327065413082617
+    },
+    "gen_diffcsppp": {
+     "n": 4990,
+     "near_relaxed": 0.37615230460921845,
+     "near_unrelaxed": 0.10220440881763528,
+     "novel_relaxed": 0.10681362725450902,
+     "novel_unrelaxed": 0.4148296593186373,
+     "same_group_as_F0": 0.704809619238477
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0944,
+     "near_unrelaxed": 0.1268,
+     "novel_relaxed": 0.2698,
+     "novel_unrelaxed": 0.509,
+     "same_group_as_F0": 0.562
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.5182,
+     "near_unrelaxed": 0.2472,
+     "novel_relaxed": 0.0648,
+     "novel_unrelaxed": 0.1698,
+     "same_group_as_F0": 0.5054
+    },
+    "gen_chemeleon": {
+     "n": 5000,
+     "near_relaxed": 0.4892,
+     "near_unrelaxed": 0.0438,
+     "novel_relaxed": 0.2678,
+     "novel_unrelaxed": 0.1992,
+     "same_group_as_F0": 0.5731146229245849
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 0.7142857142857143
+  },
+  "F9l": {
+   "t_x": 3.5056837588356595,
+   "t_y": 3.8597428146129644,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7068,
+     "near_unrelaxed": 0.0252,
+     "novel_relaxed": 0.221,
+     "novel_unrelaxed": 0.047,
+     "same_group_as_F0": 0.7856
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2942,
+     "near_unrelaxed": 0.032,
+     "novel_relaxed": 0.3902,
+     "novel_unrelaxed": 0.2836,
+     "same_group_as_F0": 0.69
+    },
+    "gen_diffcsp": {
+     "n": 5000,
+     "near_relaxed": 0.3016,
+     "near_unrelaxed": 0.055,
+     "novel_relaxed": 0.2334,
+     "novel_unrelaxed": 0.41,
+     "same_group_as_F0": 0.705741148229646
+    },
+    "gen_diffcsppp": {
+     "n": 4990,
+     "near_relaxed": 0.3312625250501002,
+     "near_unrelaxed": 0.08256513026052104,
+     "novel_relaxed": 0.06753507014028057,
+     "novel_unrelaxed": 0.5186372745490982,
+     "same_group_as_F0": 0.8030060120240481
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0184,
+     "near_unrelaxed": 0.1036,
+     "novel_relaxed": 0.1912,
+     "novel_unrelaxed": 0.6868,
+     "same_group_as_F0": 0.7428
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.3384,
+     "near_unrelaxed": 0.3804,
+     "novel_relaxed": 0.018,
+     "novel_unrelaxed": 0.2632,
+     "same_group_as_F0": 0.6726
+    },
+    "gen_chemeleon": {
+     "n": 5000,
+     "near_relaxed": 0.3864,
+     "near_unrelaxed": 0.0344,
+     "novel_relaxed": 0.2524,
+     "novel_unrelaxed": 0.3268,
+     "same_group_as_F0": 0.6975395079015804
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 0.942857142857143
+  },
+  "F9c": {
+   "t_x": 3.603237559300606,
+   "t_y": 3.024416327536724,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.7056,
+     "near_unrelaxed": 0.0264,
+     "novel_relaxed": 0.2222,
+     "novel_unrelaxed": 0.0458,
+     "same_group_as_F0": 0.8282
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2654,
+     "near_unrelaxed": 0.0232,
+     "novel_relaxed": 0.3956,
+     "novel_unrelaxed": 0.3158,
+     "same_group_as_F0": 0.738
+    },
+    "gen_diffcsp": {
+     "n": 5000,
+     "near_relaxed": 0.296,
+     "near_unrelaxed": 0.0478,
+     "novel_relaxed": 0.1698,
+     "novel_unrelaxed": 0.4864,
+     "same_group_as_F0": 0.7931586317263453
+    },
+    "gen_diffcsppp": {
+     "n": 4990,
+     "near_relaxed": 0.33186372745490983,
+     "near_unrelaxed": 0.09198396793587174,
+     "novel_relaxed": 0.052104208416833664,
+     "novel_unrelaxed": 0.5240480961923848,
+     "same_group_as_F0": 0.829058116232465
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.013,
+     "near_unrelaxed": 0.081,
+     "novel_relaxed": 0.1194,
+     "novel_unrelaxed": 0.7866,
+     "same_group_as_F0": 0.8372
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.3356,
+     "near_unrelaxed": 0.3106,
+     "novel_relaxed": 0.0266,
+     "novel_unrelaxed": 0.3272,
+     "same_group_as_F0": 0.6928
+    },
+    "gen_chemeleon": {
+     "n": 5000,
+     "near_relaxed": 0.3704,
+     "near_unrelaxed": 0.0298,
+     "novel_relaxed": 0.2184,
+     "novel_unrelaxed": 0.3814,
+     "same_group_as_F0": 0.7661532306461293
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 0.942857142857143
+  },
+  "F10": {
+   "t_x": 0.01844353036734431,
+   "t_y": 0.02179172603438818,
+   "sets": {
+    "test": {
+     "n": 5000,
+     "near_relaxed": 0.706,
+     "near_unrelaxed": 0.026,
+     "novel_relaxed": 0.2218,
+     "novel_unrelaxed": 0.0462,
+     "same_group_as_F0": 0.8854
+    },
+    "gen_mattergen": {
+     "n": 5000,
+     "near_relaxed": 0.2472,
+     "near_unrelaxed": 0.0396,
+     "novel_relaxed": 0.2488,
+     "novel_unrelaxed": 0.4644,
+     "same_group_as_F0": 0.817
+    },
+    "gen_diffcsp": {
+     "n": 4999,
+     "near_relaxed": 0.2546509301860372,
+     "near_unrelaxed": 0.07981596319263853,
+     "novel_relaxed": 0.07121424284856971,
+     "novel_unrelaxed": 0.5943188637727546,
+     "same_group_as_F0": 0.8649729945989197
+    },
+    "gen_diffcsppp": {
+     "n": 5000,
+     "near_relaxed": 0.2546,
+     "near_unrelaxed": 0.1486,
+     "novel_relaxed": 0.026,
+     "novel_unrelaxed": 0.5708,
+     "same_group_as_F0": 0.8634
+    },
+    "gen_cdvae": {
+     "n": 5000,
+     "near_relaxed": 0.0026,
+     "near_unrelaxed": 0.095,
+     "novel_relaxed": 0.0276,
+     "novel_unrelaxed": 0.8748,
+     "same_group_as_F0": 0.9284
+    },
+    "gen_adit": {
+     "n": 5000,
+     "near_relaxed": 0.0956,
+     "near_unrelaxed": 0.6102,
+     "novel_relaxed": 0.0018,
+     "novel_unrelaxed": 0.2924,
+     "same_group_as_F0": 0.7162
+    },
+    "gen_chemeleon": {
+     "n": 4999,
+     "near_relaxed": 0.33806761352270454,
+     "near_unrelaxed": 0.05901180236047209,
+     "novel_relaxed": 0.09961992398479697,
+     "novel_unrelaxed": 0.5033006601320265,
+     "same_group_as_F0": 0.867373474694939
+    }
+   },
+   "spearman_novel_relaxed_vs_F0": 0.942857142857143
+  }
+ }
+}

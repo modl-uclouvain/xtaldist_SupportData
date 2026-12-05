@@ -1,0 +1,36 @@
+{
+  "csv": "xtaldist_experiments/E5_completeness/task1_schiemann_recovery/results/task1_results_k400.csv",
+  "n_rows": 70000,
+  "n_failed_stage": 0,
+  "k_seed": [
+    400
+  ],
+  "tolerances": {
+    "tight": {
+      "ltol": 1e-05,
+      "angle_tol_deg": 0.001
+    },
+    "loose": {
+      "ltol": 0.01,
+      "angle_tol_deg": 0.5
+    }
+  },
+  "same_tight": 69825,
+  "same_loose": 69940,
+  "residual_lt_1e-2": 69993,
+  "residual_lt_1e-6": 69872,
+  "niggli_err_lt_1e-2": 69846,
+  "residual_lt_1e-2_and_not_same_loose": 55,
+  "same_tight_and_residual_ge_1e-6": 9,
+  "same_loose_and_niggli_err_ge_1e-2": 94,
+  "not_same_loose_by_system": {
+    "trigonal": 32,
+    "triclinic": 10,
+    "orthorhombic": 9,
+    "hexagonal": 6,
+    "monoclinic": 2,
+    "tetragonal": 1
+  },
+  "anisotropy_median_same": 1.4509264456989437,
+  "anisotropy_median_not_same": 8.920196970420726
+}

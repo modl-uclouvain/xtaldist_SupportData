@@ -1,0 +1,247 @@
+{
+  "config": {
+    "n_shell": 400,
+    "k": 100,
+    "k_lat": 100,
+    "k_sweep": [
+      20,
+      50,
+      100,
+      200,
+      400,
+      1000,
+      2000
+    ],
+    "restarts": 4,
+    "seed": 0,
+    "figures_dir": "/auto/path/to/user_scratch/LUCIA_BACKUP_09_2026/xtaldist_development/xtaldist_push/benchmarks/metric_properties/figures",
+    "tag": ""
+  },
+  "T1_published": {
+    "parametrisation_check": {
+      "target": [
+        0.9968,
+        0.8087,
+        1.264,
+        0.4268,
+        1.542
+      ],
+      "recovered": [
+        0.9968000000000001,
+        0.8086999999999999,
+        1.264,
+        0.4268,
+        1.5420000000000007
+      ],
+      "max_abs_error": 6.661338147750939e-16
+    },
+    "cell_parameters": [
+      1.37718226,
+      1.37277528,
+      1.11016337,
+      88.76460006,
+      88.58446625,
+      72.4218653
+    ],
+    "measure": {
+      "k": 400,
+      "theta_max_abs": 0.015209559995555288,
+      "amd_max_abs": 0.015209559995555288,
+      "pdd_max_abs": 0.015209559995555288,
+      "pdd_weights_1": [
+        1.0
+      ],
+      "pdd_weights_2": [
+        1.0
+      ]
+    },
+    "inequivalence": {
+      "structure_matcher": {
+        "very_tight": false,
+        "tight": false,
+        "loose": false,
+        "very_loose": false
+      },
+      "space_groups": {
+        "crystal_1": {
+          "symbol": "P-1",
+          "number": 2,
+          "lattice_type": "triclinic"
+        },
+        "crystal_2": {
+          "symbol": "P-1",
+          "number": 2,
+          "lattice_type": "triclinic"
+        }
+      },
+      "point_group_ops_scanned": 4,
+      "best_isometry_residual": 0.8802499999999999,
+      "inequivalent": true
+    }
+  },
+  "T2_refined": {
+    "params": [
+      0.9999999999999979,
+      0.8062043199712758,
+      1.266176201647377,
+      0.43498613915982265,
+      1.5707963267949068,
+      0.031183393420356413,
+      0.5311833934203634,
+      0.9181782814208957,
+      0.709089140710454,
+      0.2090891407104445,
+      0.5623667868407224
+    ],
+    "d_theta_published": 0.0034346655116153854,
+    "d_theta_basis_only": 0.0027307382266624565,
+    "d_theta_refined": 7.860431926751755e-27,
+    "cell_parameters": [
+      1.3751542793,
+      1.3751542793,
+      1.1086553206,
+      90.0,
+      90.0,
+      72.5465524743
+    ],
+    "inequivalence": {
+      "structure_matcher": {
+        "very_tight": false,
+        "tight": false,
+        "loose": false,
+        "very_loose": false
+      },
+      "space_groups": {
+        "crystal_1": {
+          "symbol": "P-1",
+          "number": 2,
+          "lattice_type": "triclinic"
+        },
+        "crystal_2": {
+          "symbol": "P-1",
+          "number": 2,
+          "lattice_type": "triclinic"
+        }
+      },
+      "point_group_ops_scanned": 8,
+      "best_isometry_residual": 0.711622989160352,
+      "inequivalent": true
+    },
+    "note": "Refined pair is a genuine inequivalent isospectral pair but is not numerically identical to the published one, which is not recoverable from 4-digit parameters by local refinement."
+  },
+  "T3_blocks": {
+    "blocks": {
+      "chem": 0.0,
+      "gauss_1": 0.0,
+      "gauss_2": 0.0,
+      "gauss_3": 0.0,
+      "gauss_5": 0.0,
+      "gaussian": 0.0,
+      "geo_shape": 1.687538997430238e-14,
+      "lat_shape": 0.0
+    },
+    "R_concat_max_abs": 1.687538997430238e-14,
+    "separating_blocks": [],
+    "amd_library_vs_explicit_max_abs": 4.440892098500626e-16,
+    "amd_library_pair_max_abs": 1.687538997430238e-14
+  },
+  "T4_k_sweep": [
+    {
+      "k": 20,
+      "theta_max_abs": 1.199040866595169e-14,
+      "amd_max_abs": 1.199040866595169e-14,
+      "pdd_max_abs": 1.199040866595169e-14,
+      "pdd_weights_1": [
+        1.0
+      ],
+      "pdd_weights_2": [
+        1.0
+      ],
+      "amd_over_theta": 1.0
+    },
+    {
+      "k": 50,
+      "theta_max_abs": 1.687538997430238e-14,
+      "amd_max_abs": 1.687538997430238e-14,
+      "pdd_max_abs": 1.687538997430238e-14,
+      "pdd_weights_1": [
+        1.0
+      ],
+      "pdd_weights_2": [
+        1.0
+      ],
+      "amd_over_theta": 1.0
+    },
+    {
+      "k": 100,
+      "theta_max_abs": 1.687538997430238e-14,
+      "amd_max_abs": 1.687538997430238e-14,
+      "pdd_max_abs": 1.687538997430238e-14,
+      "pdd_weights_1": [
+        1.0
+      ],
+      "pdd_weights_2": [
+        1.0
+      ],
+      "amd_over_theta": 1.0
+    },
+    {
+      "k": 200,
+      "theta_max_abs": 1.687538997430238e-14,
+      "amd_max_abs": 1.687538997430238e-14,
+      "pdd_max_abs": 1.687538997430238e-14,
+      "pdd_weights_1": [
+        1.0
+      ],
+      "pdd_weights_2": [
+        1.0
+      ],
+      "amd_over_theta": 1.0
+    },
+    {
+      "k": 400,
+      "theta_max_abs": 1.9539925233402755e-14,
+      "amd_max_abs": 1.9539925233402755e-14,
+      "pdd_max_abs": 1.9539925233402755e-14,
+      "pdd_weights_1": [
+        1.0
+      ],
+      "pdd_weights_2": [
+        1.0
+      ],
+      "amd_over_theta": 1.0
+    },
+    {
+      "k": 1000,
+      "theta_max_abs": 2.3092638912203256e-14,
+      "amd_max_abs": 2.3092638912203256e-14,
+      "pdd_max_abs": 2.3092638912203256e-14,
+      "pdd_weights_1": [
+        1.0
+      ],
+      "pdd_weights_2": [
+        1.0
+      ],
+      "amd_over_theta": 1.0
+    },
+    {
+      "k": 2000,
+      "theta_max_abs": 2.6645352591003757e-14,
+      "amd_max_abs": 2.6645352591003757e-14,
+      "pdd_max_abs": 2.6645352591003757e-14,
+      "pdd_weights_1": [
+        1.0
+      ],
+      "pdd_weights_2": [
+        1.0
+      ],
+      "amd_over_theta": 1.0
+    }
+  ],
+  "verdict": {
+    "amd_separates": false,
+    "amd_max_abs": 2.6645352591003757e-14,
+    "spectral_floor": 2.6645352591003757e-14,
+    "inequivalent_pair_verified": true
+  }
+}

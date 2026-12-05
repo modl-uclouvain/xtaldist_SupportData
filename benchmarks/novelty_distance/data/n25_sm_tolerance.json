@@ -1,0 +1,335 @@
+{
+ "tolerances": {
+  "strict": {
+   "ltol": 0.1,
+   "stol": 0.15,
+   "angle_tol": 3
+  },
+  "default": {
+   "ltol": 0.2,
+   "stol": 0.3,
+   "angle_tol": 5
+  },
+  "loose": {
+   "ltol": 0.3,
+   "stol": 0.5,
+   "angle_tol": 10
+  }
+ },
+ "n": 35000,
+ "n_has_formula": 9284,
+ "n21_copies": 5129,
+ "labels": {
+  "strict": {
+   "copies": 4471,
+   "copies_filtered_fraction": 0.4815812149935373,
+   "matched_pairs": 4610,
+   "sm_errors": 0,
+   "gained_vs_n21": 0,
+   "lost_vs_n21": 658,
+   "copies_without_formula": 0,
+   "per_set_copies": {
+    "test": 157,
+    "gen_mattergen": 398,
+    "gen_diffcsp": 467,
+    "gen_diffcsppp": 574,
+    "gen_cdvae": 24,
+    "gen_adit": 2167,
+    "gen_chemeleon": 684
+   }
+  },
+  "default": {
+   "copies": 5129,
+   "copies_filtered_fraction": 0.5524558380008617,
+   "matched_pairs": 5373,
+   "sm_errors": 0,
+   "gained_vs_n21": 0,
+   "lost_vs_n21": 0,
+   "copies_without_formula": 0,
+   "per_set_copies": {
+    "test": 189,
+    "gen_mattergen": 410,
+    "gen_diffcsp": 484,
+    "gen_diffcsppp": 590,
+    "gen_cdvae": 53,
+    "gen_adit": 2702,
+    "gen_chemeleon": 701
+   }
+  },
+  "loose": {
+   "copies": 5626,
+   "copies_filtered_fraction": 0.605988797931926,
+   "matched_pairs": 5994,
+   "sm_errors": 0,
+   "gained_vs_n21": 497,
+   "lost_vs_n21": 0,
+   "copies_without_formula": 0,
+   "per_set_copies": {
+    "test": 260,
+    "gen_mattergen": 428,
+    "gen_diffcsp": 508,
+    "gen_diffcsppp": 619,
+    "gen_cdvae": 106,
+    "gen_adit": 2978,
+    "gen_chemeleon": 727
+   }
+  }
+ },
+ "auc": {
+  "strict": {
+   "filter_only_auc_all": 0.9211733106226866,
+   "R": {
+    "auc_all": 0.987444283646719,
+    "auc_filtered": 0.920358723343171,
+    "auc_filtered_ci": [
+     0.9143283471605819,
+     0.925663233423167
+    ],
+    "recall_at_prec90_filtered": 0.7418921941400134
+   },
+   "AMD": {
+    "auc_all": 0.9799203354897004,
+    "auc_filtered": 0.8726340997641935,
+    "auc_filtered_ci": [
+     0.8656450912855113,
+     0.8793241461426589
+    ],
+    "recall_at_prec90_filtered": 0.10199060612838291,
+    "auc_diff_R_minus_ci": [
+     0.040789525931552634,
+     0.05420320788049027
+    ]
+   },
+   "PDD": {
+    "auc_all": 0.9872519068606674,
+    "auc_filtered": 0.9191384717534421,
+    "auc_filtered_ci": [
+     0.9133963954984181,
+     0.9246119658504127
+    ],
+    "recall_at_prec90_filtered": 0.3900693357190785,
+    "auc_diff_R_minus_ci": [
+     -0.005636833290667864,
+     0.007341630554587324
+    ]
+   },
+   "GNN": {
+    "auc_all": 0.9764953605424204,
+    "auc_filtered": 0.8509093833367033,
+    "auc_filtered_ci": [
+     0.8430332655710155,
+     0.8584619738846799
+    ],
+    "recall_at_prec90_filtered": 0.01722209796466115,
+    "auc_diff_R_minus_ci": [
+     0.06088689666414478,
+     0.07835924918413761
+    ]
+   },
+   "MACE": {
+    "auc_all": 0.980713283025664,
+    "auc_filtered": 0.8776637892147298,
+    "auc_filtered_ci": [
+     0.8704830475398074,
+     0.8844545025359294
+    ],
+    "recall_at_prec90_filtered": 0.25766047864012526,
+    "auc_diff_R_minus_ci": [
+     0.034674802565877495,
+     0.05129236165780101
+    ]
+   },
+   "ECU": {
+    "auc_all": 0.982486433822902,
+    "auc_filtered": 0.8889109366672301,
+    "auc_filtered_ci": [
+     0.8815566085320798,
+     0.8957742903668726
+    ],
+    "recall_at_prec90_filtered": 0.15813017222097964,
+    "auc_diff_R_minus_ci": [
+     0.02342982550853887,
+     0.03994122428058587
+    ]
+   },
+   "ranking_filtered": [
+    "R",
+    "PDD",
+    "ECU",
+    "MACE",
+    "AMD",
+    "GNN"
+   ]
+  },
+  "default": {
+   "filter_only_auc_all": 0.9304509390378628,
+   "R": {
+    "auc_all": 0.98993114664194,
+    "auc_filtered": 0.927613304775305,
+    "auc_filtered_ci": [
+     0.9219004171367535,
+     0.9325747179842214
+    ],
+    "recall_at_prec90_filtered": 0.8660557613569897
+   },
+   "AMD": {
+    "auc_all": 0.9815323588186202,
+    "auc_filtered": 0.8672329940483774,
+    "auc_filtered_ci": [
+     0.8598691447288208,
+     0.8748070816044854
+    ],
+    "recall_at_prec90_filtered": 0.08890621953597193,
+    "auc_diff_R_minus_ci": [
+     0.05331207387870552,
+     0.06733258906473354
+    ]
+   },
+   "PDD": {
+    "auc_all": 0.9853109189688531,
+    "auc_filtered": 0.8943977040959373,
+    "auc_filtered_ci": [
+     0.887253809973856,
+     0.9013080957106897
+    ],
+    "recall_at_prec90_filtered": 0.35503996880483524,
+    "auc_diff_R_minus_ci": [
+     0.02636202344579694,
+     0.04033965529089847
+    ]
+   },
+   "GNN": {
+    "auc_all": 0.9756437669304975,
+    "auc_filtered": 0.8248989078173028,
+    "auc_filtered_ci": [
+     0.8164509103481323,
+     0.8333823639637357
+    ],
+    "recall_at_prec90_filtered": 0.01501267303567947,
+    "auc_diff_R_minus_ci": [
+     0.09373424493838925,
+     0.11181006042416194
+    ]
+   },
+   "MACE": {
+    "auc_all": 0.9761441900177262,
+    "auc_filtered": 0.8284965343007212,
+    "auc_filtered_ci": [
+     0.8200784114432396,
+     0.8371060546871656
+    ],
+    "recall_at_prec90_filtered": 0.28173133164359526,
+    "auc_diff_R_minus_ci": [
+     0.0900677850435991,
+     0.10868140557788082
+    ]
+   },
+   "ECU": {
+    "auc_all": 0.978445190448127,
+    "auc_filtered": 0.8450388168173284,
+    "auc_filtered_ci": [
+     0.8371035874480909,
+     0.8535679300241084
+    ],
+    "recall_at_prec90_filtered": 0.14369272762721777,
+    "auc_diff_R_minus_ci": [
+     0.07383508596319004,
+     0.09111331281849858
+    ]
+   },
+   "ranking_filtered": [
+    "R",
+    "PDD",
+    "AMD",
+    "ECU",
+    "MACE",
+    "GNN"
+   ]
+  },
+  "loose": {
+   "filter_only_auc_all": 0.9377340505208688,
+   "R": {
+    "auc_all": 0.9901874748378483,
+    "auc_filtered": 0.9212047255021742,
+    "auc_filtered_ci": [
+     0.9152766164065032,
+     0.9270344541470578
+    ],
+    "recall_at_prec90_filtered": 0.8727337362246712
+   },
+   "AMD": {
+    "auc_all": 0.980207193928935,
+    "auc_filtered": 0.8410623604342643,
+    "auc_filtered_ci": [
+     0.8321065414366043,
+     0.8493705206471178
+    ],
+    "recall_at_prec90_filtered": 0.08140774973338073,
+    "auc_diff_R_minus_ci": [
+     0.07262269504594131,
+     0.0878287423763656
+    ]
+   },
+   "PDD": {
+    "auc_all": 0.9827758301310501,
+    "auc_filtered": 0.8616886917084371,
+    "auc_filtered_ci": [
+     0.8528401623352468,
+     0.8695154423843441
+    ],
+    "recall_at_prec90_filtered": 0.3446498400284394,
+    "auc_diff_R_minus_ci": [
+     0.052160712077422976,
+     0.06718168010764218
+    ]
+   },
+   "GNN": {
+    "auc_all": 0.9743367382047736,
+    "auc_filtered": 0.7939221837143295,
+    "auc_filtered_ci": [
+     0.7844425218899184,
+     0.8031017676150772
+    ],
+    "recall_at_prec90_filtered": 0.02630643441166015,
+    "auc_diff_R_minus_ci": [
+     0.11799104570088687,
+     0.13680066748720643
+    ]
+   },
+   "MACE": {
+    "auc_all": 0.9742096309891549,
+    "auc_filtered": 0.7929015037385007,
+    "auc_filtered_ci": [
+     0.7840376540611067,
+     0.8021631049640966
+    ],
+    "recall_at_prec90_filtered": 0.3162104514752933,
+    "auc_diff_R_minus_ci": [
+     0.11866794577334931,
+     0.13795345996290426
+    ]
+   },
+   "ECU": {
+    "auc_all": 0.9762208301481141,
+    "auc_filtered": 0.8090515759351304,
+    "auc_filtered_ci": [
+     0.8001438066610329,
+     0.8179660716129799
+    ],
+    "recall_at_prec90_filtered": 0.2755065766086029,
+    "auc_diff_R_minus_ci": [
+     0.10330085539445764,
+     0.12147086368869028
+    ]
+   },
+   "ranking_filtered": [
+    "R",
+    "PDD",
+    "AMD",
+    "ECU",
+    "GNN",
+    "MACE"
+   ]
+  }
+ }
+}

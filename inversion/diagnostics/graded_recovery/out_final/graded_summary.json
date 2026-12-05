@@ -1,0 +1,234 @@
+{
+ "levels": [
+  [
+   0.2,
+   0.3,
+   5
+  ],
+  [
+   0.25,
+   0.4,
+   7
+  ],
+  [
+   0.3,
+   0.5,
+   10
+  ],
+  [
+   0.35,
+   0.6,
+   10
+  ],
+  [
+   0.4,
+   0.8,
+   15
+  ],
+  [
+   0.5,
+   1.0,
+   20
+  ]
+ ],
+ "runs": {
+  "eval_retr": {
+   "n": 950,
+   "success": 762,
+   "ladder": {
+    "returned": 891,
+    "readable": 891,
+    "composition": 864,
+    "sg_equal": 854,
+    "framework": 788
+   },
+   "match_curve": [
+    0.8021052631578948,
+    0.8021052631578948,
+    0.8063157894736842,
+    0.8084210526315789,
+    0.8263157894736842,
+    0.8642105263157894
+   ],
+   "curve_area": 0.8152631578947368,
+   "rms_median_matched": 1.3112293582663586e-06,
+   "failures": {
+    "n": 188,
+    "framework": 26,
+    "match_any_level": 59,
+    "relaxed": 104,
+    "match_after_relax": 12,
+    "dE_relaxed_median": 0.039919522457782186
+   },
+   "control_successes": {
+    "relaxed": 50,
+    "match_after_relax": 50
+   }
+  },
+  "eval_search": {
+   "n": 950,
+   "success": 609,
+   "ladder": {
+    "returned": 858,
+    "readable": 858,
+    "composition": 821,
+    "sg_equal": 811,
+    "framework": 667
+   },
+   "match_curve": [
+    0.6410526315789473,
+    0.6484210526315789,
+    0.6568421052631579,
+    0.6610526315789473,
+    0.7031578947368421,
+    0.791578947368421
+   ],
+   "curve_area": 0.6771578947368422,
+   "rms_median_matched": 6.859591264376483e-07,
+   "failures": {
+    "n": 341,
+    "framework": 58,
+    "match_any_level": 143,
+    "relaxed": 214,
+    "match_after_relax": 21,
+    "dE_relaxed_median": 0.07127203099661683
+   },
+   "control_successes": {
+    "relaxed": 50,
+    "match_after_relax": 50
+   }
+  },
+  "heldout_retr": {
+   "n": 504,
+   "success": 163,
+   "ladder": {
+    "returned": 450,
+    "readable": 450,
+    "composition": 353,
+    "sg_equal": 210,
+    "framework": 202
+   },
+   "match_curve": [
+    0.32341269841269843,
+    0.3412698412698413,
+    0.3551587301587302,
+    0.36706349206349204,
+    0.4384920634920635,
+    0.5515873015873016
+   ],
+   "curve_area": 0.38789682539682546,
+   "rms_median_matched": 0.011931422444435057,
+   "failures": {
+    "n": 341,
+    "framework": 39,
+    "match_any_level": 115,
+    "relaxed": 194,
+    "match_after_relax": 5,
+    "dE_relaxed_median": 0.11582339816986753
+   },
+   "control_successes": {
+    "relaxed": 50,
+    "match_after_relax": 50
+   }
+  },
+  "heldout_search": {
+   "n": 504,
+   "success": 150,
+   "ladder": {
+    "returned": 445,
+    "readable": 445,
+    "composition": 348,
+    "sg_equal": 202,
+    "framework": 188
+   },
+   "match_curve": [
+    0.2976190476190476,
+    0.3134920634920635,
+    0.3273809523809524,
+    0.3412698412698413,
+    0.39880952380952384,
+    0.5138888888888888
+   ],
+   "curve_area": 0.3573412698412698,
+   "rms_median_matched": 0.019044656274243184,
+   "failures": {
+    "n": 354,
+    "framework": 38,
+    "match_any_level": 109,
+    "relaxed": 199,
+    "match_after_relax": 5,
+    "dE_relaxed_median": 0.117311429392287
+   },
+   "control_successes": {
+    "relaxed": 50,
+    "match_after_relax": 49
+   }
+  },
+  "t3_retr": {
+   "n": 450,
+   "success": 126,
+   "ladder": {
+    "returned": 384,
+    "readable": 384,
+    "composition": 234,
+    "sg_equal": 234,
+    "framework": 172
+   },
+   "match_curve": [
+    0.28,
+    0.2822222222222222,
+    0.2866666666666667,
+    0.29777777777777775,
+    0.3488888888888889,
+    0.41555555555555557
+   ],
+   "curve_area": 0.31266666666666665,
+   "rms_median_matched": 0.003591746393602258,
+   "failures": {
+    "n": 324,
+    "framework": 46,
+    "match_any_level": 61,
+    "relaxed": 112,
+    "match_after_relax": 3,
+    "dE_relaxed_median": 0.0857697625335554
+   },
+   "control_successes": {
+    "relaxed": 50,
+    "match_after_relax": 49
+   }
+  },
+  "t3_search": {
+   "n": 450,
+   "success": 124,
+   "ladder": {
+    "returned": 382,
+    "readable": 382,
+    "composition": 232,
+    "sg_equal": 228,
+    "framework": 173
+   },
+   "match_curve": [
+    0.27555555555555555,
+    0.2777777777777778,
+    0.28444444444444444,
+    0.3,
+    0.3488888888888889,
+    0.4177777777777778
+   ],
+   "curve_area": 0.3115555555555555,
+   "rms_median_matched": 0.003624817979566133,
+   "failures": {
+    "n": 326,
+    "framework": 49,
+    "match_any_level": 64,
+    "relaxed": 115,
+    "match_after_relax": 4,
+    "dE_relaxed_median": 0.08940085233399397
+   },
+   "control_successes": {
+    "relaxed": 50,
+    "match_after_relax": 47
+   }
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "embedding": {
+  "n_elements": 89,
+  "dim": 832,
+  "norm_min": 0.9999999999999998,
+  "norm_max": 1.0000000000000002,
+  "pair_median": 1.4512676906437163,
+  "pair_p10": 1.2458960374415322,
+  "pair_p90": 1.535731584946463
+ },
+ "copy_distance": {
+  "test": {
+   "n_copies_with_same_formula_train": 186,
+   "median": 0.040947342047845336,
+   "frac_below_0.01": 0.08064516129032258
+  },
+  "gen_mattergen": {
+   "n_copies_with_same_formula_train": 408,
+   "median": 0.011753453643449596,
+   "frac_below_0.01": 0.41421568627450983
+  },
+  "gen_diffcsp": {
+   "n_copies_with_same_formula_train": 472,
+   "median": 0.01726921907948542,
+   "frac_below_0.01": 0.3622881355932203
+  },
+  "gen_diffcsppp": {
+   "n_copies_with_same_formula_train": 582,
+   "median": 0.0145637980282739,
+   "frac_below_0.01": 0.37285223367697595
+  },
+  "gen_cdvae": {
+   "n_copies_with_same_formula_train": 43,
+   "median": 0.2669545752601097,
+   "frac_below_0.01": 0.0
+  },
+  "gen_adit": {
+   "n_copies_with_same_formula_train": 2688,
+   "median": 0.03363701344976522,
+   "frac_below_0.01": 0.000744047619047619
+  },
+  "gen_chemeleon": {
+   "n_copies_with_same_formula_train": 691,
+   "median": 0.0066877603306501054,
+   "frac_below_0.01": 0.6034732272069464
+  }
+ },
+ "composition": {
+  "n_records": 829,
+  "frac_equal_label": 0.9794933655006032
+ }
+}

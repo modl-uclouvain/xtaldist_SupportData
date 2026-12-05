@@ -1,0 +1,134 @@
+{
+  "rq1": {
+    "MatterVial Atomic-level Static (832D)": {
+      "Metal/Non-metal": 0.9549019607843137,
+      "Period": 0.5388888888888889,
+      "Block (s/p/d/f)": 0.9888888888888889,
+      "Transition metal": 0.9542483660130718
+    },
+    "Pettifor": {
+      "Metal/Non-metal": 0.8098039215686275,
+      "Period": 0.32601010101010097,
+      "Block (s/p/d/f)": 0.7758169934640524,
+      "Transition metal": 0.6516339869281045
+    },
+    "Substitution": {
+      "Metal/Non-metal": 0.9882352941176471,
+      "Period": 0.3474747474747475,
+      "Block (s/p/d/f)": 0.9437908496732026,
+      "Transition metal": 0.9098039215686274
+    },
+    "Random": {
+      "Metal/Non-metal": 0.7529411764705882,
+      "Period": 0.303030303030303,
+      "Block (s/p/d/f)": 0.4718954248366013,
+      "Transition metal": 0.5947712418300654
+    }
+  },
+  "rq2": {
+    "MatterVial Atomic-level Static (832D)": {
+      "Electronegativity": 0.20293466223698783,
+      "Atomic radius": 0.17549019607843136,
+      "Period": 0.09064562154449796,
+      "Group": 0.3312377385411093
+    },
+    "Pettifor": {
+      "Electronegativity": 0.2280823181985972,
+      "Atomic radius": 0.12852474323062557,
+      "Period": 0.09532726948457286,
+      "Group": 0.3751560549313358
+    },
+    "Substitution": {
+      "Electronegativity": 0.18558508674787744,
+      "Atomic radius": 0.13935574229691877,
+      "Period": 0.0867219546994828,
+      "Group": 0.2807205279115391
+    },
+    "Random": {
+      "Electronegativity": 0.04521963824289406,
+      "Atomic radius": 0.038562091503267976,
+      "Period": 0.03277153558052435,
+      "Group": 0.03651685393258427
+    }
+  },
+  "rq3": {
+    "MatterVial Atomic-level Static (832D)": {
+      "k_values": [
+        5,
+        10,
+        20
+      ],
+      "trustworthiness": [
+        0.9863226522402553,
+        0.9668118932966445,
+        0.9352155958897532
+      ],
+      "continuity": []
+    },
+    "Pettifor": {
+      "k_values": [
+        5,
+        10,
+        20
+      ],
+      "trustworthiness": [
+        0.9978915244832848,
+        0.9985171596728579,
+        0.9969461250360127
+      ],
+      "continuity": []
+    },
+    "Substitution": {
+      "k_values": [
+        5,
+        10,
+        20
+      ],
+      "trustworthiness": [
+        0.8852267998335415,
+        0.8474050294275013,
+        0.7920099875156055
+      ],
+      "continuity": []
+    },
+    "Random": {
+      "k_values": [
+        5,
+        10,
+        20
+      ],
+      "trustworthiness": [
+        0.7405187959495076,
+        0.6745241916991516,
+        0.6186113511956208
+      ],
+      "continuity": []
+    }
+  },
+  "rq4": {
+    "MatterVial Atomic-level Static (832D)": {
+      "top1_accuracy": 0.7391304347826086,
+      "top3_accuracy": 0.9130434782608695,
+      "answered": 23,
+      "correct_top1": 17
+    },
+    "Pettifor": {
+      "top1_accuracy": 0.34782608695652173,
+      "top3_accuracy": 0.5652173913043478,
+      "answered": 23,
+      "correct_top1": 8
+    },
+    "Substitution": {
+      "top1_accuracy": 0.43478260869565216,
+      "top3_accuracy": 0.6521739130434783,
+      "answered": 23,
+      "correct_top1": 10
+    },
+    "Random": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.08695652173913043,
+      "answered": 23,
+      "correct_top1": 0
+    }
+  }
+}

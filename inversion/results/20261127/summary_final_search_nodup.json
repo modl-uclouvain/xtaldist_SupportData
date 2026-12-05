@@ -1,0 +1,129 @@
+{
+ "run": "../xtaldist_inv/final_cc/results_eval_search",
+ "n": 950,
+ "overall": {
+  "success": 0.6410526315789473,
+  "timeout": 0.07578947368421053,
+  "no_lattice": 0.021052631578947368
+ },
+ "by_n": {
+  "2": {
+   "count": 50,
+   "success": 0.98,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "3": {
+   "count": 50,
+   "success": 1.0,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "4": {
+   "count": 50,
+   "success": 0.98,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "5": {
+   "count": 50,
+   "success": 0.98,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "6": {
+   "count": 50,
+   "success": 0.9,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "7": {
+   "count": 50,
+   "success": 0.9,
+   "timeout": 0.0,
+   "no_lattice": 0.02
+  },
+  "8": {
+   "count": 50,
+   "success": 0.8,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "9": {
+   "count": 50,
+   "success": 0.58,
+   "timeout": 0.0,
+   "no_lattice": 0.12
+  },
+  "10": {
+   "count": 50,
+   "success": 0.6,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "11": {
+   "count": 50,
+   "success": 0.6,
+   "timeout": 0.0,
+   "no_lattice": 0.06
+  },
+  "12": {
+   "count": 50,
+   "success": 0.3,
+   "timeout": 0.22,
+   "no_lattice": 0.04
+  },
+  "13": {
+   "count": 50,
+   "success": 0.62,
+   "timeout": 0.08,
+   "no_lattice": 0.0
+  },
+  "14": {
+   "count": 50,
+   "success": 0.36,
+   "timeout": 0.12,
+   "no_lattice": 0.02
+  },
+  "15": {
+   "count": 50,
+   "success": 0.52,
+   "timeout": 0.26,
+   "no_lattice": 0.04
+  },
+  "16": {
+   "count": 50,
+   "success": 0.38,
+   "timeout": 0.18,
+   "no_lattice": 0.0
+  },
+  "17": {
+   "count": 50,
+   "success": 0.48,
+   "timeout": 0.1,
+   "no_lattice": 0.06
+  },
+  "18": {
+   "count": 50,
+   "success": 0.42,
+   "timeout": 0.14,
+   "no_lattice": 0.0
+  },
+  "19": {
+   "count": 50,
+   "success": 0.48,
+   "timeout": 0.26,
+   "no_lattice": 0.02
+  },
+  "20": {
+   "count": 50,
+   "success": 0.3,
+   "timeout": 0.08,
+   "no_lattice": 0.02
+  }
+ },
+ "overall_without_train_duplicates": {
+  "n": 916,
+  "success": 0.6364628820960698
+ }
+}

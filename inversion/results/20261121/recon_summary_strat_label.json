@@ -1,0 +1,129 @@
+{
+ "run": "results/20261121/recon_strat_label",
+ "n": 950,
+ "overall": {
+  "success": 0.4568421052631579,
+  "timeout": 0.1231578947368421,
+  "no_lattice": 0.00631578947368421
+ },
+ "by_n": {
+  "2": {
+   "count": 50,
+   "success": 0.86,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "3": {
+   "count": 50,
+   "success": 0.92,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "4": {
+   "count": 50,
+   "success": 0.84,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "5": {
+   "count": 50,
+   "success": 0.6,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "6": {
+   "count": 50,
+   "success": 0.62,
+   "timeout": 0.0,
+   "no_lattice": 0.02
+  },
+  "7": {
+   "count": 50,
+   "success": 0.4,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "8": {
+   "count": 50,
+   "success": 0.58,
+   "timeout": 0.0,
+   "no_lattice": 0.02
+  },
+  "9": {
+   "count": 50,
+   "success": 0.44,
+   "timeout": 0.02,
+   "no_lattice": 0.0
+  },
+  "10": {
+   "count": 50,
+   "success": 0.54,
+   "timeout": 0.02,
+   "no_lattice": 0.02
+  },
+  "11": {
+   "count": 50,
+   "success": 0.2,
+   "timeout": 0.38,
+   "no_lattice": 0.0
+  },
+  "12": {
+   "count": 50,
+   "success": 0.04,
+   "timeout": 0.34,
+   "no_lattice": 0.0
+  },
+  "13": {
+   "count": 50,
+   "success": 0.46,
+   "timeout": 0.18,
+   "no_lattice": 0.0
+  },
+  "14": {
+   "count": 50,
+   "success": 0.24,
+   "timeout": 0.12,
+   "no_lattice": 0.02
+  },
+  "15": {
+   "count": 50,
+   "success": 0.34,
+   "timeout": 0.18,
+   "no_lattice": 0.04
+  },
+  "16": {
+   "count": 50,
+   "success": 0.2,
+   "timeout": 0.4,
+   "no_lattice": 0.0
+  },
+  "17": {
+   "count": 50,
+   "success": 0.48,
+   "timeout": 0.14,
+   "no_lattice": 0.0
+  },
+  "18": {
+   "count": 50,
+   "success": 0.24,
+   "timeout": 0.2,
+   "no_lattice": 0.0
+  },
+  "19": {
+   "count": 50,
+   "success": 0.4,
+   "timeout": 0.32,
+   "no_lattice": 0.0
+  },
+  "20": {
+   "count": 50,
+   "success": 0.28,
+   "timeout": 0.04,
+   "no_lattice": 0.0
+  }
+ },
+ "overall_without_train_duplicates": {
+  "n": 916,
+  "success": 0.4497816593886463
+ }
+}

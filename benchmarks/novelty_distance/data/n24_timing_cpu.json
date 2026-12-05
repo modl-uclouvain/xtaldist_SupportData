@@ -1,0 +1,7 @@
+{
+ "mode": "cpu",
+ "n": 1000,
+ "R_1core_s_per_structure": 0.4480446171760559,
+ "R_32core_s_total": 19.481098175048828,
+ "R_nn_search_s_per_query_27k": 0.008756991147994995
+}

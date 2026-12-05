@@ -1,0 +1,18 @@
+{
+ "checkpoint": "n_sg/checkpoints_n_sg_v20261117/best_model.pt",
+ "epoch": 9,
+ "n_common": 65915,
+ "n_evaluated": 65428,
+ "evaluable_rows": {
+  "count_top1": 0.9905086504682072,
+  "count_top3": 0.9997248884269732,
+  "sg_top1": 0.9486152714721555,
+  "sg_top3": 0.9864278289947735
+ },
+ "all_rows_nan_lattice_as_failure": {
+  "count_top1": 0.9831904723178923,
+  "count_top3": 0.9923386179170144,
+  "sg_top1": 0.941606614304486,
+  "sg_top3": 0.9791398011904733
+ }
+}

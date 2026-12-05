@@ -1,0 +1,72 @@
+{
+ "M1": {
+  "n_pairs": 50,
+  "stretch_median": {
+   "polymorph": 0.558,
+   "substitution": 0.066
+  },
+  "rms_disp_median": {
+   "polymorph": 1.24,
+   "substitution": 0.054
+  },
+  "z_all_t05": {
+   "polymorph": 12.0344,
+   "substitution": 2.2717
+  },
+  "z_geolat_t05": {
+   "polymorph": 10.2626,
+   "substitution": 0.2342
+  },
+  "polymorph": {
+   "images": 60,
+   "p1_or_pm1_symprec_0.1": 51,
+   "nearest_is_A_t025": 19,
+   "nearest_is_B_t075": 18,
+   "nearest_is_endpoint_t05": 10,
+   "nearest_d_t05_median": 6.391775312798195
+  },
+  "substitution": {
+   "images": 90,
+   "p1_or_pm1_symprec_0.1": 6,
+   "nearest_is_A_t025": 13,
+   "nearest_is_B_t075": 10,
+   "nearest_is_endpoint_t05": 3,
+   "nearest_d_t05_median": 1.8989287754319153
+  }
+ },
+ "M2_final": {
+  "polymorph": {
+   "rows": 60,
+   "decoded": 60,
+   "interior": 40,
+   "interior_match_img": 16,
+   "interior_loose_img": 19,
+   "interior_match_endpoint": 0,
+   "exact_geometry": 18,
+   "p1_or_pm1": 38,
+   "valid": 59,
+   "ordered": 48,
+   "relaxed": 48,
+   "dE_relax_median": 0.0062447694685965,
+   "dE_relax_le_0.005": 23,
+   "img_dE_sp_median_by_t": {
+    "0.25": 0.3249937506037195,
+    "0.5": 0.6528245251693556,
+    "0.75": 0.3361111401545937
+   },
+   "img_dE_relax_median": -0.00174075463780275
+  },
+  "substitution": {
+   "rows": 90,
+   "decoded": 90,
+   "interior": 60,
+   "interior_match_img": 16,
+   "interior_loose_img": 16,
+   "interior_match_endpoint": 0,
+   "exact_geometry": 62,
+   "p1_or_pm1": 7,
+   "valid": 89,
+   "ordered": 51
+  }
+ }
+}

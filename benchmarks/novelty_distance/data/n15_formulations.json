@@ -1,0 +1,166 @@
+{
+ "labels": "n14_copy_fair_v2",
+ "n_copies": 5070,
+ "forms": {
+  "F0": {
+   "norm": "inf",
+   "relabel": {
+    "n": 1000,
+    "median": 0.02399124176266093,
+    "noise003_median": 0.01162743346887496,
+    "auc_relabel_vs_noise003": 0.7728459999999999
+   },
+   "copy_auc_nn_any": 0.7471042030352216,
+   "copy_auc_same_formula": 0.9900817192779207,
+   "closest5pct": {
+    "threshold": 0.0035704337933645976,
+    "frac_different_formula": 0.8691428571428571,
+    "frac_copies": 0.2754285714285714
+   }
+  },
+  "F1": {
+   "norm": "inf",
+   "relabel": {
+    "n": 1000,
+    "median": 0.034715978058917185,
+    "noise003_median": 0.011714305799718772,
+    "auc_relabel_vs_noise003": 0.8807849999999999
+   },
+   "copy_auc_nn_any": 0.7529466256241553,
+   "copy_auc_same_formula": 0.9900490658347452,
+   "closest5pct": {
+    "threshold": 0.004231898757782964,
+    "frac_different_formula": 0.8017142857142857,
+    "frac_copies": 0.32685714285714285
+   }
+  },
+  "F2": {
+   "norm": "inf",
+   "relabel": {
+    "n": 1000,
+    "median": 0.019931544781205825,
+    "noise003_median": 0.012269344625280232,
+    "auc_relabel_vs_noise003": 0.657885
+   },
+   "copy_auc_nn_any": 0.7255147546774163,
+   "copy_auc_same_formula": 0.9894829190530698,
+   "closest5pct": {
+    "threshold": 0.0025167291512863343,
+    "frac_different_formula": 0.96,
+    "frac_copies": 0.1982857142857143
+   }
+  },
+  "F3": {
+   "norm": "inf",
+   "relabel": {
+    "n": 1000,
+    "median": 0.03275590031490305,
+    "noise003_median": 0.007898115251697146,
+    "auc_relabel_vs_noise003": 0.9368519999999999
+   },
+   "copy_auc_nn_any": 0.7831152966389031,
+   "copy_auc_same_formula": 0.9909423006080592,
+   "closest5pct": {
+    "threshold": 0.00434005629827876,
+    "frac_different_formula": 0.7857142857142857,
+    "frac_copies": 0.34285714285714286
+   }
+  },
+  "F4": {
+   "norm": "inf",
+   "relabel": {
+    "n": 1000,
+    "median": 0.0394794378881928,
+    "noise003_median": 0.0008933611069665377,
+    "auc_relabel_vs_noise003": 0.7760035
+   },
+   "copy_auc_nn_any": 0.7380409845194343,
+   "copy_auc_same_formula": 0.9807836958162074,
+   "closest5pct": {
+    "threshold": 0.0037784209757341426,
+    "frac_different_formula": 0.8,
+    "frac_copies": 0.3394285714285714
+   }
+  },
+  "F5": {
+   "norm": "l2",
+   "relabel": {
+    "n": 1000,
+    "median": 0.7648567933527213,
+    "noise003_median": 0.6762215423071785,
+    "auc_relabel_vs_noise003": 0.563786
+   },
+   "copy_auc_nn_any": 0.7287378307437934,
+   "copy_auc_same_formula": 0.9896216286390795,
+   "closest5pct": {
+    "threshold": 0.1604472480826921,
+    "frac_different_formula": 0.8302857142857143,
+    "frac_copies": 0.25542857142857145
+   }
+  },
+  "F6": {
+   "norm": "inf",
+   "relabel": {
+    "n": 1000,
+    "median": 0.02053005036028635,
+    "noise003_median": 0.007320709627349542,
+    "auc_relabel_vs_noise003": 0.813224
+   },
+   "copy_auc_nn_any": 0.6981189705631351,
+   "copy_auc_same_formula": 0.9800640416066152,
+   "closest5pct": {
+    "threshold": 0.0021709045623085955,
+    "frac_different_formula": 0.8502857142857143,
+    "frac_copies": 0.31542857142857145
+   }
+  },
+  "F7": {
+   "norm": "inf",
+   "relabel": {
+    "n": 1000,
+    "median": 0.013816511866718673,
+    "noise003_median": 0.0029941988950330234,
+    "auc_relabel_vs_noise003": 0.8604209999999999
+   },
+   "copy_auc_nn_any": 0.7325591864251302,
+   "copy_auc_same_formula": 0.984001631683659,
+   "closest5pct": {
+    "threshold": 0.001262008020785213,
+    "frac_different_formula": 0.8988571428571429,
+    "frac_copies": 0.2937142857142857
+   }
+  },
+  "F9": {
+   "norm": "l2",
+   "relabel": {
+    "n": 1000,
+    "median": 6.282885643082052,
+    "noise003_median": 2.0025298206702824,
+    "auc_relabel_vs_noise003": 0.938709
+   },
+   "copy_auc_nn_any": 0.780339740788994,
+   "copy_auc_same_formula": 0.9890199222248363,
+   "closest5pct": {
+    "threshold": 0.6901028900558699,
+    "frac_different_formula": 0.44285714285714284,
+    "frac_copies": 0.552
+   }
+  },
+  "F10": {
+   "norm": "inf",
+   "relabel": {
+    "n": 1000,
+    "median": 0.014253884025623054,
+    "noise003_median": 0.011572288382211637,
+    "auc_relabel_vs_noise003": 0.596085
+   },
+   "copy_auc_nn_any": 0.6963249488780858,
+   "copy_auc_same_formula": 0.9860055580048384,
+   "closest5pct": {
+    "threshold": 0.0032212271195521,
+    "frac_different_formula": 0.8274285714285714,
+    "frac_copies": 0.3028571428571429
+   }
+  }
+ }
+}
