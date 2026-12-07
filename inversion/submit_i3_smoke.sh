@@ -13,7 +13,7 @@ set -uo pipefail
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
 OV=/path/to/xtaldist_workspace/conda_envs/cudnn98_overlay/nvidia/cudnn/lib
 export LD_LIBRARY_PATH=$OV:${LD_LIBRARY_PATH:-}; export LD_PRELOAD=$OV/libcudnn.so.9
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 ARGS="--nsg_checkpoint n_sg/checkpoints_n_sg/best_model.pt
   --wyckoff_checkpoint wyckoff/checkpoints_wyckoff_ranker/best_model.pt

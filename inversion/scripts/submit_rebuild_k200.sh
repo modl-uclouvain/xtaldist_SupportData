@@ -14,7 +14,7 @@ set -euo pipefail
 SPLIT=$1
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 $PYTHON -u scripts/rebuild_cache.py --split $SPLIT --n-workers $SLURM_CPUS_PER_TASK \
   --k 200 --k_lat 200 --chem_dim 40 --pca_dim 40 \

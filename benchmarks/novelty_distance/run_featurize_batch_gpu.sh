@@ -8,11 +8,11 @@
 #SBATCH --mem=60G
 #SBATCH --time=24:00:00
 #SBATCH --job-name=nd_feat_batch
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/featbatch_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/featbatch_%j.out
 #SBATCH --array=0-99
 
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 GS="${GSDIR:-$ND/data/gen_sets/mp20}"
 OUT="${OUTDIR:-$ND/data/features/b2_mp20}"
 WHICH="${WHICH:-mace_proj128,cftd_gnn}"

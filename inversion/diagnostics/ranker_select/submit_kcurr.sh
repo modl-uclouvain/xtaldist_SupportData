@@ -11,6 +11,6 @@
 # 8 checkpoint evaluations x 2 splits x 2000 rows; measured ~10 s each (sel_17062595) -> ~5 min with loading; 30 min.
 # Results are written after every evaluation.
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd /path/to/xtaldist_workspace/xtaldist_development/diagnostics/ranker_select
 $PYTHON -u ranker_select.py --sets k200_kcurr k50_kcurr --out ranker_select_kcurr.json

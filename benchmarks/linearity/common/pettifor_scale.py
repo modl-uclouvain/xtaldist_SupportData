@@ -19,7 +19,8 @@ import json
 from pathlib import Path
 
 _HERE = Path(__file__).resolve().parent
-_XTALDIST_DATA = _HERE.parents[2] / "data" / "mod_petti.json"  # XTALDIST/data
+from xtaldist.embeddings import DATA_DIR as _XTALDIST_DATA_DIR  # package element tables
+_XTALDIST_DATA = _XTALDIST_DATA_DIR / "mod_petti.json"
 
 
 def _load_pettifor() -> tuple[list[str], dict[str, int], dict[int, str]]:

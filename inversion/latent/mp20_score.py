@@ -46,7 +46,7 @@ VARS = ["A_search", "A_retr", "B_search", "B_retr"]
 OUT = HERE / "l3" / "gen_mp20"
 C = INV / "common" / "cache" / "{}_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5"
 C_MP20 = INV / "cache" / "mp20_{}_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5"
-REPO = Path(os.environ.get("XTALDIST_REPO", INV.parent / "XTALDIST"))
+REPO = Path(os.environ.get("XTALDIST_REPO", INV.parent / "xtaldist-dev"))
 
 
 def vn(var, suf):

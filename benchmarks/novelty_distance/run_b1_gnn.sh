@@ -6,7 +6,7 @@
 #SBATCH --mem=60G
 #SBATCH --job-name=b1_gnn
 
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 
 echo "=== a0 ==="
 /path/to/xtaldist_workspace/xtaldist_env/bin/python b1_gnn_tnovd.py --scale a0 --n-jobs 14 2>&1

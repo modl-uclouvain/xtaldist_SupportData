@@ -11,7 +11,7 @@
 # (2) full-size timing + reproduction check (clean_test, b=0, c=0 only;
 #     expect tau=0.4519, M=3.377, clean_test total=2.433 from n1 JSON).
 set -euo pipefail
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 PY=/path/to/xtaldist_workspace/xtaldist_env/bin/python
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 "$PY" b11b_tnovd_uncertainty_ref.py --limit 600 --n-bootstrap 3 --n-calib 2 --n-jobs 4 --tag _debug

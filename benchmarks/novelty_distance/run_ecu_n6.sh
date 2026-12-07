@@ -9,7 +9,7 @@
 #SBATCH --time=4:00:00
 #SBATCH --output=logs/ecu_n6_%j.out
 
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 PY=/path/to/xtaldist_workspace/ecumetric_env/bin/python
 mkdir -p data/n6_cache/qfeats_ecu
 

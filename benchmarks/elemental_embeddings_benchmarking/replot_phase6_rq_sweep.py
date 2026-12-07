@@ -11,7 +11,7 @@ matplotlib.use("Agg")
 
 _HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE))
-sys.path.insert(0, str(_HERE.parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(_HERE.parent / "xtaldist-dev" / "src"))
 
 from phase6_pca_shootout import _plot_rq_sweep, _json_safe, K_VALUES
 

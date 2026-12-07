@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[2] / "XTALDIST" / "inversion" / "diagnostics" / "failure_modes"))
+sys.path.insert(0, str(HERE.parents[2] / "xtaldist-dev" / "inversion" / "diagnostics" / "failure_modes"))
 from failure_modes import category  # noqa: E402
 
 recs = {}

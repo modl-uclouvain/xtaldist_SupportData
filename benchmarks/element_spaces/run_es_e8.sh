@@ -13,7 +13,7 @@
 # G4 G8 G12 G8c C8 P8 S8 G8_raw, registered e8 settings, one tagged file each in results/
 # (never the registered figures/e8_hierarchy*.json).
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 use_xtaldist
 cd "$REPO/benchmarks/metric_properties"
 COMMON=(--splits train --n-families 100 --n-reps 3 --k 50 --n-boot 4000 --seed 23 --max-sites 12

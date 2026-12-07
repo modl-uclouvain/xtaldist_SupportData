@@ -78,7 +78,7 @@ Tasks
 Outputs: figures/e4_chirality.json
 
 Run:
-  cd XTALDIST/benchmarks/metric_properties
+  cd xtaldist-dev/benchmarks/metric_properties
   PYTHONPATH=../../src python3 e4_chirality.py --splits train val test \\
       --k 100 --k-lat 100 --n-jobs 128
 """

@@ -14,7 +14,7 @@
 set -euo pipefail
 HERE="${SLURM_SUBMIT_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
 source /path/to/xtaldist_workspace/novelty_env/bin/activate
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd "$HERE"
 python -c "import torch,sys; sys.exit(0 if torch.cuda.is_available() else 1)" || { echo "no CUDA"; exit 1; }
 echo "Start: $(date)"

@@ -11,7 +11,7 @@
 #SBATCH --error=logs/%x_%j.err
 # J9: RQ1-RQ4 on the 84 well-determined elements -> elemental_embeddings/phase10_gm_rq.json
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 use_xtaldist
 B=$REPO/benchmarks/elemental_embeddings_benchmarking
 echo "Start $(date)"

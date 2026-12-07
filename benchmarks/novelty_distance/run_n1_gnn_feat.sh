@@ -8,10 +8,10 @@
 #SBATCH --mem=60G
 #SBATCH --time=04:00:00
 #SBATCH --job-name=n1_gnn_feat
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/n1gnn_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/n1gnn_%j.out
 
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 OUT="$ND/data/features/n1_gnn"
 cd "$ND"
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1

@@ -13,5 +13,5 @@ for i in "${!CL[@]}"; do
     bash stage2_solver/slurm/run_s2_recon.sh
 done
 $PY -u stage2_solver/tests/t6_check.py stage2_solver/results_eval_t6 final_cc/rows/eval "${CL[@]}"
-XTALDIST_INV=$INV $PY -u /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/inversion/scripts/stage2_pipeline_summary_20261201.py \
+XTALDIST_INV=$INV $PY -u /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/inversion/scripts/stage2_pipeline_summary_20261201.py \
   --b1 stage2_solver/results_eval_t6 --b2 none --b1-long none --out $S2/results_eval_t6/pipeline_summary_t6.json --force

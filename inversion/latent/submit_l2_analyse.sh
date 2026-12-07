@@ -16,6 +16,6 @@ conda activate orb_env
 module purge
 module load EasyBuild/2024a CUDA/12.6.0 cuDNN/9.5.0.50-CUDA-12.6.0
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
-export OMP_NUM_THREADS=8 JAX_PLATFORMS=cpu PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src
+export OMP_NUM_THREADS=8 JAX_PLATFORMS=cpu PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src
 python -c 'import torch; print("cuda", torch.cuda.is_available())'
 python -u latent/l2_analyse.py --results ${RESULTS:-latent/results_l2} --mace --device cuda

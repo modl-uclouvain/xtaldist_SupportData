@@ -40,7 +40,7 @@ import pandas as pd
 from scipy.spatial.distance import pdist, squareform
 
 _HERE = Path(__file__).parent
-_REPO_ROOT = _HERE.parent.parent  # XTALDIST/
+_REPO_ROOT = _HERE.parent.parent  # xtaldist-dev/
 _BENCHMARKS_JARVIS = _REPO_ROOT / "benchmarks" / "jarvis"
 _XTALDIST_SRC = _REPO_ROOT / "src"
 sys.path.insert(0, str(_BENCHMARKS_JARVIS))

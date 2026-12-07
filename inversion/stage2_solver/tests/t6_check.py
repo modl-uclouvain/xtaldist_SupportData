@@ -14,7 +14,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(HERE.parent / "diagnostics" / "failure_modes"))
-sys.path.insert(0, str(HERE.parents[1] / "XTALDIST" / "inversion" / "diagnostics" / "failure_modes"))
+sys.path.insert(0, str(HERE.parents[1] / "xtaldist-dev" / "inversion" / "diagnostics" / "failure_modes"))
 from failure_modes import category  # noqa: E402
 
 root, prefix, cells = Path(sys.argv[1]), sys.argv[2], sys.argv[3:]

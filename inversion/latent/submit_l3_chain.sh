@@ -20,7 +20,7 @@ d=$(sbatch --parsable -J l3r_$S $CP -t $RT -c 4 --mem=16G --array=$ARR -d aftero
 if [ -n "$T" ]; then AP="-p debug-gpu -t 00:30:00"; else AP="-p gpu -t 02:00:00"; fi
 e=$(sbatch --parsable -A YOUR_SLURM_ACCOUNT -J l3a_$S $AP --gpus=1 -c 8 --mem=60G -d afterany:$d \
     --wrap "source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env; cd $PWD; \
-            export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src JAX_PLATFORMS=cpu; \
+            export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src JAX_PLATFORMS=cpu; \
             python -u latent/l3_analyse.py --sampler $S --results latent/results_l3_$S$T --mace --device cuda ${T:+--only-run}" \
     -o logs_i4/l3a_${S}${T}_%j.out -e logs_i4/l3a_${S}${T}_%j.err)
 echo "$S: nsg $a lattice $b rank $c recon $d analyse $e"

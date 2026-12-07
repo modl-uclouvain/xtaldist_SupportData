@@ -12,7 +12,7 @@
 # Each variant writes its own JSON after every epoch.
 set -uo pipefail
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd /path/to/xtaldist_workspace/xtaldist_development/diagnostics/ranker_nan
 for v in A_rebuilt_unreduced_amp D_july_amp B_rebuilt_unreduced_fp32 C_rebuilt_niggli_amp; do
   echo "=== $v $(date +%T)"; $PYTHON -u diag_ranker_nan.py --variant $v

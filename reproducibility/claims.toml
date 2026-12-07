@@ -18617,16 +18617,16 @@ quantity = 'flow_search: valid_ordered_frac (%)'
 printed = "47.3"
 value = "47.3"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_search']['valid_ordered_frac']"
 extract = "100*d['flow_search']['valid_ordered_frac']"
 check = "approx"
 expected = 47.27272727272727
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_search_new_own_frac"
@@ -18636,16 +18636,16 @@ quantity = 'flow_search: new_own_frac (%)'
 printed = "70.5"
 value = "70.5"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_search']['new_own_frac']"
 extract = "100*d['flow_search']['new_own_frac']"
 check = "approx"
 expected = 70.45454545454545
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_search_rate_union"
@@ -18655,16 +18655,16 @@ quantity = 'flow_search: rate_union (%)'
 printed = "18.3"
 value = "18.3"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_search']['rate_union']"
 extract = "100*d['flow_search']['rate_union']"
 check = "approx"
 expected = 18.333333333333332
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_search_rate_union_ci_lo"
@@ -18674,16 +18674,16 @@ quantity = 'flow_search: rate_union_ci_lo (%)'
 printed = "16.2"
 value = "16.2"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_search']['rate_union_ci'][0]"
 extract = "100*d['flow_search']['rate_union_ci'][0]"
 check = "approx"
 expected = 16.21212121212121
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_search_rate_union_ci_hi"
@@ -18693,16 +18693,16 @@ quantity = 'flow_search: rate_union_ci_hi (%)'
 printed = "20.5"
 value = "20.5"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_search']['rate_union_ci'][1]"
 extract = "100*d['flow_search']['rate_union_ci'][1]"
 check = "approx"
 expected = 20.454545454545457
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_search_rate_bal"
@@ -18712,16 +18712,16 @@ quantity = 'flow_search: rate_bal (%)'
 printed = "18.3"
 value = "18.3"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_search']['rate_bal']"
 extract = "100*d['flow_search']['rate_bal']"
 check = "approx"
 expected = 18.333333333333332
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_retr_valid_ordered_frac"
@@ -18731,16 +18731,16 @@ quantity = 'flow_retr: valid_ordered_frac (%)'
 printed = "47.5"
 value = "47.5"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_retr']['valid_ordered_frac']"
 extract = "100*d['flow_retr']['valid_ordered_frac']"
 check = "approx"
 expected = 47.5
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_retr_new_own_frac"
@@ -18750,16 +18750,16 @@ quantity = 'flow_retr: new_own_frac (%)'
 printed = "70.1"
 value = "70.1"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_retr']['new_own_frac']"
 extract = "100*d['flow_retr']['new_own_frac']"
 check = "approx"
 expected = 70.07575757575758
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_retr_rate_union"
@@ -18769,16 +18769,16 @@ quantity = 'flow_retr: rate_union (%)'
 printed = "18.0"
 value = "18.0"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_retr']['rate_union']"
 extract = "100*d['flow_retr']['rate_union']"
 check = "approx"
 expected = 17.954545454545453
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_retr_rate_union_ci_lo"
@@ -18788,16 +18788,16 @@ quantity = 'flow_retr: rate_union_ci_lo (%)'
 printed = "15.9"
 value = "15.9"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_retr']['rate_union_ci'][0]"
 extract = "100*d['flow_retr']['rate_union_ci'][0]"
 check = "approx"
 expected = 15.909090909090908
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_retr_rate_union_ci_hi"
@@ -18807,16 +18807,16 @@ quantity = 'flow_retr: rate_union_ci_hi (%)'
 printed = "20.1"
 value = "20.1"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_retr']['rate_union_ci'][1]"
 extract = "100*d['flow_retr']['rate_union_ci'][1]"
 check = "approx"
 expected = 20.075757575757574
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_retr_rate_bal"
@@ -18826,16 +18826,16 @@ quantity = 'flow_retr: rate_bal (%)'
 printed = "18.0"
 value = "18.0"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "100*d['flow_retr']['rate_bal']"
 extract = "100*d['flow_retr']['rate_bal']"
 check = "approx"
 expected = 17.954545454545457
 tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
-job = "login-node test run (STATUS_generators.md)"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
+job = "final run (repointed 2026-12-07 from the login-node test file; values identical)"
 
 [[claim]]
 id = "gen_flow_search_hits_alex_not_union"
@@ -18845,15 +18845,15 @@ quantity = 'flow search: hits matching MP-20 train but not Alex-MP-20 train'
 printed = "5"
 value = "5"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "d['flow_search']['funnel']['hits_alex_not_union']"
 extract = "d['flow_search']['funnel']['hits_alex_not_union']"
 check = "approx"
 expected = 5.0
 tol = 0.5
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
 
 [[claim]]
 id = "gen_flow_search_hits_alex"
@@ -18863,15 +18863,15 @@ quantity = 'flow search: hits, Alex-MP-20 novelty'
 printed = "247"
 value = "247"
 status = "match"
-data = "xtaldist_inv/latent/l3/gen_test/generator_comparison_test.json"
+data = "inversion/results/20261201/generator_comparison.json"
 key = "d['flow_search']['funnel']['hits_alex']"
 extract = "d['flow_search']['funnel']['hits_alex']"
 check = "approx"
 expected = 247.0
 tol = 0.5
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
-run = "python inversion/scripts/generator_comparison_summary_20261201.py <gen_test>/generator_comparison_test.json --gen-dir ../xtaldist_inv/latent/l3/gen_test --test (our rows use the full data; repoint to inversion/results/20261201/generator_comparison.json after job G5)"
-env = "xtaldist_env"
+run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
+env = "orb_env"
 
 # ───────── 2026-12-05: generator comparison, solver, element-space and null-control values ─────────
 
@@ -21940,3 +21940,345 @@ tol = 0.051
 script = "inversion/scripts/generator_comparison_summary_20261201.py"
 run = "python scripts/generator_comparison_summary_20261201.py results/20261201/generator_comparison.json (+ ext/mp20 follow-up summaries)"
 env = "orb_env"
+
+# ───────── 2026-12-07: decoder evaluation with the revised lattice recovery (not printed) ─────────
+
+[[claim]]
+id = "latfix_search_before_rate"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'search only, success on 950 rows, before the rerun (%)'
+printed = ""
+value = "64.1"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "100*d['search']['before']['rate']"
+extract = "100*d['search']['before']['rate']"
+check = "approx"
+expected = 64.10526315789473
+tol = 0.051
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_search_before_success"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'search only, successes on 950 rows, before the rerun'
+printed = ""
+value = "609"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['search']['before']['success']"
+extract = "d['search']['before']['success']"
+check = "approx"
+expected = 609
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_search_after_rate"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'search only, success on 950 rows, after the rerun (%)'
+printed = ""
+value = "64.9"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "100*d['search']['after']['rate']"
+extract = "100*d['search']['after']['rate']"
+check = "approx"
+expected = 64.94736842105263
+tol = 0.051
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_search_after_success"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'search only, successes on 950 rows, after the rerun'
+printed = ""
+value = "617"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['search']['after']['success']"
+extract = "d['search']['after']['success']"
+check = "approx"
+expected = 617
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_retr_before_rate"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'with retrieval, success on 950 rows, before the rerun (%)'
+printed = ""
+value = "80.2"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "100*d['retr']['before']['rate']"
+extract = "100*d['retr']['before']['rate']"
+check = "approx"
+expected = 80.21052631578948
+tol = 0.051
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_retr_before_success"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'with retrieval, successes on 950 rows, before the rerun'
+printed = ""
+value = "762"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['retr']['before']['success']"
+extract = "d['retr']['before']['success']"
+check = "approx"
+expected = 762
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_retr_after_rate"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'with retrieval, success on 950 rows, after the rerun (%)'
+printed = ""
+value = "81.3"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "100*d['retr']['after']['rate']"
+extract = "100*d['retr']['after']['rate']"
+check = "approx"
+expected = 81.26315789473684
+tol = 0.051
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_retr_after_success"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'with retrieval, successes on 950 rows, after the rerun'
+printed = ""
+value = "772"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['retr']['after']['success']"
+extract = "d['retr']['after']['success']"
+check = "approx"
+expected = 772
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_s2_before_rate"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'stage-2 solver, success on 950 rows, before the rerun (%)'
+printed = ""
+value = "74.0"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "100*d['s2']['before']['rate']"
+extract = "100*d['s2']['before']['rate']"
+check = "approx"
+expected = 74.0
+tol = 0.051
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_s2_before_success"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'stage-2 solver, successes on 950 rows, before the rerun'
+printed = ""
+value = "703"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['s2']['before']['success']"
+extract = "d['s2']['before']['success']"
+check = "approx"
+expected = 703
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_s2_after_rate"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'stage-2 solver, success on 950 rows, after the rerun (%)'
+printed = ""
+value = "74.7"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "100*d['s2']['after']['rate']"
+extract = "100*d['s2']['after']['rate']"
+check = "approx"
+expected = 74.73684210526315
+tol = 0.051
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_s2_after_success"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'stage-2 solver, successes on 950 rows, after the rerun'
+printed = ""
+value = "710"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['s2']['after']['success']"
+extract = "d['s2']['after']['success']"
+check = "approx"
+expected = 710
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_lattice_old_recovered"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'evaluation cells: old recovered (of 950)'
+printed = ""
+value = "930"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['lattice']['old_recovered']"
+extract = "d['lattice']['old_recovered']"
+check = "approx"
+expected = 930
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_lattice_new_recovered"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'evaluation cells: new recovered (of 950)'
+printed = ""
+value = "950"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['lattice']['new_recovered']"
+extract = "d['lattice']['new_recovered']"
+check = "approx"
+expected = 950
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_lattice_old_true_cell"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'evaluation cells: old true cell (of 950)'
+printed = ""
+value = "922"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['lattice']['old_true_cell']"
+extract = "d['lattice']['old_true_cell']"
+check = "approx"
+expected = 922
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_lattice_new_true_cell"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'evaluation cells: new true cell (of 950)'
+printed = ""
+value = "944"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['lattice']['new_true_cell']"
+extract = "d['lattice']['new_true_cell']"
+check = "approx"
+expected = 944
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"
+
+[[claim]]
+id = "latfix_lattice_rows_changed"
+section = "Inversion / lattice recovery rerun (v6, 2026-12-07)"
+v6 = "none"
+paper_line = 0
+quantity = 'evaluation cells: rows changed (of 950)'
+printed = ""
+value = "28"
+status = "not_printed"
+data = "inversion/results/20261207/latfix_summary.json"
+key = "d['lattice']['rows_changed']"
+extract = "d['lattice']['rows_changed']"
+check = "approx"
+expected = 28
+tol = 0
+script = "inversion/scripts/latfix_summary_20261207.py"
+run = "python scripts/latfix_summary_20261207.py --out results/20261207/latfix_summary.json"
+env = "orb_env"
+job = "latfix chain 17302432-37, 17302793 (xtaldist_inv/latfix_20261207)"

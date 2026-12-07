@@ -38,18 +38,28 @@ The manuscript text check (`--tex`) is intentionally not self-contained here bec
 | `collaborator/` | small collaborative comparison scripts/results used by registered claims |
 | `envs/` | conda/pip environment specifications used for regeneration |
 
-## Current data policy
+## Large data
 
-Files directly referenced by `claims.toml` are included when they are ordinary GitHub-sized files. The largest such file is below 30 MB. Large reproducibility artefacts are currently excluded pending a Zenodo/Git-LFS decision, including:
-
-- full feature and distance matrices;
-- representation caches;
-- trained decoder weights;
-- large raw generated-structure sets;
-- large externally distributed datasets and model checkpoints.
-
-The regeneration scripts identify these inputs. Before publication, this README should point to immutable archives or download instructions for each remaining artefact.
+`LARGE_DATA.md` lists every data item behind the paper's numbers that is not stored in git: our artefacts, the public
+inputs to download from their upstream sources, and the intermediates that are deliberately excluded, each with its
+size, producing script, dependent claims and checksum. The first Zenodo deposit, `xtaldist-decoder-k50` (DOI to be
+added at deposition), holds the decoder weights and metadata, the retrieval index, the k = 50 `R_ext` test cache, the
+950 evaluation rows, the flow generator, the R-canonical caches, the 10k JARVIS GNN embeddings and the completeness
+inputs; every other item is regenerated with the script named in its row. No file in this repository
+exceeds 30 MB.
 
 ## Relationship to the code repository
 
 The reusable package and reference decoder implementation live in `rogeriog/xtaldist`. This repository intentionally contains experiment scripts and outputs, not the package source. Install `xtaldist` first, then run the scripts here with the environment variables and input locations documented by the scripts.
+
+## How this repository is produced
+
+The scripts and results are exported from the authors' development repository by an export script with explicit
+include and exclude rules. Cluster paths and the SLURM account are replaced by placeholders (`/path/to/...`,
+`YOUR_SLURM_ACCOUNT`); set them to local values before running a submission script. Paths ending in `xtaldist-dev/src`
+refer to the source directory of a checkout of the code repository; with `xtaldist` installed (`pip install .` in
+that checkout) the `PYTHONPATH` lines can be dropped. Element tables are read through `xtaldist.embeddings.DATA_DIR`.
+
+## License
+
+Scripts are released under the MIT License; data, results and documentation under CC BY 4.0. See `LICENSE`.

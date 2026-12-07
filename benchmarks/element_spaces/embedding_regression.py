@@ -39,7 +39,7 @@ def snapshot(out):
         arrays[f"rows_{name}"] = np.stack([
             rf.f_r_vector(rf.r_descriptor(s, emb, k=50, w_chem=0.5, scale="lc")) for s in S])
     arrays["rows_rext"] = np.stack([
-        np.asarray(structure_to_rext(s, with_metadata=False).vector(), float) for s in S])
+        np.asarray(structure_to_rext(s, k=40, with_metadata=False).vector(), float) for s in S])
     np.savez(out, **arrays)
     print(f"wrote {out}: " + ", ".join(f"{k} {v.shape}" for k, v in arrays.items()))
 

@@ -12,7 +12,7 @@
 # (B) Timing: one K=256 epoch on 20000 rows for k=50 and k=200 (fp32, batch 32, 4 workers).
 set -uo pipefail
 PY=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 D=/path/to/xtaldist_workspace/xtaldist_development/diagnostics/ranker_kcurr
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 C50=common/cache; S50=_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5

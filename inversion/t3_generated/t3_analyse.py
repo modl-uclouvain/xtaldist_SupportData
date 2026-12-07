@@ -2,7 +2,7 @@
 
 Reads t3_generated/data/t3_rows.csv (row table of t3_build.py select) and <results>/<gen>_NXX/records.jsonl of the
 two recon runs (search = no retrieval, retr = retrieval). Each row gets the failure category of
-XTALDIST/inversion/diagnostics/failure_modes/failure_modes.py (category()); 'success' = StructureMatcher match of
+xtaldist-dev/inversion/diagnostics/failure_modes/failure_modes.py (category()); 'success' = StructureMatcher match of
 the best reconstruction with the generated structure. Rows not yet in records.jsonl are counted as 'missing'.
 Writes <out>.json and prints tables. Usage (any env with pandas):
   python t3_generated/t3_analyse.py [--data t3_generated/data] [--suffix ''] [--out t3_generated/t3_summary.json]
@@ -17,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[1] / "XTALDIST/inversion/diagnostics/failure_modes"))
+sys.path.insert(0, str(HERE.parents[1] / "xtaldist-dev/inversion/diagnostics/failure_modes"))
 from failure_modes import CATS, category  # noqa: E402
 
 

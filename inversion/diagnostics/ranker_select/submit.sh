@@ -11,6 +11,6 @@
 # 15 checkpoint evaluations x 2 splits x 2000 rows. Unmeasured; estimate ~1 min each -> ~30 min, +30% -> 40, rounded 1h.
 # Results are written after every evaluation.
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd /path/to/xtaldist_workspace/xtaldist_development/diagnostics/ranker_select
 $PYTHON -u ranker_select.py

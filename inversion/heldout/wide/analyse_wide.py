@@ -13,7 +13,7 @@ import os
 import sys
 from collections import Counter
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../../../XTALDIST/inversion/diagnostics/failure_modes"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../../../xtaldist-dev/inversion/diagnostics/failure_modes"))
 import failure_modes as fm  # noqa: E402
 
 ap = argparse.ArgumentParser()

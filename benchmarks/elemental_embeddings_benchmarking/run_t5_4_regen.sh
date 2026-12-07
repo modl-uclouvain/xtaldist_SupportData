@@ -7,11 +7,11 @@
 #SBATCH --mem=60G
 #SBATCH --time=1:30:00
 #SBATCH --job-name=t54_regen
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/elemental_embeddings_benchmarking/logs/t54_regen_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/elemental_embeddings_benchmarking/logs/t54_regen_%j.out
 
 set -euo pipefail
 
-BENCH="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/elemental_embeddings_benchmarking"
+BENCH="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/elemental_embeddings_benchmarking"
 PIPE="/path/to/xtaldist_workspace/xtaldist_development/xtaldist_experiments/elemental_embeddings_pipeline"
 DATA="/path/to/xtaldist_workspace/alexandria_full_db/alexandria_mv1_featurized"
 

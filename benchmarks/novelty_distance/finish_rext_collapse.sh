@@ -6,7 +6,7 @@
 #SBATCH --mem=60G
 #SBATCH --job-name=rext_collapse
 
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 
 /path/to/xtaldist_workspace/xtaldist_env/bin/python -c "
 import pickle, numpy as np, sys

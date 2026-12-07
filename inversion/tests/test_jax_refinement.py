@@ -45,7 +45,8 @@ def test_refine_motif_fixed_cell():
     from alexandria_dataset import load_element_embeddings
 
     structure = _make_simple_structure()
-    path = ROOT.parent / "XTALDIST" / "data" / "global_mean_embeddings.h5"
+    from xtaldist.embeddings import DATA_DIR
+    path = DATA_DIR / "global_mean_embeddings.h5"
     if not path.exists():
         pytest.skip(f"embeddings file not found at {path}")
     _, element_dict = load_element_embeddings(str(path), pca_dim=3)

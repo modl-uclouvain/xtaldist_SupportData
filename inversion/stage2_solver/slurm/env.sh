@@ -5,7 +5,7 @@ INV=/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 cd $INV
 PY=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
 S2=$INV/stage2_solver
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 JAX_PLATFORMS=cpu HDF5_USE_FILE_LOCKING=FALSE
 export XLA_FLAGS="--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
 gpu_env () {  # cuDNN overlay as final_cc/run_staged_cc.sh; the job fails without CUDA

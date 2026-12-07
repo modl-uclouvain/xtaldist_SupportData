@@ -31,7 +31,7 @@ from tqdm import tqdm
 os.environ["HDF5_USE_FILE_LOCKING"] = "FALSE"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "common"))
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "xtaldist-dev" / "src"))
 
 from pymatgen.core import Structure, Lattice
 

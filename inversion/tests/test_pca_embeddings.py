@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 # Add XTALDIST src to path
-XTALDIST_SRC = Path(__file__).parent.parent / "XTALDIST" / "src"
+XTALDIST_SRC = Path(__file__).parent.parent / "xtaldist-dev" / "src"
 sys.path.insert(0, str(XTALDIST_SRC))
 
 import numpy as np

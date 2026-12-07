@@ -15,7 +15,7 @@
 # (element-reference fit).  orb_env + A100 GPU.
 
 set -euo pipefail
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 export OMP_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 

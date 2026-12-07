@@ -19,9 +19,9 @@ cd /path/to/xtaldist_workspace/xtaldist_development
 XE="${XTALDIST_EXPERIMENTS:-$PWD/xtaldist_experiments}"
 OUT=${OUT_DIR:-$XE/E5_completeness/task1_schiemann_recovery/results_kseed50}
 source /path/to/xtaldist_workspace/xtaldist_env/bin/activate
-export PYTHONPATH="XTALDIST/src:XTALDIST/benchmarks:${PYTHONPATH:-}"
+export PYTHONPATH="xtaldist-dev/src:xtaldist-dev/benchmarks:${PYTHONPATH:-}"
 export OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 MKL_NUM_THREADS=1
 mkdir -p logs_e5
-python XTALDIST/benchmarks/completeness/task1_schiemann_recovery/run_task1.py \
+python xtaldist-dev/benchmarks/completeness/task1_schiemann_recovery/run_task1.py \
     --n-per-system $N --k 50 --k-seed 50 --n-random 40 \
     --n-jobs $SLURM_CPUS_PER_TASK --resume --checkpoint-dir $OUT

@@ -10,7 +10,7 @@ Also: xt loss of the true structure (does the featuriser reproduce the stored ta
 which assignment matches the true structure (StructureMatcher, pipeline settings).
 The true structure is used only for this diagnosis.
 
-Run (orb_env, PYTHONPATH=XTALDIST/src):
+Run (orb_env, PYTHONPATH=xtaldist-dev/src):
   python x1_species.py <run_dir>/N05 <cache.h5> <parquet> <out.json> [category]
   (optional category: score only rows of that failure category, e.g. species, for other N)
 """

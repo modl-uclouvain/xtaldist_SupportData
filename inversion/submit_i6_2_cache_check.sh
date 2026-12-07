@@ -11,7 +11,7 @@
 # Ceiling ~20 min (200 structures, k=200, 8 workers); +30% -> 30 min.
 set -euo pipefail
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 $PYTHON -u scripts/check_cache_consistency.py --n-workers 8

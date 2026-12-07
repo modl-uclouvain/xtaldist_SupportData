@@ -29,9 +29,9 @@ import pandas as pd
 
 _HERE = Path(__file__).resolve().parent
 _ROOT = _HERE.parent
-_ND = _ROOT.parent / "XTALDIST" / "benchmarks" / "novelty_distance"
+_ND = _ROOT.parent / "xtaldist-dev" / "benchmarks" / "novelty_distance"
 sys.path.insert(0, str(_ND))
-sys.path.insert(0, str(_ROOT.parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(_ROOT.parent / "xtaldist-dev" / "src"))
 
 from ndutils.paths import STATIC_EMB_H5
 from ndutils.rfeatures import load_static_embeddings, r_feature_matrix

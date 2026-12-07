@@ -10,7 +10,7 @@
 # M2 image cache (m2_build.py build + validate) and M3 caches a/b (m3_build.py caches). Minutes.
 set -euo pipefail
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src JAX_PLATFORMS=cpu OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src JAX_PLATFORMS=cpu OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/midpoint
 python -u m2_build.py build --n-jobs 16
 python -u m2_build.py validate --n-jobs 16 --n-val 20

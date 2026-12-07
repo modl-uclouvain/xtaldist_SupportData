@@ -7,7 +7,7 @@
 #SBATCH --mem=150G
 #SBATCH --time=20:00:00
 #SBATCH --account=YOUR_SLURM_ACCOUNT
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/jarvis/logs/jarvis_eval_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/jarvis/logs/jarvis_eval_%j.out
 
 # ── JARVIS Embeddings Evaluation Pipeline ─────────────────────────────────
 # Evaluates local consistency, regression error, and spatial autocorrelation

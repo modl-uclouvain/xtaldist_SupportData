@@ -8,7 +8,7 @@ exploratory/diagnostic PNGs produced by plot_results.py.
 
 Outputs are written into the figures directory already used by
 `../figures/` from Paper/ (a symlink to
-XTALDIST/benchmarks/elemental_embeddings_benchmarking/figures), using
+xtaldist-dev/benchmarks/elemental_embeddings_benchmarking/figures), using
 an `e5_*` filename prefix so they don't collide with the existing
 `phaseN_*` figures from the elemental-embeddings pipeline.
 
@@ -30,12 +30,12 @@ _HERE = Path(__file__).resolve().parent
 TASK3_RESULTS = _HERE / "task3_composition_injectivity" / "results"
 TASK4_RESULTS = _HERE / "task4_vacancy_retrieval" / "results"
 
-# XTALDIST/figures -> XTALDIST/benchmarks/elemental_embeddings_benchmarking/figures
+# xtaldist-dev/figures -> xtaldist-dev/benchmarks/elemental_embeddings_benchmarking/figures
 # _HERE = .../xtaldist_development/xtaldist_experiments/E5_completeness
-# _HERE.parent.parent = .../xtaldist_development  (where XTALDIST/ lives)
+# _HERE.parent.parent = .../xtaldist_development  (where xtaldist-dev/ lives)
 FIGURES_DIR = (
     _HERE.parent.parent
-    / "XTALDIST" / "benchmarks" / "elemental_embeddings_benchmarking" / "figures"
+    / "xtaldist-dev" / "benchmarks" / "elemental_embeddings_benchmarking" / "figures"
 )
 
 plt.rcParams.update({

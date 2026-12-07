@@ -12,7 +12,7 @@ _sys.path.insert(0, str(_Path(__file__).resolve().parent.parent / "common"))
 
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(ROOT.parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(ROOT.parent / "xtaldist-dev" / "src"))
 
 from pymatgen.core import Structure, Lattice
 from alexandria_dataset import compute_amd_embedding, load_element_embeddings
@@ -47,7 +47,8 @@ def test_amd_late_fusion_vs_native():
 
 def test_load_element_embeddings():
     """Load the global element embeddings and verify the PCA dict is a dict."""
-    path = ROOT.parent / "XTALDIST" / "data" / "global_mean_embeddings.h5"
+    from xtaldist.embeddings import DATA_DIR
+    path = DATA_DIR / "global_mean_embeddings.h5"
     if not path.exists():
         pytest.skip(f"embeddings file not found at {path}")
     pca, element_dict = load_element_embeddings(str(path), pca_dim=3)

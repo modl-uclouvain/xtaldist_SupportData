@@ -67,7 +67,7 @@ Outputs: figures/e4_wang_torquato.json
 
 Run:
   cd xtaldist_push/benchmarks/metric_properties
-  PYTHONPATH=../../../XTALDIST/src python3 e4_wang_torquato.py
+  PYTHONPATH=../../../xtaldist-dev/src python3 e4_wang_torquato.py
 """
 from __future__ import annotations
 

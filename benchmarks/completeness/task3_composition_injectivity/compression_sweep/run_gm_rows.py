@@ -30,7 +30,7 @@ import pandas as pd
 
 _HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE))
-import run_compression_sweep as rcs  # noqa: E402  (also puts XTALDIST/src and benchmarks/ on sys.path)
+import run_compression_sweep as rcs  # noqa: E402  (also puts xtaldist-dev/src and benchmarks/ on sys.path)
 from common.data_loading import ELEMENT_LIST  # noqa: E402
 from xtaldist.embeddings import Embedding, load_embeddings  # noqa: E402
 

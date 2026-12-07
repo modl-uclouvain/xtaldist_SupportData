@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 
 BASE = Path(__file__).parent
-OUT = Path(__file__).parent.parent.parent / "XTALDIST" / "Paper" / "fig_linearity_distribution.png"
+OUT = Path(__file__).parent.parent.parent / "xtaldist-dev" / "Paper" / "fig_linearity_distribution.png"
 
 def load_x05(fname):
     df = pd.read_csv(fname)

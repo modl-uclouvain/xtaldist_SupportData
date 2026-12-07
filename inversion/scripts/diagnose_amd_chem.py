@@ -6,7 +6,7 @@ import pandas as pd
 from pathlib import Path
 
 # Add XTALDIST to path
-sys.path.insert(0, str(Path(__file__).parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(Path(__file__).parent / "xtaldist-dev" / "src"))
 sys.path.insert(0, str(Path(__file__).parent / "common"))
 
 from pymatgen.core import Structure, Lattice

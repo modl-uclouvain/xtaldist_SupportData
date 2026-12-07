@@ -8,11 +8,11 @@
 #SBATCH --mem=60G
 #SBATCH --time=04:00:00
 #SBATCH --job-name=nd_leak_refeat
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/leakrefeat_%j_%a.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/leakrefeat_%j_%a.out
 #SBATCH --array=0-3
 
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 GS="$ND/data/gen_sets/mp20"
 B2="$ND/data/features/b2_mp20"
 cd "$ND"

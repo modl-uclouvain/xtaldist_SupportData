@@ -11,7 +11,7 @@
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 OV=/path/to/xtaldist_workspace/conda_envs/cudnn98_overlay/nvidia/cudnn/lib
 export LD_LIBRARY_PATH=$OV:${LD_LIBRARY_PATH:-}; export LD_PRELOAD=$OV/libcudnn.so.9
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:common:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:common:${PYTHONPATH:-}
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 PY=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
 for t in 1.0 0.8 0.6 0.4; do

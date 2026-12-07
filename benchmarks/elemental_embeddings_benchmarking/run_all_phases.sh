@@ -7,7 +7,7 @@
 #SBATCH --mem=80G
 #SBATCH --time=6:00:00
 #SBATCH --account=YOUR_SLURM_ACCOUNT
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/elemental_embeddings_benchmarking/logs_pipeline/pipeline_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/elemental_embeddings_benchmarking/logs_pipeline/pipeline_%j.out
 
 # ── Alexandria Elemental Embedding Pipeline ────────────────────────────────
 # Run all phases sequentially to generate elemental embeddings and validation
@@ -30,7 +30,7 @@ set -e
 
 # ── Configuration ─────────────────────────────────────────────────────────
 # Absolute paths — required because SLURM copies the script to /var/spool/slurmd/
-SCRIPT_DIR="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/elemental_embeddings_benchmarking"
+SCRIPT_DIR="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/elemental_embeddings_benchmarking"
 BASE_DIR="/path/to/xtaldist_workspace/alexandria_full_db/alexandria_mv1_featurized"
 OUTPUT_DIR="$SCRIPT_DIR/elemental_embeddings"
 FIGURES_DIR="$SCRIPT_DIR/figures"
@@ -341,7 +341,7 @@ if [[ ",$PHASES," == *",9,"* ]]; then
         conda activate ML39
 
         # Phase 9 scripts live in the benchmarks directory, not the pipeline dir
-        BENCH_DIR="$BASE_DIR/XTALDIST/benchmarks/elemental_embeddings_benchmarking"
+        BENCH_DIR="$BASE_DIR/xtaldist-dev/benchmarks/elemental_embeddings_benchmarking"
         cd "$BENCH_DIR"
 
         # 9a: RQ sweep (RQ1–RQ4)

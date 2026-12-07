@@ -13,7 +13,7 @@
 # points, 80 common candidate elements) -> benchmarks/completeness/results/task3c_gm_rows.csv
 # (one row per grid point, existing rows skipped).
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 use_xtaldist
 E5=/path/to/xtaldist_workspace/xtaldist_development/xtaldist_experiments/E5_completeness/task3_composition_injectivity/results
 echo "Start $(date) cpus=$NJ"

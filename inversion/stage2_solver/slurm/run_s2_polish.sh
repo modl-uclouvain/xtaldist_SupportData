@@ -13,7 +13,7 @@ for CH in ${CHUNKS:-${SLURM_ARRAY_TASK_ID:-0}}; do
 done
 if [ "${POST:-0}" = 1 ]; then $PY -u tests/t1_port_check.py --post oracle/g304_S-C0${TAG}.jsonl; fi
 if [ "${SUMMARY:-0}" = 1 ]; then
-  XTALDIST_INV=$INV $PY -u /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/inversion/scripts/stage2_oracle_summary_20261201.py \
+  XTALDIST_INV=$INV $PY -u /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/inversion/scripts/stage2_oracle_summary_20261201.py \
       --tag "$TAG" --out $S2/oracle/oracle_summary${TAG}.json --force
 fi
 sstat -j ${SLURM_JOB_ID}.batch --format=MaxRSS 2>/dev/null || true

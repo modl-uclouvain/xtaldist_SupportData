@@ -10,6 +10,6 @@
 #SBATCH --error=/path/to/xtaldist_workspace/xtaldist_development/diagnostics/ranker_select/cmp_%j.err
 # 2000 rows, two paths; ~5 min ceiling incl. loading, +30% rounded to 20 (debug-gpu).
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd /path/to/xtaldist_workspace/xtaldist_development/diagnostics/ranker_select
 $PYTHON -u compare_eval.py

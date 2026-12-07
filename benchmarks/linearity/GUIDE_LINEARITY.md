@@ -149,7 +149,7 @@ StructureMatcher, no Hungarian mapping, no arbitrary atom mapping):
 | **E11ext** chemistry | `task_e11ext_chemistry/` | species (occupancy), via modified Pettifor scale (Glawe 2016) | lattice, coords | geo_shape, lat_shape, lc_geo, lc_lat, composition (verified exactly 0 in smoke test) |
 
 **Important correction (found by smoke-testing, not assumed):**
-`chem_embedding_dists` (`XTALDIST/src/xtaldist/representation.py:153-154`) is
+`chem_embedding_dists` (`xtaldist-dev/src/xtaldist/representation.py:153-154`) is
 *"chemical embedding distances for **spatially nearest neighbors**"* -- it
 depends on which atoms rank as k-NN geometrically, not on species alone.
 So `delta_chem` is **not** chemistry-only: under `hydro` strain it is

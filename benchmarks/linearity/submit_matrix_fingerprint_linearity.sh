@@ -28,8 +28,8 @@ set -euo pipefail
 ROOT=/path/to/xtaldist_workspace/xtaldist_development
 # Code runs from the repository; raw results stay in xtaldist_experiments ($XTALDIST_EXPERIMENTS).
 LIN="${XTALDIST_EXPERIMENTS:-$ROOT/xtaldist_experiments}/E_linearity"
-cd "$ROOT/XTALDIST/benchmarks/linearity"
-export PYTHONPATH="$(pwd):${ROOT}/XTALDIST/src:${PYTHONPATH:-}"
+cd "$ROOT/xtaldist-dev/benchmarks/linearity"
+export PYTHONPATH="$(pwd):${ROOT}/xtaldist-dev/src:${PYTHONPATH:-}"
 export OMP_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 export NUMEXPR_NUM_THREADS=1

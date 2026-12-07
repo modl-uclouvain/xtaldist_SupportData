@@ -2,7 +2,7 @@
 ordered structure (VO). Frames as in generator_comparison_summary_20261201.ours (our Alex-MP-20 variants),
 mp20_score._frame (our MP-20 rows, MP-20 decoder A, search) and g1_analysis.csv (published rows). Checks that the
 all-sample S.U.N. rate equals the stored one in generator_comparison.json. Writes results/20261201/table5_criteria.json
-and prints a markdown table. Usage (from XTALDIST/inversion): python scripts/table5_criteria_20261205.py"""
+and prints a markdown table. Usage (from xtaldist-dev/inversion): python scripts/table5_criteria_20261205.py"""
 import json
 import sys
 from pathlib import Path

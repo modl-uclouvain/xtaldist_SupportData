@@ -30,7 +30,8 @@ def test_composition_decomposition():
     print("\n=== Test 1: Composition Descriptor Decomposition ===")
 
     # Load embeddings
-    h5_path = str(Path(__file__).parent.parent / "XTALDIST" / "data" / "global_mean_embeddings.h5")
+    from xtaldist.embeddings import DATA_DIR
+    h5_path = str(DATA_DIR / "global_mean_embeddings.h5")
     _, element_dict = load_element_embeddings(h5_path, embedding="mattervial")
 
     # Element list (89 elements) - use only elements available in embeddings

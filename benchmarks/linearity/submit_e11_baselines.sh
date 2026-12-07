@@ -14,14 +14,14 @@ set -euo pipefail
 ROOT=/path/to/xtaldist_workspace/xtaldist_development
 # Code runs from the repository; raw results stay in xtaldist_experiments ($XTALDIST_EXPERIMENTS).
 LIN="${XTALDIST_EXPERIMENTS:-$ROOT/xtaldist_experiments}/E_linearity"
-SCRIPT_DIR="$ROOT/XTALDIST/benchmarks/linearity"
+SCRIPT_DIR="$ROOT/xtaldist-dev/benchmarks/linearity"
 cd "$SCRIPT_DIR"
 
 # --- Conda ---
 source "$(conda info --base)/etc/profile.d/conda.sh"
 conda activate ML39
 
-export PYTHONPATH="$SCRIPT_DIR:$ROOT/XTALDIST/src:${PYTHONPATH:-}"
+export PYTHONPATH="$SCRIPT_DIR:$ROOT/xtaldist-dev/src:${PYTHONPATH:-}"
 export LD_LIBRARY_PATH="$CONDA_PREFIX/lib:${LD_LIBRARY_PATH:-}"
 export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK:-1}
 

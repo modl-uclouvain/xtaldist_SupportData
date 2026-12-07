@@ -14,7 +14,7 @@ def _env(name, default):
 
 SCRATCH = _env("XTALDIST_SCRATCH", "/path/to/xtaldist_workspace")
 DEV = _env("XTALDIST_DEV", SCRATCH / "xtaldist_development")
-XTALDIST = _env("XTALDIST_REPO", DEV / "XTALDIST")
+XTALDIST = _env("XTALDIST_REPO", DEV / "xtaldist-dev")
 INV = _env("XTALDIST_INV", DEV / "xtaldist_inv")
 EXPERIMENTS = _env("XTALDIST_EXPERIMENTS", DEV / "xtaldist_experiments")
 DATA_ROOT = _env("XTALDIST_DATA", DEV / "data")

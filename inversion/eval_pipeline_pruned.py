@@ -69,7 +69,7 @@ LATTICE_FIXES = False
 # --cell_check_either (2026-11-26; off by default): the recovered cell is checked against the candidate's crystal
 # system at symprec 0.01 and, if rejected there, again at symprec 0.1 (the tolerance at which all space-group labels
 # are assigned); the 0.01 cell is used when both accept. Rule fixed on the validation split
-# (XTALDIST/inversion/diagnostics/cell_check) before being applied to any test set.
+# (xtaldist-dev/inversion/diagnostics/cell_check) before being applied to any test set.
 CELL_CHECK_EITHER = False
 
 

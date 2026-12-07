@@ -12,7 +12,7 @@
 # J10: E4 antistructure population test with the Gaussian block built from G4, G8, G4c, G8c instead
 # of Pettifor, registered E4 arguments (job 16895542) -> results/e4_degeneracy_gm_<label>.json
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 use_xtaldist
 cd "$REPO/benchmarks/metric_properties"
 declare -A KW=(

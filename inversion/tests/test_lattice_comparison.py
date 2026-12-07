@@ -152,7 +152,8 @@ def compute_lattice_error(params1, params2):
 
 def main():
     parquet_path = 'data/alex_mp_20/train.parquet'
-    embedding_h5_path = '/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/data/global_mean_embeddings.h5'
+    from xtaldist.embeddings import DATA_DIR
+    embedding_h5_path = str(DATA_DIR / 'global_mean_embeddings.h5')
     n_samples = 1000
     chem_dim = 15
     k = 200

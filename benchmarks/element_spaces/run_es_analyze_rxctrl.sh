@@ -13,7 +13,7 @@
 # reusing the parts of data/n15g_parts (only new (form, mask) parts are computed if the masks are unchanged),
 # -> data/n15g_formulations_rxctrl.json (the registered n15g_formulations.json is not touched).
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 use_novelty
 D=$REPO/benchmarks/novelty_distance/data
 echo "Start $(date) cpus=$NJ"

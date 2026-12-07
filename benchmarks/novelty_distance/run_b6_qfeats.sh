@@ -8,10 +8,10 @@
 #SBATCH --mem=60G
 #SBATCH --time=00:45:00
 #SBATCH --job-name=b6_qfeats
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/b6q_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/b6q_%j.out
 
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 source /path/to/xtaldist_workspace/novelty_env/bin/activate
 cd "$ND"
 mkdir -p data/n6_cache/qfeats

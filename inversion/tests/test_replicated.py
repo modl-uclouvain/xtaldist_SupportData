@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 
 ROOT = Path(__file__).parent.parent
-XTALDIST_ROOT = ROOT.parent / "XTALDIST" / "src"
+XTALDIST_ROOT = ROOT.parent / "xtaldist-dev" / "src"
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(XTALDIST_ROOT))
 

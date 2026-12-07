@@ -35,7 +35,7 @@ import pandas as pd
 
 _HERE = Path(__file__).parent
 sys.path.insert(0, str(_HERE))
-sys.path.insert(0, str(_HERE.parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(_HERE.parent / "xtaldist-dev" / "src"))
 
 from utils.embedding_utils import load_embeddings_h5
 from utils.plotting_utils import _save_figure_multi_format

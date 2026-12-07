@@ -8,7 +8,7 @@
 #SBATCH --time=24:00:00
 #SBATCH --output=logs/rext_rescore_%j.out
 
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 PY=/path/to/xtaldist_workspace/xtaldist_env/bin/python
 set -e
 

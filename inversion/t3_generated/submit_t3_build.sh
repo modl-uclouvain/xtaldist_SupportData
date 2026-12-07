@@ -12,7 +12,7 @@ set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh
 conda activate orb_env
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src JAX_PLATFORMS=cpu
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src JAX_PLATFORMS=cpu
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 HDF5_USE_FILE_LOCKING=FALSE
 NJ=${SLURM_CPUS_PER_TASK:-32}
 A="--n-jobs $NJ ${DATA:+--data $DATA} ${LIMIT:+--limit $LIMIT}"

@@ -14,5 +14,5 @@ set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/heldout/oracle
 export JAX_PLATFORMS=cpu OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
   XLA_FLAGS="--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1" \
-  PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src
+  PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src
 /path/to/xtaldist_workspace/conda_envs/orb_env/bin/python -u t1_fit.py ${ARGS:---n-jobs 32}

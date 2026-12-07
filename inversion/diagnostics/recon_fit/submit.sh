@@ -11,5 +11,5 @@
 # -> ~5 CPU-h, ~15 min on 32 workers; each task reloads the test parquet (memory), ceiling 2 h.
 set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/diagnostics/recon_fit
-export JAX_PLATFORMS=cpu OMP_NUM_THREADS=1 PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src
+export JAX_PLATFORMS=cpu OMP_NUM_THREADS=1 PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src
 /path/to/xtaldist_workspace/conda_envs/orb_env/bin/python -u diag_fit.py --n-jobs 32

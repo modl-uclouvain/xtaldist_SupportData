@@ -11,9 +11,9 @@ import umap
 # ============================================================
 # HARD-CODED PATHS
 # ============================================================
-AMD_NPY = Path("/globalscratch/ucl/modl/aanjum/Novelty_Analysis/MP_20_AMD_outputs/mp20_amd_embeddings.npy")
-META_CSV = Path("/globalscratch/ucl/modl/aanjum/Novelty_Analysis/MP_20_AMD_outputs/mp20_metadata.csv")
-OUTDIR = Path("/globalscratch/ucl/modl/aanjum/Novelty_Analysis/MP_20_AMD_outputs/umap_results")
+AMD_NPY = Path("/path/to/collaborator_scratch/Novelty_Analysis/MP_20_AMD_outputs/mp20_amd_embeddings.npy")
+META_CSV = Path("/path/to/collaborator_scratch/Novelty_Analysis/MP_20_AMD_outputs/mp20_metadata.csv")
+OUTDIR = Path("/path/to/collaborator_scratch/Novelty_Analysis/MP_20_AMD_outputs/umap_results")
 
 
 # ============================================================

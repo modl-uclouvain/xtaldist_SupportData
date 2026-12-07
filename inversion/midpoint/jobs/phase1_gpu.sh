@@ -10,7 +10,7 @@
 set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 source midpoint/jobs/cfg.sh
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src JAX_PLATFORMS=cpu
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src JAX_PLATFORMS=cpu
 for c in m2p m3a m3b; do setcfg $c; STAGE=nsg CELLS=$ALLC bash $RUN; done
 setcfg m2o; $PY midpoint/state_tools.py oracle_nsg --cache $CACHE --idx ${IDX}$ALLC.npy --state $STATE --src $R2/st_plain
 setcfg m3c; $PY midpoint/state_tools.py m3c_nsg --cache $CACHE --idx ${IDX}$ALLC.npy --state $STATE --src $R3/st_b

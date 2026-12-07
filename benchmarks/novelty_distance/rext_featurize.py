@@ -62,7 +62,7 @@ def featurize(structs, n_jobs, cache: Path) -> None:
 
     def _one(s):
         try:
-            return structure_to_rext(s, with_metadata=False).vector()
+            return structure_to_rext(s, k=40, with_metadata=False).vector()
         except Exception:
             return None
 

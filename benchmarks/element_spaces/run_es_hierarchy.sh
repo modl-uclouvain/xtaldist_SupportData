@@ -12,7 +12,7 @@
 # J6: b15g hierarchy on the 872 b15b triplets (MatterVial near/far), all forms, paired family
 # bootstrap, feature caches in data/n15g_hierarchy_parts -> data/n15g_hierarchy.json
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 use_novelty
 OUT=$REPO/benchmarks/novelty_distance/data/n15g_hierarchy.json
 echo "Start $(date) cpus=$NJ"

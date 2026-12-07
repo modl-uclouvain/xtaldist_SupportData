@@ -2,7 +2,7 @@
 import json, sys, numpy as np
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
-D = "/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/data/"
+D = "/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/data/"
 c = np.load(D + "n4_cache_lc/alex_mp20_val_all.npz"); F, ok = c["feats"], c["ok"]
 t = np.load(D + "n9_cache/train_lc.npz"); tr, tok = t["rows"], t["ok"]
 mu = np.nanmean(tr[tok], 0); sd = np.nanstd(tr[tok], 0) + 1e-12

@@ -1,6 +1,6 @@
 """T3 (REFEREE_RISK_TESTS_20261126.md): encode novel crystals from published generators into a k = 50 R_ext cache.
 
-Sources: XTALDIST/benchmarks/novelty_distance/data/n13_full/sets/gen_{mattergen,diffcsp,chemeleon}.pkl (5000 each).
+Sources: xtaldist-dev/benchmarks/novelty_distance/data/n13_full/sets/gen_{mattergen,diffcsp,chemeleon}.pkl (5000 each).
 Eligibility of a generated structure:
   - not a copy of an MP-20 training structure (data/n21/labels.pkl: 'match' empty and 'err' == 0);
   - ordered; all elements in the 89-element list of the cache;
@@ -45,10 +45,10 @@ os.environ.setdefault("HDF5_USE_FILE_LOCKING", "FALSE")
 HERE = Path(__file__).resolve().parent
 INV = HERE.parent
 ROOT = INV.parent
-sys.path[:0] = [str(INV / "common"), str(ROOT / "XTALDIST" / "src")]
+sys.path[:0] = [str(INV / "common"), str(ROOT / "xtaldist-dev" / "src")]
 import alexandria_dataset as AD  # noqa: E402
 
-ND = ROOT / "XTALDIST" / "benchmarks" / "novelty_distance" / "data"
+ND = ROOT / "xtaldist-dev" / "benchmarks" / "novelty_distance" / "data"
 GENS = ("mattergen", "diffcsp", "chemeleon")
 TEST_CACHE = INV / "common/cache/test_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5"
 RETR_INDEX = INV / "common/cache/retrieval_index_k50.pkl"

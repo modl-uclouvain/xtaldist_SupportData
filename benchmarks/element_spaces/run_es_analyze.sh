@@ -12,7 +12,7 @@
 # J5: b15g analyze, all forms (F0 F1 F2 F9 + 15 early + 4 RX), primary and no_kr_xe masks, one part per
 # (form, mask) in data/n15g_parts (resumable), paired bootstrap, -> data/n15g_formulations.json
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 use_novelty
 OUT=$REPO/benchmarks/novelty_distance/data/n15g_formulations.json
 echo "Start $(date) cpus=$NJ"

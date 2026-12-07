@@ -17,7 +17,7 @@ set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
 OV=/path/to/xtaldist_workspace/conda_envs/cudnn98_overlay/nvidia/cudnn/lib
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK:-4} MKL_NUM_THREADS=${SLURM_CPUS_PER_TASK:-4} JAX_PLATFORMS=cpu
 : "${CACHE:?}" "${IDX:?}" "${CELLS:?}" "${STATE:?}" "${STAGE:?}"
 read -r -a CL <<< "$CELLS"

@@ -21,14 +21,14 @@ echo "CPUs: $SLURM_CPUS_PER_TASK"
 cd /path/to/xtaldist_workspace/xtaldist_development
 # Code runs from the repository; run data stay in xtaldist_experiments ($XTALDIST_EXPERIMENTS).
 XE="${XTALDIST_EXPERIMENTS:-$PWD/xtaldist_experiments}"
-export PYTHONPATH="XTALDIST/src:XTALDIST/benchmarks:${PYTHONPATH:-}"
+export PYTHONPATH="xtaldist-dev/src:xtaldist-dev/benchmarks:${PYTHONPATH:-}"
 export OMP_NUM_THREADS=1
 export NUMEXPR_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 
 mkdir -p logs_e5
 
-python XTALDIST/benchmarks/completeness/task2_density_atom_count/run_task2.py \
+python xtaldist-dev/benchmarks/completeness/task2_density_atom_count/run_task2.py \
     --n-per-system 10000 \
     --k-max 200 \
     --n-jobs $SLURM_CPUS_PER_TASK \

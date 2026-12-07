@@ -11,5 +11,5 @@
 set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/diagnostics/recon_fit
 export JAX_PLATFORMS=cpu OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
-  PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src
+  PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src
 /path/to/xtaldist_workspace/conda_envs/orb_env/bin/python -u d3_basin.py ${ARGS:---n-jobs 32}

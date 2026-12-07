@@ -15,7 +15,7 @@
 set -euo pipefail
 
 HERE="${SLURM_SUBMIT_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
-SRC="$HERE/../../../XTALDIST/src"
+SRC="$HERE/../../../xtaldist-dev/src"
 
 source /path/to/user_scratch/xtaldist_env/bin/activate
 

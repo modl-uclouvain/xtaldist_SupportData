@@ -8,9 +8,9 @@
 #SBATCH --mem=60G
 #SBATCH --time=04:00:00
 #SBATCH --job-name=nd_feat_tc
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/feattc_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/feattc_%j.out
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 cd "$ND"
 for S in train calib; do
   OMP_NUM_THREADS=1 /path/to/xtaldist_workspace/novelty_env/bin/python featurize_learned.py \

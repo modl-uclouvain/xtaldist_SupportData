@@ -68,7 +68,7 @@ def featurise(form, structs, n_jobs):
 
         def one(s):
             try:
-                v = np.asarray(structure_to_rext(s, with_metadata=False).vector(), float)
+                v = np.asarray(structure_to_rext(s, k=40, with_metadata=False).vector(), float)
                 aug = rf.build_augmented(s.cart_coords, np.zeros((len(s), 1)), 0.0)
                 v[-5:] = rf.gauss_feature(s, float(rf.compute_amd(s, aug, 1, w_chem=0.0)[0]))
                 return v

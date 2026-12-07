@@ -5,7 +5,7 @@ Also records wall time per structure (CPU) for cost estimates."""
 import pickle, sys, time, json
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, "/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance")
+sys.path.insert(0, "/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance")
 from ndutils.structures import load_mp20
 from pymatgen.io.ase import AseAtomsAdaptor
 from mace.calculators import mace_mp

@@ -13,7 +13,7 @@
 # t=0.5), and the projection (e) on the same rows plus the endpoint test.
 set -uo pipefail
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src JAX_PLATFORMS=cpu OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src JAX_PLATFORMS=cpu OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 M=/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/midpoint
 cd $M
 T0=$(date +%s); el () { echo "[$(( $(date +%s) - T0 )) s] $*"; }

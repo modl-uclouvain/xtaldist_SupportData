@@ -6,10 +6,10 @@
 #SBATCH --mem=120G
 #SBATCH --time=01:00:00
 #SBATCH --job-name=rescore_figs
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/figs_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/figs_%j.out
 
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 source /path/to/xtaldist_workspace/xtaldist_env/bin/activate
 cd "$ND"
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1

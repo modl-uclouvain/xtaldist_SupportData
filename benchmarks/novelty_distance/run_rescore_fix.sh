@@ -7,10 +7,10 @@
 #SBATCH --mem=240G
 #SBATCH --time=24:00:00
 #SBATCH --job-name=nd_rescore_fix
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/rescore_fix_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/rescore_fix_%j.out
 
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 PY=/path/to/xtaldist_workspace/xtaldist_env/bin/python
 cd "$ND"
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1

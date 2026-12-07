@@ -9,13 +9,13 @@ from pymatgen.core import Structure
 # ============================================================
 # HARD-CODED SETTINGS
 # ============================================================
-TRAIN_CSV = "/globalscratch/ucl/modl/aanjum/Novelty_Analysis/MP_20_AMD/train.csv"
-VAL_CSV   = "/globalscratch/ucl/modl/aanjum/Novelty_Analysis/MP_20_AMD/val.csv"
-TEST_CSV  = "/globalscratch/ucl/modl/aanjum/Novelty_Analysis/MP_20_AMD/test.csv"
+TRAIN_CSV = "/path/to/collaborator_scratch/Novelty_Analysis/MP_20_AMD/train.csv"
+VAL_CSV   = "/path/to/collaborator_scratch/Novelty_Analysis/MP_20_AMD/val.csv"
+TEST_CSV  = "/path/to/collaborator_scratch/Novelty_Analysis/MP_20_AMD/test.csv"
 
 CIF_COLUMN = "cif"
 
-OUTPUT_DIR = "/globalscratch/ucl/modl/aanjum/Novelty_Analysis/MP_20_AMD_outputs"
+OUTPUT_DIR = "/path/to/collaborator_scratch/Novelty_Analysis/MP_20_AMD_outputs"
 
 LC_CSV_PATH     = f"{OUTPUT_DIR}/mp20_lc.csv"
 FAILED_CSV_PATH = f"{OUTPUT_DIR}/mp20_lc_failed.csv"

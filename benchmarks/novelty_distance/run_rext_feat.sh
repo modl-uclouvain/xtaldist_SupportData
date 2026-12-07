@@ -8,7 +8,7 @@
 #SBATCH --time=12:00:00
 #SBATCH --output=logs/rext_feat_%j.out
 
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 mkdir -p logs
 
 /path/to/xtaldist_workspace/xtaldist_env/bin/python rext_featurize.py --n-jobs 44

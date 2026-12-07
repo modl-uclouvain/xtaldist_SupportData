@@ -18,7 +18,7 @@ set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
 OV=/path/to/xtaldist_workspace/conda_envs/cudnn98_overlay/nvidia/cudnn/lib
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 CPT=${CPT:-${SLURM_CPUS_PER_TASK:-4}}
 [ -z "${SLURM_ARRAY_TASK_ID:-}" ] && { [ "$STAGE" = lattice ] || [ "$STAGE" = recon ]; } && CPT=${CPT_PAR:-1}
 export OMP_NUM_THREADS=$CPT MKL_NUM_THREADS=$CPT JAX_PLATFORMS=cpu

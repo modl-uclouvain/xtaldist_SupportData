@@ -100,16 +100,28 @@ def main() -> None:
                     help="E_linearity experiment directory")
     ap.add_argument("--out", type=Path, default=_DEFAULT_OUT,
                     help="figures output directory")
+    ap.add_argument("--v6", action="store_true",
+                    help="print-sized main-text variant with large fonts")
     args = ap.parse_args()
 
-    plt.rcParams.update({
-        "figure.dpi": 300, "font.family": "serif", "font.size": 10.5,
-        "axes.titlesize": 11, "axes.labelsize": 10.5,
-        "xtick.labelsize": 9.5, "ytick.labelsize": 9.5,
-        "legend.fontsize": 8.5, "lines.linewidth": 1.6,
-    })
-
-    fig, axes = plt.subplots(1, 3, figsize=(13.5, 4.4), sharey=True)
+    if args.v6:
+        plt.rcParams.update({
+            "figure.dpi": 300, "font.family": "serif", "font.size": 11,
+            "axes.titlesize": 12, "axes.labelsize": 11,
+            "xtick.labelsize": 10, "ytick.labelsize": 10,
+            "legend.fontsize": 9.5, "lines.linewidth": 1.8,
+        })
+        fig, axes = plt.subplots(1, 3, figsize=(7.8, 3.3), sharey=True)
+        ann_fs = 9.0
+    else:
+        plt.rcParams.update({
+            "figure.dpi": 300, "font.family": "serif", "font.size": 10.5,
+            "axes.titlesize": 11, "axes.labelsize": 10.5,
+            "xtick.labelsize": 9.5, "ytick.labelsize": 9.5,
+            "legend.fontsize": 8.5, "lines.linewidth": 1.6,
+        })
+        fig, axes = plt.subplots(1, 3, figsize=(13.5, 4.4), sharey=True)
+        ann_fs = 8.5
 
     # ---- panel (a): E9 strain, three modes ------------------------------
     ax = axes[0]
@@ -120,12 +132,24 @@ def main() -> None:
     plot_blocks(ax, piv_s, ls="--", label_blocks=False)
     plot_null(ax, args.src, "e9_strain")
     ax.axhline(FLOOR, color="0.7", lw=0.8)
-    ax.annotate("hydrostatic: all blocks, $\\delta=0$ (machine zero)",
-                xy=(0.30, 2.6e-4), fontsize=8.5, color="0.25")
-    ax.annotate("solid = uniaxial, dashed = shear",
-                xy=(0.42, 0.62), xycoords="axes fraction",
-                fontsize=8.5, color="0.25", ha="center")
-    ax.set_title("(a) strain (E9$'$)")
+    if args.v6:
+        ax.annotate("hydrostatic: all blocks $\\delta=0$",
+                    xy=(0.05, 2.9e-4), fontsize=ann_fs, color="0.25",
+                    bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.8))
+    else:
+        ax.annotate("hydrostatic: all blocks, $\\delta=0$ (machine zero)",
+                    xy=(0.30, 2.6e-4), fontsize=ann_fs, color="0.25")
+    if args.v6:
+        ax.annotate("solid = uniaxial\ndashed = shear",
+                    xy=(0.5, 0.82), xycoords="axes fraction",
+                    fontsize=ann_fs, color="0.25", ha="center", va="center",
+                    linespacing=1.4,
+                    bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.8))
+    else:
+        ax.annotate("solid = uniaxial, dashed = shear",
+                    xy=(0.42, 0.62), xycoords="axes fraction",
+                    fontsize=ann_fs, color="0.25", ha="center")
+    ax.set_title("(a) strain")
     ax.set_xlabel("path coordinate $x$")
     ax.set_ylabel(r"median $\delta(x)$")
     ax.set_yscale("log")
@@ -137,7 +161,7 @@ def main() -> None:
     plot_blocks(ax, piv, label_blocks=False)
     plot_null(ax, args.src, "e10_displacement")
     ax.axhline(FLOOR, color="0.7", lw=0.8)
-    ax.set_title("(b) displacement (E10$'$)")
+    ax.set_title("(b) displacement")
     ax.set_xlabel("path coordinate $x$")
 
     # ---- panel (c): E11 chemistry, single element ------------------------
@@ -147,9 +171,14 @@ def main() -> None:
     plot_blocks(ax, piv, label_blocks=False)
     plot_null(ax, args.src, "e11ext_chemistry")
     ax.axhline(FLOOR, color="0.7", lw=0.8)
-    ax.annotate("all non-chemical blocks: $\\delta=0$",
-                xy=(0.30, 2.6e-4), fontsize=8.5, color="0.25")
-    ax.set_title("(c) chemistry, single element (E11ext)")
+    if args.v6:
+        ax.annotate("non-chemical blocks: $\\delta=0$",
+                    xy=(0.05, 2.9e-4), fontsize=ann_fs, color="0.25",
+                    bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.8))
+    else:
+        ax.annotate("all non-chemical blocks: $\\delta=0$",
+                    xy=(0.30, 2.6e-4), fontsize=ann_fs, color="0.25")
+    ax.set_title("(c) chemistry" if args.v6 else "(c) chemistry, single element (E11ext)")
     ax.set_xlabel("path coordinate $x$")
 
     for ax in axes:
@@ -158,16 +187,23 @@ def main() -> None:
         ax.grid(True, which="both", alpha=0.25, lw=0.5)
 
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="lower center",
-               ncol=min(len(labels), 8), frameon=False,
-               bbox_to_anchor=(0.5, -0.02))
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    if args.v6:
+        fig.legend(handles, labels, loc="lower center",
+                   ncol=4, frameon=False, columnspacing=1.2,
+                   handletextpad=0.5, bbox_to_anchor=(0.5, -0.02))
+        fig.tight_layout(rect=(0, 0.13, 1, 1))
+    else:
+        fig.legend(handles, labels, loc="lower center",
+                   ncol=min(len(labels), 8), frameon=False,
+                   bbox_to_anchor=(0.5, -0.02))
+        fig.tight_layout(rect=(0, 0.07, 1, 1))
 
     args.out.mkdir(parents=True, exist_ok=True)
+    stem = "fig_linearity_v6" if args.v6 else "fig_linearity"
     for ext in ("pdf", "png"):
-        fig.savefig(args.out / f"fig_linearity.{ext}",
+        fig.savefig(args.out / f"{stem}.{ext}",
                     bbox_inches="tight")
-    print(f"wrote {args.out}/fig_linearity.{{pdf,png}}")
+    print(f"wrote {args.out}/{stem}.{{pdf,png}}")
 
 
 if __name__ == "__main__":

@@ -24,10 +24,10 @@
 
 Numbers computed here are written to data/<out stem>_numbers.json (default data/fig_evaluation_numbers.json).
 Run (xtaldist_env, login node is fine):  python make_fig_evaluation.py
-Output: XTALDIST/figures/fig_evaluation.{pdf,png,svg}
+Output: xtaldist-dev/figures/fig_evaluation.{pdf,png,svg}
 paper_v6 figure (adds panel (d)):
   python make_fig_evaluation.py --with-two-axis-panel --out fig_evaluation_v6
-Output: XTALDIST/figures/fig_evaluation_v6.{pdf,png,svg}, data/fig_evaluation_v6_numbers.json
+Output: xtaldist-dev/figures/fig_evaluation_v6.{pdf,png,svg}, data/fig_evaluation_v6_numbers.json
 """
 from __future__ import annotations
 
@@ -59,18 +59,18 @@ BLUE, ORANGE, PURPLE, GREEN, VERM, YELLOW = "#0072B2", "#E69F00", "#CC79A7", "#0
 INK, MUTED, GRID = "#222222", "#666666", "#DDDDDD"
 
 plt.rcParams.update({
-    "font.size": 8, "axes.titlesize": 8.5, "axes.labelsize": 8,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
+    "font.size": 10, "axes.titlesize": 10.5, "axes.labelsize": 10,
+    "xtick.labelsize": 9, "ytick.labelsize": 9, "legend.fontsize": 9,
     "axes.edgecolor": "#888888", "axes.linewidth": 0.8,
     "figure.dpi": 300, "savefig.dpi": 300, "savefig.bbox": "tight",
     "font.family": "DejaVu Sans",
 })
 
 BLOCK_STYLE = [  # (block key in b13_pilot.BLOCKS, label, colour)
-    ("crystal_shape", "crystal shape", BLUE),
-    ("lattice_shape", "lattice shape", GREEN),
-    ("scale", "crystal scale", PURPLE),
-    ("lattice_scale", "lattice scale", YELLOW),
+    ("crystal_shape", "crys. shape", BLUE),
+    ("lattice_shape", "lat. shape", GREEN),
+    ("scale", "crys. scale", PURPLE),
+    ("lattice_scale", "lat. scale", YELLOW),
     ("gaussian", "Gaussian", VERM),
 ]
 MAP_SETS = [("test", "MP-20 test"), ("gen_mattergen", "MatterGen"), ("gen_adit", "ADiT"), ("gen_cdvae", "CDVAE")]
@@ -84,9 +84,9 @@ def panel_a(ax, num):
     y, h = d["copy"].to_numpy(), d["has_formula"].to_numpy()
     series = [  # (label, score, mask, colour, json key)
         ("$R$, same formula", -np.minimum(d["R"].to_numpy(), 1e6), h, BLUE, "R"),
-        ("TNovD memorisation", d["tnovd_gnn_gold"].to_numpy(), h & (~y | d["in20"].to_numpy()), ORANGE,
+        ("TNovD", d["tnovd_gnn_gold"].to_numpy(), h & (~y | d["in20"].to_numpy()), ORANGE,
          "tnovd_gnn_gold"),
-        ("CFTD memorisation", d["cftd_gnn_n"].to_numpy(), h & (~y | d["in10"].to_numpy()), PURPLE, "cftd_gnn_n"),
+        ("CFTD", d["cftd_gnn_n"].to_numpy(), h & (~y | d["in10"].to_numpy()), PURPLE, "cftd_gnn_n"),
     ]
     num["a"] = {}
     for lab, s, m, c, key in series:
@@ -108,8 +108,8 @@ def panel_a(ax, num):
     ax.plot([0, 1], [0, 1], ls=":", color=MUTED, lw=0.8)
     ax.set_xlim(0, 1); ax.set_ylim(0, 1.01); ax.set_aspect("equal")
     ax.set_xlabel("false positive rate"); ax.set_ylabel("true positive rate")
-    ax.set_title("(a) copy detection, same-formula structures", loc="left")
-    ax.legend(frameon=False, loc="lower right", title="score (ROC AUC)", title_fontsize=7)
+    ax.set_title("(a) copy detection", loc="left")
+    ax.legend(frameon=False, loc="lower right", bbox_to_anchor=(1.0, 0.06), title="score (ROC AUC)", title_fontsize=6.5, fontsize=6.5, markerfirst=False, handlelength=1.1, borderaxespad=0.1, labelspacing=0.2)
     ax.grid(color=GRID, lw=0.5); ax.set_axisbelow(True)
 
 
@@ -165,9 +165,8 @@ def panel_b(ax_top, ax_bot, num):
     num["b"]["frac_after_below_before"] = float((ra < rb).mean())
     ax_top.tick_params(labelbottom=False)
     ax_bot.set_xlabel("$R$ to nearest same-formula training structure")
-    ax_top.set_title("(b) ADiT copies, block that sets the distance", loc="left")
-    ax_top.legend(frameon=False, loc="upper left", ncol=1, handlelength=1.0, title="block",
-                  title_fontsize=7)
+    ax_top.set_title("(b) ADiT copies", loc="left")
+    ax_top.legend(frameon=False, loc="upper left", bbox_to_anchor=(0.02, 0.98), ncol=1, handlelength=0.9, handletextpad=0.5, markerfirst=False, title="block", fontsize=6, title_fontsize=6.5, labelspacing=0.15, borderaxespad=0.1)
 
 
 def panel_c(axes, num):
@@ -194,12 +193,14 @@ def panel_c(axes, num):
                    rasterized=True)
         ax.axvline(T, color=INK, lw=0.7, ls="--"); ax.axhline(T, color=INK, lw=0.7, ls="--")
         for k, (px, py), ha, va in groups:
-            ax.text(px, py, f"{100 * fr[k]:.0f}%", transform=ax.transAxes, ha=ha, va=va, fontsize=7,
-                    color=INK, bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.8))
+            py2 = 0.02 if py < 0.5 else py
+            ax.text(px, py2, f"{100 * fr[k]:.0f}%", transform=ax.transAxes, ha=ha, va=va, fontsize=7,
+                    color=INK, zorder=6,
+                    bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.9))
         ax.set_xscale("log"); ax.set_yscale("log")
         ax.set_xlim(FLOOR * 0.7, 1); ax.set_ylim(FLOOR * 0.7, 1)
         ax.set_xticks([1e-4, 1e-3, 1e-2, 1e-1]); ax.set_xticklabels(["$10^{-4}$", "", "$10^{-2}$", ""])
-        ax.set_title(name, fontsize=8)
+        ax.set_title(name, fontsize=9.5)
         ax.set_xlabel("relaxation distance")
         ax.grid(color=GRID, lw=0.5); ax.set_axisbelow(True)
     axes[0].set_ylabel("novelty after relaxation")
@@ -207,10 +208,10 @@ def panel_c(axes, num):
         ax.tick_params(labelleft=False)
     # group names, once, on the first map
     a0 = axes[0]
-    for txt, (px, py) in (("near,\nrelaxed", (0.03, 0.17)), ("near,\nunrelaxed", (0.97, 0.17)),
-                          ("novel,\nrelaxed", (0.03, 0.83)), ("novel,\nunrelaxed", (0.97, 0.83))):
+    for txt, (px, py) in (("near,\nrelaxed", (0.03, 0.22)), ("near,\nunrelaxed", (0.97, 0.22)),
+                          ("novel,\nrelaxed", (0.03, 0.78)), ("novel,\nunrelaxed", (0.97, 0.78))):
         a0.text(px, py, txt, transform=a0.transAxes, ha="left" if px < 0.5 else "right",
-                va="center", fontsize=6, color=MUTED,
+                va="center", fontsize=6, color=MUTED, zorder=4,
                 bbox=dict(boxstyle="round,pad=0.1", fc="white", ec="none", alpha=0.8))
 
 
@@ -242,7 +243,7 @@ def panel_d(ax, num):
     ax.set_xlim(0, 100); ax.set_ylim(ys[-1] - 0.5, ys[0] + 0.5)
     ax.set_xlabel("structures (%)")
     ax.set_title(f"(d) two-axis profile ($t={T}$, MACE-MP-0b3 relaxation)", loc="left")
-    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=4, handlelength=1.0)
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=4, handlelength=1.0, markerfirst=False)
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
 
@@ -251,20 +252,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--with-two-axis-panel", action="store_true",
                     help="add panel (d), stacked two-axis groups for MP-20 test and six generators (paper_v6)")
-    ap.add_argument("--out", default="fig_evaluation", help="output stem in XTALDIST/figures/")
+    ap.add_argument("--out", default="fig_evaluation", help="output stem in xtaldist-dev/figures/")
     args = ap.parse_args()
     num = {}
     if args.with_two_axis_panel:
-        fig = plt.figure(figsize=(7.0, 7.6))
-        outer = fig.add_gridspec(3, 1, height_ratios=[1.25, 1.0, 0.95], hspace=0.42)
+        fig = plt.figure(figsize=(7.0, 8.3))
+        outer = fig.add_gridspec(3, 1, height_ratios=[1.25, 1.0, 0.95], hspace=0.58)
     else:
         fig = plt.figure(figsize=(7.0, 5.4))
-        outer = fig.add_gridspec(2, 1, height_ratios=[1.25, 1.0], hspace=0.42)
-    top = outer[0].subgridspec(1, 2, width_ratios=[1.0, 1.25], wspace=0.28)
+        outer = fig.add_gridspec(2, 1, height_ratios=[1.25, 1.0], hspace=0.58)
+    top = outer[0].subgridspec(1, 2, width_ratios=[1.0, 1.25], wspace=0.34)
     ax_a = fig.add_subplot(top[0])
     bgs = top[1].subgridspec(2, 1, hspace=0.12)
     ax_b1 = fig.add_subplot(bgs[0]); ax_b2 = fig.add_subplot(bgs[1], sharex=ax_b1)
-    cgs = outer[1].subgridspec(1, 4, wspace=0.08)
+    cgs = outer[1].subgridspec(1, 4, wspace=0.12)
     ax_c = [fig.add_subplot(cgs[k]) for k in range(4)]
     panel_a(ax_a, num)
     panel_b(ax_b1, ax_b2, num)

@@ -13,7 +13,7 @@
 set -euo pipefail
 HERE="${SLURM_SUBMIT_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
 source /path/to/xtaldist_workspace/novelty_env/bin/activate
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd "$HERE"
 if [ "${MODE:-featurize}" = featurize ]; then
   t=$SLURM_ARRAY_TASK_ID

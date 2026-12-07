@@ -11,5 +11,5 @@
 set -euo pipefail
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src OMP_NUM_THREADS=1 JAX_PLATFORMS=cpu
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src OMP_NUM_THREADS=1 JAX_PLATFORMS=cpu
 python -u latent/l3_make_cache.py --n-jobs 32 "$@"

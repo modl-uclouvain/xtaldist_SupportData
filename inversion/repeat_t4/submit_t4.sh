@@ -15,7 +15,7 @@
 # Walltime: slowest N on these rows in the original run ~34 min (N17) + 30 % + model loading -> 50 min.
 set -euo pipefail
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 JAX_PLATFORMS=cpu
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 N=$(printf %02d $SLURM_ARRAY_TASK_ID)

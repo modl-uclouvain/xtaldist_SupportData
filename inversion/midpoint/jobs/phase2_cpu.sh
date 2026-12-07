@@ -8,7 +8,7 @@
 set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 source midpoint/jobs/cfg.sh
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src JAX_PLATFORMS=cpu OMP_NUM_THREADS=1
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src JAX_PLATFORMS=cpu OMP_NUM_THREADS=1
 # lattice stage = state_tools.py lattice_safe (decoder fit with a 60 s limit per SG (120 s in the test); see its docstring)
 for c in m2p m2o m3a m3b; do setcfg $c
   $PY midpoint/state_tools.py lattice_safe --cache $CACHE --idx ${IDX}$ALLC.npy --state $STATE --n-jobs $SLURM_CPUS_PER_TASK --fit-limit ${FIT_LIMIT:-60}

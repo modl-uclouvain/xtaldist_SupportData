@@ -20,7 +20,7 @@ import numpy as np
 import pandas as pd
 
 _HERE = Path(__file__).resolve().parent
-_SRC = _HERE.parent.parent.parent / "XTALDIST" / "src"
+_SRC = _HERE.parent.parent.parent / "xtaldist-dev" / "src"
 sys.path.insert(0, str(_SRC))
 sys.path.insert(0, str(_HERE.parent.parent))
 

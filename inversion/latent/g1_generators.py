@@ -57,7 +57,7 @@ sys.path[:0] = [str(HERE)]
 from l2_analyse import min_dist_ok, read_cif  # noqa: E402
 from l3_analyse import INV, PPD, charge_ok, relax, to_struct  # noqa: E402
 
-XT = Path(os.environ.get("XTALDIST_REPO", INV.parent / "XTALDIST"))
+XT = Path(os.environ.get("XTALDIST_REPO", INV.parent / "xtaldist-dev"))
 sys.path.insert(1, str(XT / "benchmarks" / "novelty_distance"))
 from ndutils.paths import DATA_DIR, XTALMET_DIR  # noqa: E402
 

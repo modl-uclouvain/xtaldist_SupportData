@@ -30,7 +30,7 @@ Masks. "primary": rows valid under every requested form (He, Ne, Ar have no GM v
 rows). "no_kr_xe": additionally drops every train, query, noise and relabel row whose structure
 contains Kr or Xe (not well determined in the GM spaces). Baselines are recomputed on each mask.
 
-Run with novelty_env and PYTHONPATH=XTALDIST/src (as the registered b15 runs).
+Run with novelty_env and PYTHONPATH=xtaldist-dev/src (as the registered b15 runs).
 """
 from __future__ import annotations
 

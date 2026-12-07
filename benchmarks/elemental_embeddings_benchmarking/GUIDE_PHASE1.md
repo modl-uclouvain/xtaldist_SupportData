@@ -153,9 +153,9 @@ Aggregates accuracy scores, Jaccard indices, and analogy metrics from RQ1–RQ4 
 
 All baselines are defined in `_load_baselines()` in the RQ script, which delegates to XTALDIST's data files:
 
-- **Pettifor** — `xtaldist.embeddings._pettifor()` → `XTALDIST/data/mod_petti.json`
+- **Pettifor** — `xtaldist.embeddings._pettifor()` → `xtaldist-dev/data/mod_petti.json`
   - Modified Pettifor number: 1D empirical chemical scale derived from observed substitution patterns in crystal structures, normalized to [0, 1]
-- **ICSD Substitution** — `xtaldist.embeddings._substitution()` → `XTALDIST/data/substitution.dat`
+- **ICSD Substitution** — `xtaldist.embeddings._substitution()` → `xtaldist-dev/data/substitution.dat`
   - Co-occurrence counts of element pairs in the ICSD (Inorganic Crystal Structure Database), L2-normalized to 98D vectors
   - Each element's vector encodes how frequently it co-occurs with every other element
 - **Random** — `np.random.default_rng(42)`, 832D L2-normalized Gaussian noise

@@ -29,7 +29,7 @@ os.environ['HDF5_USE_FILE_LOCKING'] = 'FALSE'
 
 # Add parent directory to path for imports
 # Main XTALDIST package (late-fusion AMD computation, embeddings, io)
-sys.path.insert(0, str(Path(__file__).parent.parent.parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(Path(__file__).parent.parent.parent / "xtaldist-dev" / "src"))
 
 try:
     from pymatgen.core import Structure, Lattice
@@ -231,11 +231,14 @@ def compute_r_vector_and_components(
     # k_lat=50 truncates the lattice spectrum, so recovery fails (no seed) or
     # converges to a wrong cell for ~2.4% of anisotropic cells; keep the row
     # and mark the recovered parameters as NaN.
+    # 2026-12-07: the primitive volume is part of R (lc_lat = V^(1/3)) and is
+    # passed to the revised recover_lattice, which needs it when the third
+    # basis vector lies beyond the k_lat lengths (elongated cells).
     from lattice_recovery import recover_lattice_from_amd
     from xtaldist.lattice import InsufficientSpectrumError
     target = rep.lc_lat * amd_lat
     try:
-        recovered_cell, residual = recover_lattice_from_amd(target)
+        recovered_cell, residual = recover_lattice_from_amd(target, volume=rep.lc_lat ** 3)
         ok = residual < 1e-3 * target[0]
     except InsufficientSpectrumError:
         ok = False
@@ -896,7 +899,8 @@ def collate_fn(batch: List[dict]) -> dict:
 if __name__ == "__main__":
     # Test the dataset on a small sample
     parquet_path = str(Path(__file__).parent / "data" / "alex_mp_20" / "val.parquet")
-    embedding_h5_path = "/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/data/global_mean_embeddings.h5"
+    from xtaldist.embeddings import DATA_DIR
+    embedding_h5_path = str(DATA_DIR / "global_mean_embeddings.h5")
 
     dataset = AlexandriaDataset(
         parquet_path,

@@ -21,7 +21,7 @@ echo "CPUs: $SLURM_CPUS_PER_TASK"
 cd /path/to/xtaldist_workspace/xtaldist_development
 # Code runs from the repository; run data stay in xtaldist_experiments ($XTALDIST_EXPERIMENTS).
 XE="${XTALDIST_EXPERIMENTS:-$PWD/xtaldist_experiments}"
-export PYTHONPATH="XTALDIST/src:XTALDIST/benchmarks:${PYTHONPATH:-}"
+export PYTHONPATH="xtaldist-dev/src:xtaldist-dev/benchmarks:${PYTHONPATH:-}"
 export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
 export NUMEXPR_NUM_THREADS=$SLURM_CPUS_PER_TASK
 export MKL_NUM_THREADS=$SLURM_CPUS_PER_TASK
@@ -47,7 +47,7 @@ print(f'Removed {before - after} real rows ({before} -> {after})')
 fi
 
 # Rerun with 100K real, parallelized NNLS
-python XTALDIST/benchmarks/completeness/task3_composition_injectivity/compression_sweep/run_compression_sweep.py \
+python xtaldist-dev/benchmarks/completeness/task3_composition_injectivity/compression_sweep/run_compression_sweep.py \
     --synthetic-path "$RESULTS_DIR/synthetic_formulas.npz" \
     --real-path "$RESULTS_DIR/real_compositions.npz" \
     --checkpoint-dir "$RESULTS_DIR" \

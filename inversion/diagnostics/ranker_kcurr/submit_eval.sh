@@ -12,7 +12,7 @@
 # test split, identical negatives, K = 16 / 64 / 256.
 set -uo pipefail
 PY=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 D=/path/to/xtaldist_workspace/xtaldist_development/diagnostics/ranker_kcurr
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 W=wyckoff

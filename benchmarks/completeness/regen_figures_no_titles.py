@@ -17,7 +17,7 @@ TASK3_RESULTS = _HERE / "task3_composition_injectivity" / "results"
 TASK4_RESULTS = _HERE / "task4_vacancy_retrieval" / "results"
 FIGURES_DIR = (
     _HERE.parent.parent
-    / "XTALDIST" / "benchmarks" / "elemental_embeddings_benchmarking" / "figures"
+    / "xtaldist-dev" / "benchmarks" / "elemental_embeddings_benchmarking" / "figures"
 )
 BACKUP_DIR = FIGURES_DIR / "figures_backup_titles"
 

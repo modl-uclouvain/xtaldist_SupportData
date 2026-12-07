@@ -89,7 +89,8 @@ def main():
         best_fusion_rows.append({"property": prop, "best_fusion": best["fusion"]})
     best_fusion_df = pd.DataFrame(best_fusion_rows)
 
-    fig, axes = plt.subplots(1, 2, figsize=(14, max(6, 0.3 * len(best_lambda_df))))
+    fig, axes = plt.subplots(1, 2, figsize=(9.5, max(6.5, 0.28 * len(best_lambda_df))),
+                            gridspec_kw={"width_ratios": [2.1, 1.0]})
 
     colors = {"geometric": "tab:blue", "electronic": "tab:red", "thermal": "tab:green", "other": "tab:gray"}
     axes[0].barh(
@@ -99,7 +100,7 @@ def main():
     axes[0].set_xlabel(r"Optimal $\lambda$ (w_chem)")
     axes[0].set_title("(a) Optimal chemical weight per property")
     handles = [plt.Rectangle((0, 0), 1, 1, color=c) for c in colors.values()]
-    axes[0].legend(handles, colors.keys(), loc="lower right", fontsize=8)
+    axes[0].legend(handles, colors.keys(), loc="lower right", fontsize=10)
 
     fusion_counts = best_fusion_df["best_fusion"].value_counts()
     axes[1].bar(fusion_counts.index, fusion_counts.values, color="tab:purple")

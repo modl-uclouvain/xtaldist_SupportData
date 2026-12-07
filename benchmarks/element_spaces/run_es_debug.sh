@@ -13,7 +13,7 @@
 # with limits. The full jobs depend on this job (afterok). It also writes the full G8 and RX8 train
 # feature files, which J3/J4 then skip. Debug outputs go to results/debug/ with the job id in the name.
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 D=$RESULTS/debug
 T=_debug_${SLURM_JOB_ID:-local}
 mkdir -p "$D"

@@ -11,7 +11,7 @@
 # k=200 version took 1.2 min for 200 rows; k=50 is cheaper. Ceiling ~10 min (train parquet load), +30% -> 15, rounded 20.
 set -euo pipefail
 PYTHON=/path/to/xtaldist_workspace/conda_envs/orb_env/bin/python
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 for s in test train; do

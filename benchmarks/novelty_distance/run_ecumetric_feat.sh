@@ -9,7 +9,7 @@
 #SBATCH --time=4:00:00
 #SBATCH --output=logs/ecu_feat_%j.out
 
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 
 /path/to/xtaldist_workspace/ecumetric_env/bin/python featurize_ecumetric.py \
     --source pkl:data/n4_cache/alex_mp20_val_8000.pkl \

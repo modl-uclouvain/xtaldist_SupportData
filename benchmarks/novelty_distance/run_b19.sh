@@ -14,7 +14,7 @@
 set -euo pipefail
 HERE="${SLURM_SUBMIT_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
 source /path/to/xtaldist_workspace/novelty_env/bin/activate
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd "$HERE"
 echo "Start: $(date) $*"
 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u b19_dedup_tests.py "$@"

@@ -11,5 +11,5 @@
 # Cell-check control step 1 (diagnostic). Usage: sbatch run_cell_check.sh [--limit 20]
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/inversion/diagnostics/cell_check
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/inversion/diagnostics/cell_check
 python cell_check.py --n-jobs 32 "$@"

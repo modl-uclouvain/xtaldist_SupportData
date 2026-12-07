@@ -13,7 +13,7 @@
 # Resumable per row (records.jsonl per cell; proj.jsonl).
 set -uo pipefail
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env
-export MODE=full PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src JAX_PLATFORMS=cpu
+export MODE=full PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src JAX_PLATFORMS=cpu
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 source midpoint/jobs/cfg.sh
 T0=$(date +%s); el () { echo "[$(( $(date +%s) - T0 )) s] $*"; }

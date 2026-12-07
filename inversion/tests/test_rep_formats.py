@@ -7,7 +7,7 @@ from pymatgen.core import Structure, Lattice
 from pymatgen.symmetry.analyzer import SpacegroupAnalyzer
 
 # Add XTALDIST src to path
-XTALDIST_SRC = Path(__file__).parent.parent / "XTALDIST" / "src"
+XTALDIST_SRC = Path(__file__).parent.parent / "xtaldist-dev" / "src"
 sys.path.insert(0, str(XTALDIST_SRC))
 
 from xtaldist.representation import representation_vector, RepFormat

@@ -15,7 +15,7 @@
 # Earlier runs: 8,000 structures in < 1 min (16394977) -> ~65k structures ~10 min, ceiling 1 h.
 # TEST=1: 32 structures of the Alex-MP-20 val pool, compared with the stored b4_ecumetric.parquet.
 set -euo pipefail
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 PY=/path/to/xtaldist_workspace/ecumetric_env/bin/python
 OUT=data/features/n22_ecumetric; mkdir -p $OUT
 echo "Start: $(date)"

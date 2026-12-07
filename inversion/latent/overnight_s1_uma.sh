@@ -39,6 +39,6 @@ say "UMA relax array: $R4"
 # 5. hull and summaries (afterany: the hull stage reports missing relaxations itself)
 H5=$(sbatch --parsable -A YOUR_SLURM_ACCOUNT -p shared -t 01:00:00 -c 4 --mem=32G -J uma_hull -d afterany:$R4,afterok:$AN_S \
      -o logs_i4/uma_hull_%j.out -e logs_i4/uma_hull_%j.err \
-     --wrap "$XENV; cd $PWD; python -u -W ignore latent/uma_lemat.py hull; $OENV; cd ../XTALDIST/inversion; python -u -W ignore scripts/latent_sampling_summary_20261127.py results/20261127/latent_sampling_summary_660_s1.json gauss660 local660 flow_t0.4 flow_t0.4_s1")
+     --wrap "$XENV; cd $PWD; python -u -W ignore latent/uma_lemat.py hull; $OENV; cd ../xtaldist-dev/inversion; python -u -W ignore scripts/latent_sampling_summary_20261127.py results/20261127/latent_sampling_summary_660_s1.json gauss660 local660 flow_t0.4 flow_t0.4_s1")
 say "hull + summaries: $H5"
 say "chain submitted"

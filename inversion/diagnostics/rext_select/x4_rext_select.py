@@ -11,7 +11,7 @@ Distances (all on the vector [log s, geo/s, chem, log a_lat, lat/a_lat, comp, ga
   geo, chem : block L-infinity of the geometric and chemical blocks alone (diagnostic)
 Also checks that featurising the true structure reproduces the cached vector.
 
-Run (orb_env, PYTHONPATH=XTALDIST/src):  python x4_rext_select.py <cache.h5> <parquet> <out.json> <run_dir>...
+Run (orb_env, PYTHONPATH=xtaldist-dev/src):  python x4_rext_select.py <cache.h5> <parquet> <out.json> <run_dir>...
 """
 import json
 import sys

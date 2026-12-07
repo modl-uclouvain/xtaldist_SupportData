@@ -17,7 +17,7 @@
     nearest training structure in R_ext (k=50)
         inversion/results/20261127/retrieval_baseline_k50.json  sets.strat.by_n[N].sm_match
 
-Output: XTALDIST/figures/fig_inversion.{pdf,png,svg}
+Output: xtaldist-dev/figures/fig_inversion.{pdf,png,svg}
 
 paper_v6 variant (--v6):
 (b) keeps only the final decoder (search, search + retrieval) and the
@@ -43,7 +43,7 @@ paper_v6 variant (--v6):
 Usage:
     python inversion/scripts/make_fig_inversion.py
     python inversion/scripts/make_fig_inversion.py --v6 --out fig_inversion_v6
-        (writes XTALDIST/figures/fig_inversion_v6.{pdf,png,svg})
+        (writes xtaldist-dev/figures/fig_inversion_v6.{pdf,png,svg})
 """
 
 from __future__ import annotations
@@ -52,13 +52,15 @@ import argparse
 import json
 from pathlib import Path
 
+import numpy as np
+
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Rectangle
 
-_XT = Path(__file__).resolve().parents[2]  # XTALDIST/
+_XT = Path(__file__).resolve().parents[2]  # xtaldist-dev/
 RES = _XT / "inversion" / "results"
 OUT = _XT / "figures" / "fig_inversion"
 
@@ -73,8 +75,8 @@ MUTED = "#666666"
 GRID = "#DDDDDD"
 
 plt.rcParams.update({
-    "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8.5,
-    "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "legend.fontsize": 7.2,
+    "font.size": 11, "axes.titlesize": 12, "axes.labelsize": 11,
+    "xtick.labelsize": 10, "ytick.labelsize": 10, "legend.fontsize": 10,
     "axes.edgecolor": "#888888", "axes.linewidth": 0.8,
     "figure.dpi": 300, "savefig.dpi": 300, "savefig.bbox": "tight",
     "font.family": "DejaVu Sans",
@@ -323,44 +325,80 @@ def draw_generation(ax):
     return cnt
 
 
-def draw_dnn_placeholder(ax):
-    # TODO(v6): replace this placeholder by histograms of the per-vector ratio
-    # d_nn / (test median at the same N) for flow, local, Gaussian and the 660
-    # unseen test vectors, read from
-    #   inversion/results/20261130/dnn_ratio_per_vector.json
-    # written by inversion/scripts/dnn_ratio_per_vector_20261201.py (not yet
-    # written; copy of the latent/common_dnn_ratio.py logic, orb_env). Its
-    # medians must reproduce inversion/results/20261127/common_dnn_ratio.json.
+def draw_dnn(ax):
+    """Distribution of the per-vector distance ratio d_nn / (test median at
+    the same N) for the pooled flow sample, the local and Gaussian samplers,
+    and the test-split reference vectors, from
+    inversion/results/20261130/dnn_ratio_per_vector.json (written by
+    inversion/scripts/dnn_ratio_per_vector_20261201.py; medians checked there
+    against inversion/results/20261127/common_dnn_ratio.json)."""
+    try:
+        dnn = json.loads((RES / "20261130" / "dnn_ratio_per_vector.json").read_text())
+    except FileNotFoundError:
+        draw_dnn_missing(ax)
+        return
+    sets = [("flow_t0.4+flow_t0.4_s1", "flow", BLUE),
+            ("local660", "local", GREEN),
+            ("gauss660", "Gaussian", ORANGE)]
+    bins = np.logspace(-1.3, 1.6, 34)
+    tr = np.array(dnn["sets"]["test"]["ratio"])
+    ax.hist(tr, bins=bins, density=True, color="0.85", ec="none", zorder=1,
+            label="test reference")
+    for key, lab, col in sets:
+        r = np.array(dnn["sets"][key]["ratio"])
+        h, edges = np.histogram(r, bins=bins, density=True)
+        ax.step(edges[:-1], h, where="post", color=col, lw=1.2, zorder=3,
+                label=f"{lab} (med. {dnn['sets'][key]['d_nn_ratio_median']:.2f})")
+    ax.set_xscale("log")
+    ax.set_xlim(bins[0], bins[-1])
+    ax.set_xlabel("distance to nearest training vector\n(units of the test median)",
+                  fontsize=7.2)
+    ax.set_ylabel("density", fontsize=7.2)
+    ax.tick_params(labelsize=6.4)
+    ax.grid(color=GRID, lw=0.5)
+    ax.set_axisbelow(True)
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+    ax.legend(frameon=False, fontsize=5.8, loc="upper right", handlelength=1.4)
+    ax.axvline(1.0, color="0.45", lw=0.8, ls=":", zorder=2)
+
+
+def draw_dnn_missing(ax):
     ax.set_xticks([]); ax.set_yticks([])
     for sp in ax.spines.values():
         sp.set_color(VERM); sp.set_linestyle("--"); sp.set_linewidth(1.0)
-    ax.text(0.5, 0.5,
-            "placeholder\n\nper-vector distances\n"
-            "script inversion/scripts/\ndnn_ratio_per_vector_20261201.py\n"
-            "data inversion/results/20261130/\ndnn_ratio_per_vector.json\n\n"
-            "not yet computed",
+    ax.text(0.5, 0.5, "dnn_ratio_per_vector.json\nmissing",
             transform=ax.transAxes, ha="center", va="center", fontsize=6.0,
-            color=VERM, linespacing=1.3)
-    ax.set_xlabel("distance to nearest training vector\n(units of the test median)",
-                  fontsize=7.2)
+            color=VERM)
+
+
+def main_v6ab(out: Path):
+    fw, fh = 7.0, 6.0
+    fig = plt.figure(figsize=(fw, fh))
+    axa = fig.add_axes([0.0, 1 - 2.8 / fh, 1.0, 2.8 / fh])
+    axb = fig.add_axes([0.075, 0.07, 0.915, 2.55 / fh])
+    draw_schematic(axa)
+    draw_success(axb, v6=True)
+    axa.text(0.0, 2.8, "(a)", fontsize=13, fontweight="bold", va="top")
+    axb.text(-0.075, 1.06, "(b)", transform=axb.transAxes, fontsize=13,
+             fontweight="bold", va="bottom")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    for ext in (".pdf", ".png", ".svg"):
+        fig.savefig(out.with_suffix(ext))
+    plt.close(fig)
+    print(f"[plot] wrote {out}.pdf / .png / .svg")
 
 
 def main_v6(out: Path):
-    fw, fh = 7.0, 8.9
+    # SI figure: panels (a)/(b) of the old layout moved to the main text
+    # (fig_inversion_v6ab), so only the generation panel remains, with the
+    # distance distribution beside it.
+    fw, fh = 7.0, 2.75
     fig = plt.figure(figsize=(fw, fh))
-    axa = fig.add_axes([0.0, 1 - 2.8 / fh, 1.0, 2.8 / fh])
-    axb = fig.add_axes([0.075, 3.30 / fh, 0.915, 2.35 / fh])
-    axc1 = fig.add_axes([0.075, 0.62 / fh, 0.56, 2.05 / fh])
-    axc2 = fig.add_axes([0.70, 0.62 / fh, 0.29, 2.05 / fh])
-    draw_schematic(axa)
-    draw_success(axb, v6=True)
+    axc1 = fig.add_axes([0.065, 0.17, 0.55, 0.66])
+    axc2 = fig.add_axes([0.71, 0.17, 0.27, 0.66])
     cnt = draw_generation(axc1)
-    draw_dnn_placeholder(axc2)
-    axa.text(0.0, 2.8, "(a)", fontsize=9, fontweight="bold", va="top")
-    axb.text(-0.075, 1.06, "(b)", transform=axb.transAxes, fontsize=9,
-             fontweight="bold", va="bottom")
-    axc1.text(-0.122, 1.06, "(c)", transform=axc1.transAxes, fontsize=9,
-              fontweight="bold", va="bottom")
+    draw_dnn(axc2)
     axc1.text(0.0, 1.06, "generation in " + RX, transform=axc1.transAxes,
               fontsize=8.5, va="bottom")
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -375,8 +413,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--v6", action="store_true",
                     help="paper_v6 layout: reduced (b) and new panel (c)")
-    ap.add_argument("--out", default="fig_inversion", help="output stem in XTALDIST/figures/")
+    ap.add_argument("--v6ab", action="store_true",
+                    help="paper_v6 final: panels (a)+(b) only, v6-reduced (b)")
+    ap.add_argument("--out", default="fig_inversion", help="output stem in xtaldist-dev/figures/")
     args = ap.parse_args()
+    if args.v6ab:
+        return main_v6ab(OUT.with_name(args.out))
     if args.v6:
         return main_v6(OUT.with_name(args.out))
     fw, fh = 7.0, 6.0

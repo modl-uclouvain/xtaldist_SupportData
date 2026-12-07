@@ -9,7 +9,7 @@ Outcomes: valid and ordered decode (VO), stable (e_hull < 0.1 eV/atom after rela
 MP-20 and Alex-MP-20 train), S.U.N. (union). Reported: ROC AUC with 2,000 bootstrap resamples (seed 0), and the
 S.U.N. rate of the best fraction q of all sampled vectors ranked by a signal (undecoded rows last).
 Sets: our Alex-MP-20 flow (flow_t0.4 + _s1, search) and our MP-20 flow at T = 0.6 (MP-20 decoder, search).
-Usage (from XTALDIST/inversion): python scripts/generator_reward_signals_20261205.py
+Usage (from xtaldist-dev/inversion): python scripts/generator_reward_signals_20261205.py
 """
 import json
 from pathlib import Path

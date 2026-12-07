@@ -11,6 +11,6 @@
 #SBATCH --error=logs/%x_%j.err
 # J11: SI table data -> results/si_element_spaces.json
 set -euo pipefail
-source /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/element_spaces/es_common.sh
+source /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/element_spaces/es_common.sh
 use_xtaldist
 run_unless_exists "$RESULTS/si_element_spaces.json" python -u "$ES/summarize_element_spaces.py"

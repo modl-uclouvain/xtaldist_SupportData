@@ -15,7 +15,7 @@
 set -euo pipefail
 HERE="${SLURM_SUBMIT_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
 source /path/to/xtaldist_workspace/novelty_env/bin/activate
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src:${PYTHONPATH:-}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src:${PYTHONPATH:-}
 cd "$HERE"
 echo "Start: $(date)"
 n=$(ls data/n13_full/C/ | grep -cE "^(test|gen_[a-z]+)_relax_[0-9]{5}\.pkl$")

@@ -11,5 +11,5 @@
 # normalisation fix (io.py: d=1 embeddings now kept raw).
 set -euo pipefail
 source /path/to/xtaldist_workspace/xtaldist_env/bin/activate
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python gauss_featurize.py --force --n-jobs 60

@@ -14,7 +14,7 @@
 # GPU featurization (GNN + MACE) for xtalmet_diffcsppp and xtalmet_mattergen.
 # Array indices 84 and 85 (0-indexed) in the sorted gen_sets/mp20/*.pkl list.
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 GS="$ND/data/gen_sets/mp20"
 OUT="$ND/data/features/b2_mp20"
 WHICH="mace_proj128,cftd_gnn"

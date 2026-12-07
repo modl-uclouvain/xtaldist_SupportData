@@ -76,7 +76,8 @@ JARVIS_PROPERTIES = [
 K_VALUES = [2, 3, 5, 8, 10, 20, 30]
 DEFAULT_K = 10
 
-EMB_H5 = _XTALDIST_ROOT / "data" / "global_mean_embeddings.h5"
+from xtaldist.embeddings import DATA_DIR as _XTALDIST_DATA_DIR  # noqa: E402  (package element tables)
+EMB_H5 = _XTALDIST_DATA_DIR / "global_mean_embeddings.h5"
 LOCKED_CSV = _HERE / "elmd_baseline" / "locked_10k_properties.csv"
 RESULTS_DIR = _HERE / "results"
 
@@ -292,7 +293,7 @@ def run_r_ext(df: pd.DataFrame, structures: list[Structure],
 
     def _one(s):
         try:
-            return structure_to_rext(s, with_metadata=False).vector()
+            return structure_to_rext(s, k=40, with_metadata=False).vector()
         except Exception as exc:
             log.debug("structure_to_rext failed: %s", exc)
             return None

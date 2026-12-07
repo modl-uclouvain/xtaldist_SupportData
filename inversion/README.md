@@ -2,7 +2,7 @@
 
 Code for the manuscript inversion section and Methods
 "Inversion decoder". This directory is the canonical copy of the inversion code. The run
-directory `xtaldist_inv` (sibling of `XTALDIST/` on Lucia, branch `tripartite-manneback`) holds
+directory `xtaldist_inv` (sibling of `xtaldist-dev/` on Lucia, branch `tripartite-manneback`) holds
 the run outputs, decoder state, caches and model weights. The code written there after 2026-11-23
 (final decoder flags, `final_cc`, `latent`, `heldout`, `t3_generated`, `midpoint`, `repeat_t4`,
 retrieval index builder) was copied here on 2026-11-28.

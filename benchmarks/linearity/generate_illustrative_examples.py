@@ -12,7 +12,7 @@ Mechanism 3: Symmetry translation break (E11, 4-atom cell)
 """
 
 import sys, numpy as np, json
-sys.path.insert(0, '../../src')  # XTALDIST/src; run from benchmarks/linearity
+sys.path.insert(0, '../../src')  # xtaldist-dev/src; run from benchmarks/linearity
 sys.path.insert(0, '.')
 
 import pandas as pd

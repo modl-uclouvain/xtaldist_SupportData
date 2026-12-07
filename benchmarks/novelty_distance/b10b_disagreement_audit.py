@@ -4,7 +4,7 @@ import json, pickle, sys
 from pathlib import Path
 import numpy as np
 
-ND = Path("/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance")
+ND = Path("/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance")
 D = ND / "data"; C = D / "n9_cache"; G = D / "gen_sets" / "mp20"
 K = 50
 BLOCKS = {"log_s": slice(0, 1), "crys_shape": slice(1, K + 1), "log_alat": slice(K + 1, K + 2),

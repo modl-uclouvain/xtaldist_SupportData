@@ -32,7 +32,7 @@ from scipy.stats import pearsonr
 
 _HERE = Path(__file__).parent
 sys.path.insert(0, str(_HERE))
-sys.path.insert(0, str(_HERE.parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(_HERE.parent / "xtaldist-dev" / "src"))
 
 from utils.embedding_utils import load_embeddings_h5, FEAT_COLS
 from utils.plotting_utils import (

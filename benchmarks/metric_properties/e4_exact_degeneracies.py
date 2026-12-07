@@ -72,7 +72,7 @@ statement about the descriptor, not about materials.
 Outputs: figures/e4_exact_degeneracies.json
 
 Run:
-  cd XTALDIST/benchmarks/metric_properties
+  cd xtaldist-dev/benchmarks/metric_properties
   PYTHONPATH=../../src python3 e4_exact_degeneracies.py
 """
 from __future__ import annotations

@@ -29,7 +29,7 @@ import pandas as pd
 # ── local imports ────────────────────────────────────────────────────────────
 _HERE = Path(__file__).parent
 sys.path.insert(0, str(_HERE))
-sys.path.insert(0, str(_HERE.parent / "XTALDIST" / "src"))
+sys.path.insert(0, str(_HERE.parent / "xtaldist-dev" / "src"))
 
 from utils.embedding_utils import (
     MODELS, FEAT_COLS,
@@ -259,7 +259,7 @@ def test_T1_3_perovskite(embeddings: dict, output_dir: Path):
         return
 
     # Perovskite structures from Materials Project (use data dir if available)
-    data_dir = Path(__file__).parent.parent / "XTALDIST" / "data"
+    data_dir = Path(__file__).parent.parent / "xtaldist-dev" / "data"
     cif_dir = data_dir / "perovskites"
     if not cif_dir.exists():
         logger.warning("[T1.3] Perovskite CIF directory not found at %s, skipping.", cif_dir)

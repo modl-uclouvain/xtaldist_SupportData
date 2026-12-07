@@ -10,7 +10,7 @@
 # T2: ElMD kNN regression on the main table's 29 properties -> results_table29/.
 set -euo pipefail
 source /path/to/xtaldist_workspace/xtaldist_env/bin/activate
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/jarvis/elmd_baseline
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/jarvis/elmd_baseline
 mkdir -p results_table29
 python -u property_regression.py \
   --property_list ../../../collaborator/jarvis_evaluation/results/best_lambda_per_property.csv \

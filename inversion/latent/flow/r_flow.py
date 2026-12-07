@@ -1,4 +1,4 @@
-"""Generative model over R_ext vectors (2026-11-26; option b of XTALDIST/reports/LATENT_GENERATIVE_OPTIONS_20261126.md).
+"""Generative model over R_ext vectors (2026-11-26; option b of xtaldist-dev/reports/LATENT_GENERATIVE_OPTIONS_20261126.md).
 
 Model: conditional flow matching (rectified flow) on standardised R_ext (k = 50, 187 dimensions; training mean and
 standard deviation), conditioned on the atom count N (1..20). Velocity network: residual MLP (width 1024, 6

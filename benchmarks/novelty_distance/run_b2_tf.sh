@@ -13,7 +13,7 @@ set -euo pipefail
 export OMP_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 source /path/to/xtaldist_workspace/xtaldist_env/bin/activate
 
 python b2_cftd_r_tf.py --n-train 10000 --n-calib 5000 --n-jobs 16

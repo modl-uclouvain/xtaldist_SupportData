@@ -8,7 +8,7 @@ from pymatgen.core import Structure
 from pymatgen.symmetry.groups import SpaceGroup
 import sys
 
-sys.path.insert(0, "/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src")
+sys.path.insert(0, "/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src")
 from xtaldist.augmented import build_augmented
 from xtaldist.amd import compute_amd
 import umap
@@ -17,8 +17,8 @@ import plotly.express as px
 # ============================================================
 # SETTINGS
 # ============================================================
-JSON_PATH = Path("/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/anfal_scripts/mp_20.json")
-OUTPUT_DIR = Path("/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/anfal_scripts/test_umap_results")
+JSON_PATH = Path("/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/anfal_scripts/mp_20.json")
+OUTPUT_DIR = Path("/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/anfal_scripts/test_umap_results")
 N_STRUCTURES = None  # None = process all
 K = 100  # Same as anfal's script
 W_CHEM = 0.0  # pure geometric

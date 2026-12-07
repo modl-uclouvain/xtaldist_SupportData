@@ -36,7 +36,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 INV = HERE.parents[1]
 sys.path[:0] = [str(INV), str(INV / "common"), str(INV / "wyckoff"),
-                str(INV.parent / "XTALDIST" / "inversion" / "diagnostics" / "failure_modes")]
+                str(INV.parent / "xtaldist-dev" / "inversion" / "diagnostics" / "failure_modes")]
 STAGES = INV / "pipeline_results_paper_k50" / "recon_strat_n50_recovered"
 S2RUN = INV / "pipeline_results_paper_k50_s2fulltest" / "recon_strat_n50_recovered"
 CACHE = INV / "common" / "cache" / "test_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5"

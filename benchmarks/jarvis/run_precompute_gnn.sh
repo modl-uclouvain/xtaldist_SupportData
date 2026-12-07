@@ -8,7 +8,7 @@
 #SBATCH --gres=gpu:1
 #SBATCH --time=2:00:00
 #SBATCH --account=YOUR_SLURM_ACCOUNT
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/jarvis/logs/precompute_gnn_%j.out
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/jarvis/logs/precompute_gnn_%j.out
 
 # ── Precompute GNN Embeddings for JARVIS Evaluation ───────────────────────
 # Runs live MatterVial inference on JARVIS structures and saves node matrices

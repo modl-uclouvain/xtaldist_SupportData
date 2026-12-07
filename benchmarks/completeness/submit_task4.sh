@@ -21,7 +21,7 @@ echo "CPUs: $SLURM_CPUS_PER_TASK"
 cd /path/to/xtaldist_workspace/xtaldist_development
 # Code runs from the repository; run data stay in xtaldist_experiments ($XTALDIST_EXPERIMENTS).
 XE="${XTALDIST_EXPERIMENTS:-$PWD/xtaldist_experiments}"
-export PYTHONPATH="XTALDIST/src:XTALDIST/benchmarks:${PYTHONPATH:-}"
+export PYTHONPATH="xtaldist-dev/src:xtaldist-dev/benchmarks:${PYTHONPATH:-}"
 export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
 export NUMEXPR_NUM_THREADS=$SLURM_CPUS_PER_TASK
 export MKL_NUM_THREADS=$SLURM_CPUS_PER_TASK
@@ -38,7 +38,7 @@ if [ ! -f "$REAL_PATH" ]; then
     exit 1
 fi
 
-python XTALDIST/benchmarks/completeness/task4_vacancy_retrieval/run_task4.py \
+python xtaldist-dev/benchmarks/completeness/task4_vacancy_retrieval/run_task4.py \
     --n-queries 20000 \
     --n-ref 100000 \
     --max-vacant 3 \
@@ -50,6 +50,6 @@ python XTALDIST/benchmarks/completeness/task4_vacancy_retrieval/run_task4.py \
 
 echo ""
 echo "--- Generating plots ---"
-python XTALDIST/benchmarks/completeness/plot_results.py
+python xtaldist-dev/benchmarks/completeness/plot_results.py
 
 echo "End: $(date)"

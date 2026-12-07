@@ -138,7 +138,7 @@ def main():
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--cif1", required=True, help="first CIF file")
     p.add_argument("--cif2", default=None, help="second CIF file (optional)")
-    p.add_argument("--k", type=int, default=40, help="neighbours (paper default 40)")
+    p.add_argument("--k", type=int, default=50, help="neighbours, also the lattice-block size (paper: 50)")
     p.add_argument("--sigmas", type=float, nargs="*", default=None,
                    help="Gaussian widths; default = paper 5-sigma [0.25,0.5,1,2,4]")
     p.add_argument("--no-gaussian", action="store_true",

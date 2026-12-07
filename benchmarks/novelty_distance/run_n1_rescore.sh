@@ -6,7 +6,7 @@
 #SBATCH --mem=60G
 #SBATCH --job-name=n1_rescore
 
-cd /path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance
+cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance
 
 echo "=== N1 a0 ==="
 /path/to/xtaldist_workspace/xtaldist_env/bin/python b1_gensets_nov.py --scale a0 --n-jobs 16 2>&1

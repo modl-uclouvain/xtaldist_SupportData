@@ -4,7 +4,7 @@ doi:10.24435/materialscloud:jg-04 (record ra9n1-kvh20, CC BY 4.0).
 Downloads (curl -L) element_spaces.zip, README.md and LICENSE.txt into a new empty directory, verifies the
 md5 of each file against the values listed by the record, extracts the zip with member-path
 checks (no absolute paths, no '..'), and copies the 86-element CSVs of the two routes used here
-(structural_network, N = 10^5, and composition) into XTALDIST/data/gm_element_spaces/. Nothing
+(structural_network, N = 10^5, and composition) into xtaldist-dev/data/gm_element_spaces/. Nothing
 from the archive is executed. A manifest.json records the provenance, the sha256 of every
 installed file, the row labels, the column names, the measured orthonormality deviation and
 the well_determined flags.
@@ -33,7 +33,8 @@ MD5 = {"element_spaces.zip": "cc14269b1baa1ec01134fa4ac383d420",
        "README.md": "3474c555a7bff19fb3db7a3d668bdc1e",
        "LICENSE.txt": "3c671401438f3a8b2d1783d42ba1fbcc"}
 ROUTES = {"structural_network": "net", "composition": "comp"}
-DEST = Path(__file__).resolve().parents[2] / "data" / "gm_element_spaces"
+from xtaldist.embeddings import DATA_DIR  # noqa: E402  (package element tables)
+DEST = DATA_DIR / "gm_element_spaces"
 EXPECTED_MISSING = {"He", "Ne", "Ar", "Po", "At", "Rn", "Fr", "Ra"}  # of Z = 1-94
 
 

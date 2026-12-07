@@ -13,7 +13,7 @@ Files and their source in the bundle.
 | `src/gm_xtaldist/{__init__,amd,augmented,core,embeddings,io,lattice,projection,representation}.py` | `Code/src/xtaldist/` |
 | `src/gm_xtaldist/jax/{__init__,bridge,descriptor,invert}.py` | `Code/src/xtaldist/jax/` |
 | `ablation_analysis.py`, `heldout_analysis.py`, `heldout_cells.csv`, `heldout_ablation.jsonl` | `Experiments/jax/` |
-| `data/mod_petti.json`, `data/substitution.dat`, `data/substitution.dat.element_count` | `XTALDIST/data/` (the bundle's `Code/data/*` are dangling symlinks; `mod_petti.json` is byte-identical to the bundle's original) |
+| `data/mod_petti.json`, `data/substitution.dat`, `data/substitution.dat.element_count` | `xtaldist-dev/data/` (the bundle's `Code/data/*` are dangling symlinks; `mod_petti.json` is byte-identical to the bundle's original) |
 
 Change. The file contents are verbatim. The only change is the package directory name
 (`xtaldist` to `gm_xtaldist`), so that it does not shadow the `xtaldist` package of this

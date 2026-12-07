@@ -102,8 +102,8 @@ def main():
 
     n_cols = len(pivot_sel.columns)
     n_rows = len(pivot_sel)
-    fig, ax = plt.subplots(figsize=(max(18, 0.85 * n_cols), max(12, 0.55 * n_rows)))
-    sns.set_theme(font_scale=1.5)
+    fig, ax = plt.subplots(figsize=(max(9.5, 0.45 * n_cols), max(7.5, 0.34 * n_rows)))
+    sns.set_theme(font_scale=1.0)
     sns.heatmap(
         ranked,
         cmap="viridis_r",
@@ -114,9 +114,9 @@ def main():
     )
     ax.set_xlabel("")
     ax.set_ylabel("")
-    plt.xticks(rotation=45, ha="right", fontsize=14)
-    plt.yticks(fontsize=14)
-    fig.axes[-1].set_ylabel(fig.axes[-1].get_ylabel(), fontsize=14)
+    plt.xticks(rotation=45, ha="right", fontsize=10.5)
+    plt.yticks(fontsize=10.5)
+    fig.axes[-1].set_ylabel(fig.axes[-1].get_ylabel(), fontsize=10.5)
     plt.tight_layout()
     args.output.parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(args.output, dpi=200)

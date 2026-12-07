@@ -37,7 +37,7 @@ INV = HERE.parent
 ROOT = INV.parent
 L2 = INV / "latent" / "l2"
 CACHE = INV / "common" / "cache" / "test_full_mattervial_pca_d40_k50_klat50_compmattervial_nmf_cache.h5"
-sys.path[:0] = [str(ROOT / "XTALDIST" / "inversion" / "diagnostics" / "rext_select"), str(INV / "common"),
+sys.path[:0] = [str(ROOT / "xtaldist-dev" / "inversion" / "diagnostics" / "rext_select"), str(INV / "common"),
                 str(INV / "latent")]
 
 K, KLAT = 50, 50

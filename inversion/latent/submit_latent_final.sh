@@ -22,7 +22,7 @@ G="--gpus=1 -c 8 --mem=60G"; C="-c 4 --mem=16G"
 if [ -n "$T" ]; then GP="-p debug-gpu -t 00:30:00"; CP="-p debug"; LT=00:30:00; RT=00:45:00; AP="-p debug-gpu -t 00:30:00"
 else GP="-p debug-gpu -t 01:00:00"; CP="-p shared"; LT=00:30:00; AP="-p debug-gpu -t 01:00:00"; fi  # short GPU steps: debug-gpu
 ANA="source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env; cd $PWD; \
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src JAX_PLATFORMS=cpu; "
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src JAX_PLATFORMS=cpu; "
 case $S in
 l1|l2)
   R=latent/run_$S.sh; export OUTROOT=latent/results_${S}_final${RETR0:+_search}$T

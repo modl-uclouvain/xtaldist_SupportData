@@ -7,11 +7,11 @@
 #SBATCH --mem=240G
 #SBATCH --time=06:00:00
 #SBATCH --job-name=e5_pett
-#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/e5_%j.out
-#SBATCH --error=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance/logs/e5_%j.err
+#SBATCH --output=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/e5_%j.out
+#SBATCH --error=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance/logs/e5_%j.err
 
 set -euo pipefail
-ND="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/benchmarks/novelty_distance"
+ND="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/benchmarks/novelty_distance"
 source /path/to/xtaldist_workspace/xtaldist_env/bin/activate
 cd "$ND"
 

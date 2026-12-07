@@ -16,7 +16,7 @@ export MKL_NUM_THREADS=1
 # orb_env: has torch + wyckoff + xtaldist (via PYTHONPATH)
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh
 conda activate orb_env
-export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST/src${PYTHONPATH:+:$PYTHONPATH}
+export PYTHONPATH=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev/src${PYTHONPATH:+:$PYTHONPATH}
 
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
 
