@@ -27,7 +27,7 @@
 # Runs the run copy (xtaldist_inv/latent) and stops if it differs from the repository copy.
 set -euo pipefail
 DEV=/path/to/xtaldist_workspace/xtaldist_development
-REPO=$DEV/XTALDIST
+REPO=$DEV/xtaldist-dev
 RUN=$DEV/xtaldist_inv
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env
 cd $RUN

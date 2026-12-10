@@ -37,6 +37,7 @@ from d3_basin import extract_fp  # noqa: E402
 
 CACHE = T3 / "data" / "t3_cache.h5"
 STATE = T3 / "state"
+CACHE_OVERRIDE = STATE_ROOT = None
 ROWS = T3 / "data" / "t3_rows.csv"
 GT = T3 / "data" / "t3_gt.parquet"
 TRANSPORT = HERE / "transport_true.pkl"
@@ -97,7 +98,7 @@ def run_row(row, gen, gt_dict, tr):
     sm = StructureMatcher(primitive_cell=True, scale=False, attempt_supercell=True)
     sm_fw = StructureMatcher(primitive_cell=True, scale=False, attempt_supercell=True,
                              comparator=FrameworkComparator())
-    with h5py.File(CACHE, "r") as f:
+    with h5py.File(CACHE_OVERRIDE or CACHE, "r") as f:
         r_vec = f["r_vector"][row].astype(np.float64)
         true_sg, true_n = int(f["sg"][row]), int(f["count"][row])
         true_w = np.rint(f["wyckoff_hist"][row]).astype(np.int32)
@@ -115,7 +116,11 @@ def run_row(row, gen, gt_dict, tr):
     if tr is None:  # no recovered cell: no transport input, the decoder does not run this row
         out["lattice_source"] = "none"
         return out
-    st_fp = STATE / f"{gen}_N{true_n:02d}" / "state" / f"{row}.pkl"
+    if STATE_ROOT:  # 2026-12-09: lattice-recovery rerun layout <root>/<cell>/state/<row>.pkl
+        import glob
+        (st_fp,) = glob.glob(f"{STATE_ROOT}/*/state/{row}.pkl")
+    else:
+        st_fp = STATE / f"{gen}_N{true_n:02d}" / "state" / f"{row}.pkl"
     st = pickle.load(open(st_fp, "rb"))
     cands, _ = st["wyckoff"]
     out |= {"true_cand_in_pipeline": any(c["n"] == true_n and c["sg"] == true_sg
@@ -242,11 +247,15 @@ def main():
     ap.add_argument("--rows", type=int, nargs="+")
     ap.add_argument("--final-cell", action="store_true", help="cell rule of the final decoder (FINAL_CELL)")
     ap.add_argument("--out", default="t3o_fit.jsonl")
+    ap.add_argument("--transport", help="2026-12-09: transport pickle (default TRANSPORT)")
+    ap.add_argument("--cache", help="2026-12-09: cache with the lattice-recovery rerun cells (default CACHE)")
+    ap.add_argument("--state-root", help="2026-12-09: pipeline states of the rerun (<root>/<cell>/state/<row>.pkl)")
     args = ap.parse_args()
-    global FINAL_CELL
+    global FINAL_CELL, CACHE_OVERRIDE, STATE_ROOT
+    CACHE_OVERRIDE, STATE_ROOT = args.cache, args.state_root
     FINAL_CELL = args.final_cell
     rows = pd.read_csv(ROWS)
-    tr = pickle.load(open(TRANSPORT, "rb"))
+    tr = pickle.load(open(args.transport or TRANSPORT, "rb"))
     jobs = sorted(zip(rows["row"].astype(int), rows["gen"], rows["N"].astype(int)), key=lambda j: -j[2])
     if args.rows:
         jobs = [j for j in jobs if j[0] in args.rows]

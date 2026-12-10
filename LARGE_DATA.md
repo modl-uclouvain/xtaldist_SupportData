@@ -34,6 +34,13 @@ inputs. With it the final decoder runs and the evaluation can be repeated withou
 validation caches, the JARVIS MatterVial features and the linearity raw results are not in the first deposit; each is
 regenerated with the script named in its row.
 
+Lattice-recovery rerun (December 2026, `inversion/latfix_20261207/README.md`). The test cache in the deposit is
+`INV/latfix_20261207/test_cache_k50_latfix.h5`, written by `inversion/latfix_20261207/make_test_cache_latfix.py`: the
+cache below with `lattice_params` replaced on the 44 evaluation and held-out rows whose recovered cell changes with
+the revised `recover_lattice` (cell volume from R_ext), i.e. the cells behind the paper's evaluation and held-out
+numbers; every other dataset and row is identical. SHA-256
+`4b8fd9d789f9de1ac9107ba2e55081fddb492bf4308ead8707b2b8fac9676bc5` (1,073,958,746 B, checked 2026-12-10).
+
 Full list, about 16.3 GiB (10.0 GiB of it the k=50 R_ext caches). It holds what is needed to run the final decoder,
 the latent-space experiments and the property-locality and linearity summaries without retraining or refeaturising.
 
@@ -66,6 +73,7 @@ Optional additions (comparison claims only, or intermediates that save compute).
 | Wyckoff negative samples for ranker training | `S/manneback_xtaldist_inv/xtaldist_inv/cache/wyckoff_neg_{train,val,test}_full_mattervial_pca_d40_k200_klat200_compmattervial_cache_ma20_mc50000_to30.0_km256.pkl` (the k=50 names in `INV/cache/` are symlinks to these files) | 893 + 282 + 274 MiB | built on Manneback by the ranker training code (`inversion/wyckoff/`) | retraining the Wyckoff rankers only | written at deposit time |
 | Retrieval source labels | `INV/coord_diffusion/data/` | 1.6 GiB | `inversion/coord_diffusion/extract_dataset.py` (`submit_extract.sh`) | input of the retrieval index builder (regenerable) | written at deposit time |
 | L1 noisy caches | `INV/common/cache/l1/` | 4.1 GiB | `inversion/latent/l1_make_noisy_cache.py` (regenerable) | claims "Inversion / latent noise" (inputs) | written at deposit time |
+| Lattice-recovery rerun caches | `INV/latfix_20261207/cache_eval_latfix.h5`, `heldout/cache_latfix.h5`, `t3/cache_latfix.h5`, `l1/test_l1_sigma*_k50_cache.h5`, `flow/<set>/l3_cache_latfix.h5` | 1.0 + 1.0 GiB + 6.9 MiB, L1 and sampled-set caches | copies of the original caches with the cells of the changed rows replaced (`make_cache.py`, `prep_l1_rerun.py`, `prep_flow_rerun.py` in `inversion/latfix_20261207/`; regenerable) | inputs of the rerun decodes; claims repointed to `inversion/results/20261209c/`, `20261209b/`, the graded and oracle results of December 2026 | written at deposit time |
 | T3 generated-crystal cache and oracle fits | `INV/t3_generated/data/` (43 MiB, incl. `t3_cache.h5`), `INV/t3_generated/oracle/t3o_fit_final.jsonl` (28 MiB) | 71 MiB | `inversion/t3_generated/t3_build.py`, `oracle/` | claims "Inversion / generated crystals" (`t3_oracle_summary`) | written at deposit time |
 
 ## 2. Public inputs (download and cite)
@@ -117,6 +125,7 @@ These items exist on Lucia but are not needed to check or regenerate a paper num
 | Novelty benchmark caches | `xtaldist-dev/benchmarks/novelty_distance/data/` (git-ignored part, including `gen_sets` 845 MiB, `features/`, `n13_full/`) | 6.0 GiB | regenerable from the xtalmet sets and MP-20 with the `run_*.sh` scripts in that folder; the result JSONs are in git |
 | Polymorph metadata cache | `XE/elemental_embeddings_pipeline/elemental_embeddings/polymorph_metadata_cache.parquet` | 53 MiB | cache built from Alexandria by `b5_polymorph_stability.py` |
 | Completeness duplicates file | `XE/E5_completeness/task1_schiemann_recovery/results_kseed50/task1_results.csv.with_duplicates` | 1.4 GiB | intermediate |
+| Lattice-recovery rerun state and overlays | `INV/latfix_20261207/` (`flow/` 111 GiB, `l1/` 56 GiB, mostly decoder state; `merged_inv/`, `flow_inv/`: overlays of the run directory made of links and merged `records.jsonl` files, 0.3 GiB; superseded overlays `merged_inv_evalonly_20261208`, `merged_inv_noL1_20261209`) | about 170 GiB | rerun shortcut and assembly only; the summaries and results files that the claims read are in git |
 | SLURM logs | `INV/logs_*`, `INV/*.out`, `XE/*/logs*`, `DEV/logs_e5/` | about 1.5 GiB | job records only |
 
 ## Notes

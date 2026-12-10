@@ -7,6 +7,8 @@
 #   STAGE=nsg|rank  : GPU, one job looping over all (SIGMA, N) cells
 #   STAGE=lattice|recon : CPU array, task t -> SIGMA = SIGMAS[t / 11], N = 2 + t % 11  (t = 0..43)
 # Optional: SIGMAS="0.03" N_LIST="6" LIMIT=2 for tests. Resumable per row (state + records.jsonl).
+# CACHE_DIR, IDX_DIR (optional, 2026-12-08): folders of the noisy caches and of the row lists
+#   (defaults common/cache/l1 and eval_sets/l1; the lattice-recovery rerun uses latfix_20261207/l1).
 # DECODER_FLAGS (optional, 2026-11-26): extra decoder flags, e.g. "--lattice_fixes --cell_check_either" (final decoder).
 set -euo pipefail
 cd /path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv
@@ -22,18 +24,20 @@ if [ "${RETR:-1}" = 1 ]; then RETR_FLAG="--retrieval_index common/cache/retrieva
 cell () {  # $1 sigma, $2 N, $3 device
   local S=$1 N=$(printf %02d $2) DEV=$3
   local D=$OUTROOT/sigma$S/N$N
+  $PYTHON -c "import numpy,sys; sys.exit(0 if len(numpy.load('${IDX_DIR:-eval_sets/l1}/test_l1_N$N.npy')) else 1)" \
+    || { echo "no rows for sigma $S N $N"; return 0; }  # empty row list (lattice-recovery rerun)
   $PYTHON -u eval_pipeline_pruned.py \
     --nsg_checkpoint n_sg/checkpoints_n_sg_k50/best_model.pt \
     --wyckoff_checkpoint wyckoff/checkpoints_wyckoff_ranker_k50_kcurr/best_model.pt \
     --transport_checkpoint transport/checkpoints_transport_k50/best_model.pt \
-    --test_cache common/cache/l1/test_l1_sigma${S}_k50_cache.h5 \
+    --test_cache ${CACHE_DIR:-common/cache/l1}/test_l1_sigma${S}_k50_cache.h5 \
     --top_n 5 --top_sg 5 --device $DEV --lattice_threshold 0.05 --wyckoff_base 30 \
     --wyckoff_multiplier 10 --wyckoff_max 300 --wyckoff_temp 1.0 --top_k_reconstruct 25 \
     --n_show 0 --timeout_s 900 --composition_source recovered --stage $STAGE \
     --state_dir $D/state --lattice_source recovered --wide_search \
     --exact_stop 1e-3 --extend_k 5 --no_refit --extend_exact_only --chem_scorer featuriser ${DECODER_FLAGS:-} \
     ${RETR_FLAG} \
-    --indices eval_sets/l1/test_l1_N$N.npy ${LIMIT:+--limit $LIMIT} --save_dir $D
+    --indices ${IDX_DIR:-eval_sets/l1}/test_l1_N$N.npy ${LIMIT:+--limit $LIMIT} --save_dir $D
 }
 if [ "$STAGE" = nsg ] || [ "$STAGE" = rank ]; then
   export LD_LIBRARY_PATH=$OV:${LD_LIBRARY_PATH:-}; export LD_PRELOAD=$OV/libcudnn.so.9

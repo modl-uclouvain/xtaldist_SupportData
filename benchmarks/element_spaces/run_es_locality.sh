@@ -8,7 +8,7 @@
 # composition only (author decision 2026-12-03). Bootstrap 200 resamples (as stated in the SI; script default 1000), m-out-of-n 0.3, k = 5 and 10.
 # Usage: sbatch [resources] --export=ALL,MODE=smoke|full benchmarks/element_spaces/run_es_locality.sh
 set -euo pipefail
-REPO=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST
+REPO=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev
 CJ=$REPO/collaborator/jarvis_evaluation
 DATA=/path/to/xtaldist_workspace/xtaldist_development/xtaldist_experiments/jarvis_evaluation/data
 source "$(conda info --base)/etc/profile.d/conda.sh"  # as run_jarvis_eval_10k.sh (ML39 needs its own libstdc++)

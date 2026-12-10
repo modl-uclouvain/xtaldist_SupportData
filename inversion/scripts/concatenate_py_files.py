@@ -10,7 +10,7 @@ from pathlib import Path
 # Directories to scan
 dirs_to_scan = [
     "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv",
-    "/path/to/xtaldist_workspace/xtaldist_development/XTALDIST"
+    "/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev"
 ]
 
 output_file = "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/concatenated_code.txt"

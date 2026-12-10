@@ -8,9 +8,9 @@
     and by the retrieval-baseline claims in reproducibility/claims.toml:
 
     search, k=50 (final decoder)
-        inversion/results/20261127/summary_final_search_nodup.json  by_n[N].success
+        inversion/results/20261208/summary_final_search_nodup.json  by_n[N].success
     search + retrieval, k=50 (final decoder)
-        inversion/results/20261127/summary_final_retr_nodup.json    by_n[N].success
+        inversion/results/20261208/summary_final_retr_nodup.json    by_n[N].success
     recovered-cell stage, k=200 / k=50 (before the final search changes)
         inversion/results/20261121/summary_v20261117_reclat_wide_recovered.json
         inversion/results/20261121/summary_k50_recovered.json        by_n[N].success
@@ -50,6 +50,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -104,10 +105,10 @@ def series() -> list[tuple[str, list[float], dict]]:
     base = _load("20261127/retrieval_baseline_k50.json")["sets"]["strat"]["by_n"]
     return [
         ("search + retrieval, $k$ = 50",
-         by_n(_load("20261127/summary_final_retr_nodup.json")),
+         by_n(_load("20261208/summary_final_retr_nodup.json")),
          dict(color=ORANGE, marker="s", ls="-", lw=1.5)),
         ("search, $k$ = 50",
-         by_n(_load("20261127/summary_final_search_nodup.json")),
+         by_n(_load("20261208/summary_final_search_nodup.json")),
          dict(color=BLUE, marker="o", ls="-", lw=1.5)),
         ("search, recovered-cell stage, $k$ = 50",
          by_n(_load("20261121/summary_k50_recovered.json")),
@@ -275,9 +276,10 @@ COUNT_KEYS = ["samples", "decoded", "novel_unique_valid",
 
 
 def generation_counts() -> dict:
-    lat = _load("20261127/latent_sampling_summary_660.json")
-    lat1 = _load("20261127/latent_sampling_summary_660_s1.json")
-    uma = _load("20261128/uma_lemat_summary.json")["sets"]
+    # 2026-12-10: FIG_LAT, FIG_LAT_S1, FIG_UMA override the inputs (paths relative to inversion/results)
+    lat = _load(os.environ.get("FIG_LAT", "20261127/latent_sampling_summary_660.json"))
+    lat1 = _load(os.environ.get("FIG_LAT_S1", "20261127/latent_sampling_summary_660_s1.json"))
+    uma = _load(os.environ.get("FIG_UMA", "20261128/uma_lemat_summary.json"))["sets"]
     pool = "flow_t0.4+flow_t0.4_s1"
     for k in COUNT_KEYS:  # pooled flow = sum of the two samples
         if lat[pool]["search"][k] != lat["flow_t0.4"]["search"][k] + lat1["flow_t0.4_s1"]["search"][k]:
@@ -318,10 +320,6 @@ def draw_generation(ax):
     ax.legend(frameon=False, loc="upper right", handlelength=1.2,
               title="coordinate search, no retrieval\n(hatched: UMA hull, with retrieval)",
               title_fontsize=6.2, fontsize=6.4)
-    med = ", ".join(f"{lab.split()[0]} {dnn[key]['d_nn_ratio_median']:.2f}"
-                    for key, lab, _ in SAMPLERS)
-    ax.text(0.99, 0.50, "median distance to nearest training\nvector / test median\n" + med,
-            transform=ax.transAxes, ha="right", va="top", fontsize=5.8, color=MUTED)
     return cnt
 
 

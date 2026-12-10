@@ -12,6 +12,7 @@ Sets: our Alex-MP-20 flow (flow_t0.4 + _s1, search) and our MP-20 flow at T = 0.
 Usage (from xtaldist-dev/inversion): python scripts/generator_reward_signals_20261205.py
 """
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -19,8 +20,9 @@ import pandas as pd
 from sklearn.metrics import roc_auc_score
 
 HERE = Path(__file__).resolve().parent
-RAW = HERE.parent / "results" / "raw" / "latent" / "l3"
-OUT = HERE.parent / "results" / "20261201" / "generator_reward_signals.json"
+# 2026-12-10: RS_L3 (l3 directory, e.g. <run dir>/latent/l3) and RS_OUT override the defaults (lattice-recovery rerun)
+RAW = Path(os.environ["RS_L3"]) if os.environ.get("RS_L3") else HERE.parent / "results" / "raw" / "latent" / "l3"
+OUT = Path(os.environ["RS_OUT"]) if os.environ.get("RS_OUT") else HERE.parent / "results" / "20261201" / "generator_reward_signals.json"
 rng = np.random.default_rng(0)
 
 

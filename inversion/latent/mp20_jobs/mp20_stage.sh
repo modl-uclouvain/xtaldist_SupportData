@@ -14,7 +14,7 @@
 # Runs the run copies (xtaldist_inv) and stops if any differs from the repository copy. Everything resumable.
 set -euo pipefail
 DEV=/path/to/xtaldist_workspace/xtaldist_development
-REPO=$DEV/XTALDIST
+REPO=$DEV/xtaldist-dev
 RUN=$DEV/xtaldist_inv
 source /path/to/user_home/miniconda3/etc/profile.d/conda.sh; conda activate orb_env
 cd $RUN

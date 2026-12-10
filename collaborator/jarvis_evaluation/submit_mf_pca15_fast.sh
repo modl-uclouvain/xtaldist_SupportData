@@ -22,7 +22,7 @@ set -euo pipefail
 # Code and small results live in the repository. The JARVIS CSVs, GNN embeddings
 # and logs stay in the xtaldist_experiments run directory ($XTALDIST_EXPERIMENTS);
 # $XTALDIST_JARVIS_DATA overrides the folder holding the two JARVIS CSVs.
-REPO_DIR="/path/to/xtaldist_workspace/xtaldist_development/XTALDIST"
+REPO_DIR="/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev"
 BASE_DIR="${XTALDIST_EXPERIMENTS:-$REPO_DIR/../xtaldist_experiments}"
 SCRIPT_DIR="$REPO_DIR/collaborator/jarvis_evaluation"
 JARVIS_DATA="${XTALDIST_JARVIS_DATA:-$BASE_DIR/jarvis_evaluation/data}"

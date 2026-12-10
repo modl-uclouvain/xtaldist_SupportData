@@ -1,5 +1,5 @@
 # Sourced by the run_es_*.sh job scripts (element spaces, DESIGN_element_spaces.md section 7).
-REPO=/path/to/xtaldist_workspace/xtaldist_development/XTALDIST
+REPO=/path/to/xtaldist_workspace/xtaldist_development/xtaldist-dev
 ES=$REPO/benchmarks/element_spaces
 RESULTS=$ES/results
 export ALEX_MP20_DIR=/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/data/alex_mp_20

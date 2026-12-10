@@ -1,0 +1,15 @@
+{
+ "xtalmet": {
+  "mattergen": 10000,
+  "diffcsp": 10000,
+  "diffcsppp": 10000,
+  "cdvae": 10000,
+  "adit": 10000,
+  "chemeleon": 10000
+ },
+ "mp20": {
+  "train": 27136,
+  "val": 9047,
+  "test": 9046
+ }
+}

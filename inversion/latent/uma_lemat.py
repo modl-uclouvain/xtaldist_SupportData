@@ -212,6 +212,12 @@ def relax(args):
     (OUT / "relax").mkdir(exist_ok=True)
     fp = OUT / "relax" / f"chunk_{args.chunk:03d}_of_{args.n_chunks:03d}.pkl"
     done = pickle.load(open(fp, "rb")) if fp.exists() else {}
+    if args.n_sub > 1:  # several processes per GPU: every n_sub-th job of the chunk, own file (hull merges chunk_*.pkl)
+        mine = mine[args.sub::args.n_sub]
+        done = {k: v for k, v in done.items() if k in {(j[0], j[1]) for j in mine}}
+        fp = OUT / "relax" / f"chunk_{args.chunk:03d}_of_{args.n_chunks:03d}.sub{args.sub:02d}of{args.n_sub:02d}.pkl"
+        if fp.exists():
+            done.update(pickle.load(open(fp, "rb")))
     calc = FAIRChemCalculator(predict_unit=load_predict_unit(str(UMA_CKPT), device="cuda" if torch.cuda.is_available()
                                                              else "cpu"), task_name="omat")
     t0 = time.time()
@@ -311,6 +317,8 @@ def main():
     p.add_argument("--chunk", type=int, required=True)
     p.add_argument("--n-chunks", type=int, required=True)
     p.add_argument("--limit", type=int, default=0, help="first N jobs of the chunk (tests)")
+    p.add_argument("--sub", type=int, default=0)
+    p.add_argument("--n-sub", type=int, default=1, help="split the chunk over n_sub processes (relax --sub i)")
     sp.add_parser("hull")
     args = ap.parse_args()
     {"collect": collect, "novelty": novelty, "control": control, "refs": refs, "relax": relax, "hull": hull}[args.cmd](args)

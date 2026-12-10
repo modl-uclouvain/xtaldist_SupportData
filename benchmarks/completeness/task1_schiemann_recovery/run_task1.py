@@ -50,11 +50,11 @@ from common.data_loading import (  # noqa: E402
 logger = logging.getLogger("task1")
 
 
-def _pool_worker(task_q, res_q, k, n_shell, n_random, k_seed):
+def _pool_worker(task_q, res_q, k, n_shell, n_random, k_seed, use_volume=False):
     """Worker: one structure at a time; reports start and result so the parent can kill a stuck one."""
     for row in iter(task_q.get, None):
         res_q.put(("start", os.getpid(), {c: row[c] for c in ("material_id", "crystal_system", "sg_number")}))
-        res_q.put(("done", os.getpid(), process_one(row, k, n_shell, n_random, k_seed=k_seed)))
+        res_q.put(("done", os.getpid(), process_one(row, k, n_shell, n_random, k_seed=k_seed, use_volume=use_volume)))
 
 
 def _timeout_row(meta: dict, wall: float) -> dict:
@@ -71,7 +71,7 @@ def _timeout_row(meta: dict, wall: float) -> dict:
 
 
 def process_one(row, k: int, n_shell: int, n_random: int,
-                per_struct_timeout: int = 15, k_seed: int = 400) -> dict:
+                per_struct_timeout: int = 15, k_seed: int = 400, use_volume: bool = False) -> dict:
     """Process a single structure: compute primitive AMD, recover lattice, compare.
 
     A per-structure time budget (default 15s) is passed to recover_lattice
@@ -106,17 +106,19 @@ def process_one(row, k: int, n_shell: int, n_random: int,
             raise
 
         retry_used = False
+        # 2026-12-09 (--volume): the primitive volume, stored in R as lc_lat**3, passed as the decoder does
+        vol = float(abs(np.linalg.det(true_prim))) if use_volume else None
         try:
             rec_cell, residual = recover_lattice(
                 amd_lat, n_shell=n_shell, n_random=n_random, seed=0,
-                time_budget=per_struct_timeout, k_loss=k,
+                time_budget=per_struct_timeout, k_loss=k, volume=vol,
             )
         except InsufficientSpectrumError:
             logger.info(f"RETRY {mid}: InsufficientSpectrumError, retrying with n_random=200, max_comb=1000, k_loss=100")
             rec_cell, residual = recover_lattice(
                 amd_lat, n_shell=n_shell, n_random=200, seed=0,
                 max_comb_seeds=1000, time_budget=per_struct_timeout * 2,
-                k_loss=min(100, k_seed),
+                k_loss=min(100, k_seed), volume=vol,
             )
             retry_used = True
         except Exception as e:
@@ -129,7 +131,7 @@ def process_one(row, k: int, n_shell: int, n_random: int,
             rec_cell2, residual2 = recover_lattice(
                 amd_lat, n_shell=n_shell, n_random=200, seed=0,
                 max_comb_seeds=1000, time_budget=per_struct_timeout * 2,
-                k_loss=min(100, k_seed),
+                k_loss=min(100, k_seed), volume=vol,
             )
             if residual2 < residual:
                 rec_cell, residual = rec_cell2, residual2
@@ -238,6 +240,8 @@ def main():
     parser.add_argument("--n-random", type=int, default=100, help="Random seeds for recover_lattice")
     parser.add_argument("--checkpoint-dir", type=str, default="results")
     parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--volume", action="store_true",
+                        help="pass the primitive volume (lc_lat**3 of R) to recover_lattice, as the decoder does")
     parser.add_argument("--n-jobs", type=int, default=1, help="Number of parallel workers")
     parser.add_argument("--wall-per-structure", type=float, default=300.0,
                         help="kill and record as timeout after this many seconds on one structure")
@@ -285,7 +289,7 @@ def main():
 
     def spawn():
         pr = ctx.Process(target=_pool_worker,
-                         args=(task_q, res_q, args.k, args.n_shell, args.n_random, args.k_seed))
+                         args=(task_q, res_q, args.k, args.n_shell, args.n_random, args.k_seed, args.volume))
         pr.start()
         return pr
 

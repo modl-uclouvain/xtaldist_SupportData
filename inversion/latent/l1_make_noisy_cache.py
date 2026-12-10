@@ -37,7 +37,8 @@ def recover(x):
     from xtaldist.lattice import InsufficientSpectrumError
     target = x[1 + 2 * K] * x[2 + 2 * K:2 + 2 * K + KLAT]
     try:
-        cell, res = recover_lattice_from_amd(np.asarray(target, float))
+        # 2026-12-08: the primitive volume is part of R (lc_lat = V^(1/3)), as in the cache builder
+        cell, res = recover_lattice_from_amd(np.asarray(target, float), volume=float(x[1 + 2 * K]) ** 3)
         return lattice_params_from_cell(cell).astype(np.float32), float(res)
     except InsufficientSpectrumError:
         return np.full(6, np.nan, np.float32), float("nan")

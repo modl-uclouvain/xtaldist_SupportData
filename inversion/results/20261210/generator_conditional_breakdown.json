@@ -1,0 +1,40 @@
+{
+ "flow_search": {
+  "subset": "decoded, valid and ordered samples",
+  "n": 720,
+  "hull_undefined": 0,
+  "novel_union": 521,
+  "unique": 704,
+  "stable": 494,
+  "novelty_union_frac": 0.7236111111111111,
+  "uniqueness_frac": 0.9777777777777777,
+  "stable_frac": 0.6861111111111111,
+  "hits_union": 297,
+  "rate_union": 0.4125
+ },
+ "flow_retr": {
+  "subset": "decoded, valid and ordered samples",
+  "n": 724,
+  "hull_undefined": 0,
+  "novel_union": 520,
+  "unique": 708,
+  "stable": 504,
+  "novelty_union_frac": 0.7182320441988951,
+  "uniqueness_frac": 0.9779005524861878,
+  "stable_frac": 0.6961325966850829,
+  "hits_union": 302,
+  "rate_union": 0.4171270718232044
+ },
+ "ext_mattergen_alex": {
+  "subset": "decoded, valid and ordered samples",
+  "n": 4113,
+  "hull_undefined": 38,
+  "novel_union": 2888,
+  "unique": 4108,
+  "stable": 3363,
+  "novelty_union_frac": 0.7021638706540239,
+  "uniqueness_frac": 0.9987843423292001,
+  "stable_frac": 0.8176513493800146,
+  "samples": 4113
+ }
+}

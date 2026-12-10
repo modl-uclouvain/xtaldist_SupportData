@@ -1,0 +1,129 @@
+{
+ "run": "/path/to/xtaldist_workspace/xtaldist_development/xtaldist_inv/latfix_20261207/merged_inv/final_cc/results_eval_retr",
+ "n": 950,
+ "overall": {
+  "success": 0.8126315789473684,
+  "timeout": 0.04631578947368421,
+  "no_lattice": 0.0
+ },
+ "by_n": {
+  "2": {
+   "count": 50,
+   "success": 0.98,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "3": {
+   "count": 50,
+   "success": 1.0,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "4": {
+   "count": 50,
+   "success": 0.98,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "5": {
+   "count": 50,
+   "success": 0.98,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "6": {
+   "count": 50,
+   "success": 0.92,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "7": {
+   "count": 50,
+   "success": 0.94,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "8": {
+   "count": 50,
+   "success": 0.86,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "9": {
+   "count": 50,
+   "success": 0.84,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "10": {
+   "count": 50,
+   "success": 0.78,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "11": {
+   "count": 50,
+   "success": 0.86,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  },
+  "12": {
+   "count": 50,
+   "success": 0.54,
+   "timeout": 0.18,
+   "no_lattice": 0.0
+  },
+  "13": {
+   "count": 50,
+   "success": 0.84,
+   "timeout": 0.06,
+   "no_lattice": 0.0
+  },
+  "14": {
+   "count": 50,
+   "success": 0.76,
+   "timeout": 0.04,
+   "no_lattice": 0.0
+  },
+  "15": {
+   "count": 50,
+   "success": 0.78,
+   "timeout": 0.18,
+   "no_lattice": 0.0
+  },
+  "16": {
+   "count": 50,
+   "success": 0.58,
+   "timeout": 0.16,
+   "no_lattice": 0.0
+  },
+  "17": {
+   "count": 50,
+   "success": 0.58,
+   "timeout": 0.1,
+   "no_lattice": 0.0
+  },
+  "18": {
+   "count": 50,
+   "success": 0.9,
+   "timeout": 0.04,
+   "no_lattice": 0.0
+  },
+  "19": {
+   "count": 50,
+   "success": 0.76,
+   "timeout": 0.12,
+   "no_lattice": 0.0
+  },
+  "20": {
+   "count": 50,
+   "success": 0.56,
+   "timeout": 0.0,
+   "no_lattice": 0.0
+  }
+ },
+ "overall_without_train_duplicates": {
+  "n": 916,
+  "success": 0.8133187772925764
+ }
+}

@@ -30,6 +30,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--out", default=str(HERE / "transport_true.pkl"))
+    ap.add_argument("--cache", help="2026-12-09: cache with the lattice-recovery rerun cells (default CACHE)")
     args = ap.parse_args()
     from eval_pipeline import load_transport_model, phase3_transport, ELEMENT_LIST
     from alexandria_dataset import load_element_embeddings
@@ -40,7 +41,7 @@ def main():
     crec = CompositionRecovery(comp_dict, ELEMENT_LIST[:89])
     ht = pd.read_csv(INV / "eval_sets" / "ht" / "ht_rows.csv")
     out = {}
-    with h5py.File(CACHE, "r") as f:
+    with h5py.File(args.cache or CACHE, "r") as f:
         for g, row, n in zip(ht["group"], ht["row"], ht["N"]):
             r_vec = f["r_vector"][row].astype(np.float32)
             lat = f["lattice_params"][row].astype(np.float32)

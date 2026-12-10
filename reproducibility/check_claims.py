@@ -8,11 +8,12 @@ External data (external = true) is resolved against $XTALDIST_EXTERNAL_ROOT,
 default: the parent directory of the repository.
 Exit code 1 if any data check fails or a data file is missing.
 
-    python reproducibility/check_claims.py --tex      # also check the printed values in the v6 text
+    python reproducibility/check_claims.py --tex      # also check the printed values in the v7 text
 
 With --tex, every claim with status "match" and a `v6` location of main or methods must have its
-printed value (or each part, split on "; ", " / ", ", ") in Paper/paper_v6.tex, and v6 = "si" in
-Paper/supplementary_v6.tex.  v6 = "cut" skips the text check (the data check still runs).
+printed value (or each part, split on "; ", " / ", ", ") in Paper/paper_v7.tex, and location "si" in
+Paper/supplementary_v7.tex.  The location is the claim's `v7` field when set (text moved in v7), else its `v6`
+field; "cut" (or any other value) skips the text check (the data check still runs).
 Missing values are reported as NOTINTEX and give exit code 1.  The substring test is a necessary
 condition only; short or repeated strings are listed for a manual check.
 """
@@ -54,8 +55,8 @@ def extract(c: dict):
     return eval(c["extract"], ctx)  # noqa: S307  (expressions are part of the repository)
 
 
-TEX = {"main": "Paper/paper_v6.tex", "methods": "Paper/paper_v6.tex",
-       "si": "Paper/supplementary_v6.tex"}
+TEX = {"main": "Paper/paper_v7.tex", "methods": "Paper/paper_v7.tex",
+       "si": "Paper/supplementary_v7.tex"}  # 2026-12-09: v7 is the reference version
 
 
 def norm(s: str) -> str:
@@ -76,15 +77,17 @@ def check_tex(claims: list[dict]) -> int:
         texts[f] = norm(raw)
     missing, weak = [], []
     for c in claims:
-        loc = c.get("v6")
+        loc = c.get("v7") or c.get("v6")  # v7 location when the text moved, else the v6 one
         if c["status"] != "match" or loc not in TEX:
             continue
         txt = texts[TEX[loc]]
         parts = c.get("printed_tex") or tex_parts(c)
+        if isinstance(parts, str):  # 2026-12-09: a single printed_tex string is one part, not a list of characters
+            parts = [parts]
         absent = [p for p in parts if norm(p) not in txt]
         if absent:
             missing.append(c["id"])
-            print(f"NOTINTEX  {c['id']:<32} v6={loc:<7} {absent}")
+            print(f"NOTINTEX  {c['id']:<32} loc={loc:<7} {absent}")
         elif any(len(norm(p)) < 4 or txt.count(norm(p)) > 1 for p in parts):
             weak.append(c["id"])
     print(f"\ntext check: {len(missing)} NOTINTEX, {len(weak)} short or repeated strings to check by hand")

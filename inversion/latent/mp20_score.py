@@ -291,7 +291,8 @@ def stage_summary(a):
     S = _summary_module()
     S.RNG = np.random.default_rng(20261201)  # separate stream; the existing keys are not recomputed
     rng = np.random.default_rng(20261202)
-    reg = json.loads((REPO / "inversion" / "results" / "20261127" / "latent_sampling_summary_660.json").read_text())
+    # 2026-12-10: GC_REGISTERED overrides the registered latent-sampling summary (lattice-recovery rerun)
+    reg = json.loads(Path(os.environ.get("GC_REGISTERED", REPO / "inversion" / "results" / "20261127" / "latent_sampling_summary_660.json")).read_text())
     old = json.loads(a.out.read_text()) if a.out.exists() else {}
     gen_dir = Path(a.gen_dir) if a.gen_dir else S.INV / "latent" / "l3" / "gen"
     l3_dir = Path(a.l3_dir) if a.l3_dir else S.INV / "latent" / "l3"

@@ -4,6 +4,7 @@ mp20_score._frame (our MP-20 rows, MP-20 decoder A, search) and g1_analysis.csv 
 all-sample S.U.N. rate equals the stored one in generator_comparison.json. Writes results/20261201/table5_criteria.json
 and prints a markdown table. Usage (from xtaldist-dev/inversion): python scripts/table5_criteria_20261205.py"""
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -16,7 +17,9 @@ import generator_comparison_summary_20261201 as G  # noqa: E402
 
 RAW = G.INV
 GEN, L3, MP = RAW / "latent" / "l3" / "gen", RAW / "latent" / "l3", RAW / "latent" / "l3" / "gen_mp20"
-res = json.load(open(HERE.parent / "results" / "20261201" / "generator_comparison.json"))
+# 2026-12-10: T5_DIR overrides the results folder read (generator_comparison.json) and written (lattice-recovery rerun)
+T5_DIR = Path(os.environ["T5_DIR"]) if os.environ.get("T5_DIR") else HERE.parent / "results" / "20261201"
+res = json.load(open(T5_DIR / "generator_comparison.json"))
 b = G.b
 
 
@@ -85,7 +88,7 @@ for name, g, own in (("MatterGen (MP-20)", "mattergen", "novel_mp20"), ("DiffCSP
     k = g if g in res else f"ext_{g}"
     assert abs(c["all"]["sun"] - 100 * res[k]["rate_union"]) < 1e-9, (name, c["all"]["sun"], res[k]["rate_union"])
     rows.append((name, c))
-out = HERE.parent / "results" / "20261201" / "table5_criteria.json"
+out = T5_DIR / "table5_criteria.json"
 out.write_text(json.dumps({n: c for n, c in rows}, indent=1))
 f = lambda x: f"{x:.1f}"
 print("| Model | n | Decoded | Valid+ordered (VO) | Unique | Novel (own) | Novel (union) | Stable | **S.U.N.** | "

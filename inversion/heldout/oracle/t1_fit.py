@@ -37,6 +37,7 @@ import d1_fit as d1  # noqa: E402  (sets the decoder import paths)
 from d3_basin import extract_fp  # noqa: E402
 
 STATE = INV / "heldout" / "state"
+CACHE_OVERRIDE = STATE_ROOT = None
 HT = INV / "eval_sets" / "ht" / "ht_rows.csv"
 TRANSPORT = HERE / "transport_true.pkl"
 
@@ -96,12 +97,17 @@ def run_row(row, group, gt_dict, tr):
     sm = StructureMatcher(primitive_cell=True, scale=False, attempt_supercell=True)
     sm_fw = StructureMatcher(primitive_cell=True, scale=False, attempt_supercell=True,
                              comparator=FrameworkComparator())
-    with h5py.File(d1.CACHE, "r") as f:
+    with h5py.File(CACHE_OVERRIDE or d1.CACHE, "r") as f:
         r_vec = f["r_vector"][row].astype(np.float64)
         true_sg, true_n = int(f["sg"][row]), int(f["count"][row])
         true_w = np.rint(f["wyckoff_hist"][row]).astype(np.int32)
         rec_prim = f["lattice_params"][row].astype(float)
-    st = pickle.load(open(STATE / f"{group}_N{true_n:02d}" / "state" / f"{row}.pkl", "rb"))
+    if STATE_ROOT:  # 2026-12-09: lattice-recovery rerun layout <root>/<cell>/state/<row>.pkl
+        import glob
+        (sp,) = glob.glob(f"{STATE_ROOT}/*/state/{row}.pkl")
+    else:
+        sp = STATE / f"{group}_N{true_n:02d}" / "state" / f"{row}.pkl"
+    st = pickle.load(open(sp, "rb"))
     cands, _ = st["wyckoff"]
     out = {"row": int(row), "n": true_n, "sg": true_sg, "group": group,
            "true_cand_in_pipeline": any(c["n"] == true_n and c["sg"] == true_sg
@@ -221,11 +227,15 @@ def main():
     ap.add_argument("--rows", type=int, nargs="+")
     ap.add_argument("--final-cell", action="store_true", help="cell rule of the final decoder (FINAL_CELL)")
     ap.add_argument("--out", default="t1_fit.jsonl")
+    ap.add_argument("--transport", help="2026-12-09: transport pickle (default TRANSPORT)")
+    ap.add_argument("--cache", help="2026-12-09: cache with the rerun cells (default d1.CACHE)")
+    ap.add_argument("--state-root", help="2026-12-09: pipeline states of the rerun (<root>/<cell>/state/<row>.pkl)")
     args = ap.parse_args()
-    global FINAL_CELL
+    global FINAL_CELL, CACHE_OVERRIDE, STATE_ROOT
+    CACHE_OVERRIDE, STATE_ROOT = args.cache, args.state_root
     FINAL_CELL = args.final_cell
     ht = pd.read_csv(HT)
-    tr = pickle.load(open(TRANSPORT, "rb"))
+    tr = pickle.load(open(args.transport or TRANSPORT, "rb"))
     jobs = sorted(zip(ht["row"].astype(int), ht["group"], ht["N"].astype(int)), key=lambda j: -j[2])
     if args.rows:
         jobs = [j for j in jobs if j[0] in args.rows]

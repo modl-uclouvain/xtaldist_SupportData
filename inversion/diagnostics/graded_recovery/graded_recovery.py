@@ -72,6 +72,8 @@ MACE_MODEL = str(Path.home() / ".cache" / "mace" / "macemp0b3mediummodel")
 
 def outdir(args):
     d = HERE / (("out_test" if args.limit else "out") + ("_final" if args.runs == "final" else ""))
+    if os.environ.get("GRADED_OUT"):  # 2026-12-07: separate output folder (lattice-fix rerun); default unchanged
+        d = Path(os.environ["GRADED_OUT"])
     d.mkdir(exist_ok=True)
     return d
 
