@@ -264,7 +264,7 @@ def draw_success(ax, v6=False):
 # --------------------------------------------------------------------------
 
 SAMPLERS = [("flow_t0.4+flow_t0.4_s1", "flow generator", BLUE),
-            ("local660", "local sampler", GREEN),
+            ("local660", "interpolation sampler", GREEN),
             ("gauss660", "Gaussian sampler", ORANGE)]
 OUTCOMES = [("decoded", "decoded"),
             ("novel_unique_valid", "new, unique,\nvalid"),
@@ -336,7 +336,7 @@ def draw_dnn(ax):
         draw_dnn_missing(ax)
         return
     sets = [("flow_t0.4+flow_t0.4_s1", "flow", BLUE),
-            ("local660", "local", GREEN),
+            ("local660", "interpolation", GREEN),
             ("gauss660", "Gaussian", ORANGE)]
     bins = np.logspace(-1.3, 1.6, 34)
     tr = np.array(dnn["sets"]["test"]["ratio"])
