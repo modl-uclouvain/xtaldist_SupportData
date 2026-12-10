@@ -5,7 +5,7 @@ Supporting data and reproducibility material for the AAMD crystal-distance paper
 This repository is the paper-facing companion to the code repository:
 
 ```text
-https://github.com/rogeriog/xtaldist
+https://github.com/modl-uclouvain/xtaldist
 ```
 
 It contains the machine-readable provenance registry, experiment scripts, small and intermediate result files needed by the registry, and environment specifications. Large caches, feature matrices, distance matrices, trained decoder weights, and bulky raw inputs are not committed here yet; their deposition strategy is still being finalised.
@@ -60,7 +60,7 @@ record.
 
 ## Relationship to the code repository
 
-The reusable package and reference decoder implementation live in `rogeriog/xtaldist`. This repository intentionally contains experiment scripts and outputs, not the package source. Install `xtaldist` first, then run the scripts here with the environment variables and input locations documented by the scripts.
+The reusable package and reference decoder implementation live in `modl-uclouvain/xtaldist`. This repository intentionally contains experiment scripts and outputs, not the package source. Install `xtaldist` first, then run the scripts here with the environment variables and input locations documented by the scripts.
 
 ## How this repository is produced
 

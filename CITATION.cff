@@ -3,7 +3,7 @@ message: "If you use these data or scripts, please cite the paper below."
 title: "xtaldist_SupportData: scripts, results and provenance registry of the xtaldist paper"
 type: dataset
 license: CC-BY-4.0
-repository-code: "https://github.com/rogeriog/xtaldist_SupportData"
+repository-code: "https://github.com/modl-uclouvain/xtaldist_SupportData"
 authors:
   - given-names: "Rogério"
     family-names: "Almeida Gouvêa"
