@@ -48,6 +48,16 @@ added at deposition), holds the decoder weights and metadata, the retrieval inde
 inputs; every other item is regenerated with the script named in its row. No file in this repository
 exceeds 30 MB.
 
+## Lattice-recovery rerun
+
+The decoder recovers each cell from the lattice block of `R_ext` with `xtaldist.lattice.recover_lattice`, which was
+revised in December 2026 (successive-minima seeds, exact enumeration of lattice vectors, the cell volume stored in
+`R_ext` passed to the fit). Every result that depends on recovered cells was brought up to date by rerunning the rows
+whose cell changes and merging them into the original runs; unchanged rows were checked with control reruns. The
+scripts and the order in which they run are described in `inversion/latfix_20261207/README.md`. The results files
+of the paper are the merged ones (for example `inversion/results/20261209c/`); earlier dated folders are kept for the
+record.
+
 ## Relationship to the code repository
 
 The reusable package and reference decoder implementation live in `rogeriog/xtaldist`. This repository intentionally contains experiment scripts and outputs, not the package source. Install `xtaldist` first, then run the scripts here with the environment variables and input locations documented by the scripts.
