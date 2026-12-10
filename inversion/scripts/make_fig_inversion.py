@@ -269,8 +269,8 @@ SAMPLERS = [("flow_t0.4+flow_t0.4_s1", "flow generator", BLUE),
 OUTCOMES = [("decoded", "decoded"),
             ("novel_unique_valid", "new, unique,\nvalid"),
             ("novel_unique_valid_ordered", "ordered"),
-            ("nuv_ordered_ehull_below_0.1", "$\\leq$ 0.1 eV/atom\nMACE hull"),
-            ("uma_below_0.1", "$\\leq$ 0.1 eV/atom\nUMA hull")]
+            ("nuv_ordered_ehull_below_0.1", "$\\leq$ 0.1 eV/atom\nMP hull"),
+            ("uma_below_0.1", "$\\leq$ 0.1 eV/atom\nLeMat-Bulk hull\n(UMA)")]
 COUNT_KEYS = ["samples", "decoded", "novel_unique_valid",
               "novel_unique_valid_ordered", "nuv_ordered_ehull_below_0.1"]
 
@@ -318,7 +318,7 @@ def draw_generation(ax):
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
     ax.legend(frameon=False, loc="upper right", handlelength=1.2,
-              title="coordinate search, no retrieval\n(hatched: UMA hull, with retrieval)",
+              title="coordinate search, no retrieval\n(hatched: LeMat-Bulk hull (UMA), with retrieval)",
               title_fontsize=6.2, fontsize=6.4)
     return cnt
 
