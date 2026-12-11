@@ -42,8 +42,8 @@ The manuscript text check (`--tex`) is intentionally not self-contained here bec
 
 `LARGE_DATA.md` lists every data item behind the paper's numbers that is not stored in git: our artefacts, the public
 inputs to download from their upstream sources, and the intermediates that are deliberately excluded, each with its
-size, producing script, dependent claims and checksum. The first Zenodo deposit, `xtaldist-decoder-k50` (DOI to be
-added at deposition), holds the decoder weights and metadata, the retrieval index, the k = 50 `R_ext` test cache, the
+size, producing script, dependent claims and checksum. The first Zenodo deposit, `xtaldist-decoder-k50` (DOI
+10.5281/zenodo.25093884), holds the decoder weights and metadata, the retrieval index, the k = 50 `R_ext` test cache, the
 950 evaluation rows, the flow generator, the R-canonical caches, the 10k JARVIS GNN embeddings and the completeness
 inputs; every other item is regenerated with the script named in its row. No file in this repository
 exceeds 30 MB.

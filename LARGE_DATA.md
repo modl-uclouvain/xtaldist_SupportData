@@ -3,7 +3,7 @@
 This file lists every data item that the paper's numbers, tables and figures depend on and that is not
 stored in git. It has three groups.
 
-1. Artefacts produced in this project, to be deposited on Zenodo with the paper.
+1. Artefacts produced in this project, deposited on Zenodo (https://doi.org/10.5281/zenodo.25093884).
 2. Public inputs, to be downloaded from their upstream source and cited (not redeposited).
 3. Items that are deliberately excluded (intermediates, superseded runs, decoder state).
 
