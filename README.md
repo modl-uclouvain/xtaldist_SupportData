@@ -74,12 +74,12 @@ that checkout) the `PYTHONPATH` lines can be dropped. Element tables are read th
 
 If you use these scripts or data, please cite the paper (citation metadata in `CITATION.cff`):
 
-> R. Almeida Gouvêa, A. Babu, A. Anjum and G.-M. Rignanese, An Interpretable and Invertible Structure–Chemistry Distance for Crystals, arXiv:2612.22052 (2026). https://arxiv.org/abs/2612.22052
+> R. A. Gouvêa, A. Babu, A. Anjum and G.-M. Rignanese, An Interpretable and Invertible Structure–Chemistry Distance for Crystals, arXiv:2612.22052 (2026). https://arxiv.org/abs/2612.22052
 
 ```bibtex
-@misc{almeidagouvea2026xtaldist,
+@misc{gouvea2026xtaldist,
   title         = {An Interpretable and Invertible Structure--Chemistry Distance for Crystals},
-  author        = {Almeida Gouv{\^e}a, Rog{\'e}rio and Babu, Anand and Anjum, Anfal and Rignanese, Gian-Marco},
+  author        = {Gouv{\^e}a, Rog{\'e}rio Almeida and Babu, Anand and Anjum, Anfal and Rignanese, Gian-Marco},
   year          = {2026},
   eprint        = {2612.22052},
   archivePrefix = {arXiv},
