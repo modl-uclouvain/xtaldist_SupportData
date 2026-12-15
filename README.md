@@ -70,6 +70,27 @@ include and exclude rules. Cluster paths and the SLURM account are replaced by p
 refer to the source directory of a checkout of the code repository; with `xtaldist` installed (`pip install .` in
 that checkout) the `PYTHONPATH` lines can be dropped. Element tables are read through `xtaldist.embeddings.DATA_DIR`.
 
+## Citation
+
+If you use these scripts or data, please cite the paper (citation metadata in `CITATION.cff`):
+
+> R. Almeida Gouvêa, A. Babu, A. Anjum and G.-M. Rignanese, An Interpretable and Invertible Structure–Chemistry Distance for Crystals, arXiv:2612.22052 (2026). https://arxiv.org/abs/2612.22052
+
+```bibtex
+@misc{almeidagouvea2026xtaldist,
+  title         = {An Interpretable and Invertible Structure--Chemistry Distance for Crystals},
+  author        = {Almeida Gouv{\^e}a, Rog{\'e}rio and Babu, Anand and Anjum, Anfal and Rignanese, Gian-Marco},
+  year          = {2026},
+  eprint        = {2612.22052},
+  archivePrefix = {arXiv},
+  primaryClass  = {cond-mat.mtrl-sci},
+  doi           = {10.48550/arXiv.2612.22052},
+  url           = {https://arxiv.org/abs/2612.22052}
+}
+```
+
+The decoder and generator weights are cited as the Zenodo deposit https://doi.org/10.5281/zenodo.25093884.
+
 ## License
 
 Scripts are released under the MIT License; data, results and documentation under CC BY 4.0. See `LICENSE`.
