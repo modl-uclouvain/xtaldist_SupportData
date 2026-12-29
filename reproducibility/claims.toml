@@ -592,10 +592,10 @@ extract = "[df.set_index('metric').mean_norm_mae[m] for m in ('xtaldist_hull_pca
 check = "approx"
 expected = [0.4562, 0.4548, 0.4651, 0.4649, 0.5272, 0.5404]
 tol = 0.0005
-script = ""
-run = "collaborator/jarvis_evaluation/run_e6_sweep_10k.py (sweep), summary file writer not found in the repository"
+script = "collaborator/jarvis_evaluation/make_normalized_mae_summary.py"
+run = "python collaborator/jarvis_evaluation/make_normalized_mae_summary.py; inputs results/summary_metrics_10k.csv (collaborator/jarvis_evaluation/run_e6_sweep_10k.py), data/locked_subset_jids.json and the JARVIS-DFT CSV (LARGE_DATA.md)"
 env = "ML39"
-notes = 'Late fusion 0.495 (and 0.494 in the text, l.787) is a 4-property mean; over 29 properties it is 0.527, above R_ext (0.507), PettiforSTR (0.477) and SOAP (0.499); also affects l.972, l.1620 (recommended-configuration table) and supplementary l.2189/2193/2210. Ordering MF < late < early still holds (best late fusion: Pettifor 0.522). No script in the repository writes normalized_mae_summary.csv.'
+notes = 'Late fusion 0.495 (and 0.494 in the text, l.787) is a 4-property mean; over 29 properties it is 0.527, above R_ext (0.507), PettiforSTR (0.477) and SOAP (0.499); also affects l.972, l.1620 (recommended-configuration table) and supplementary l.2189/2193/2210. Ordering MF < late < early still holds (best late fusion: Pettifor 0.522).'
 
 [[claim]]
 id = "jarvis_table_baselines"
@@ -612,8 +612,8 @@ extract = "[df.set_index('metric').mean_norm_mae[m] for m in ('gnn_chamfer', 'ma
 check = "approx"
 expected = [0.416, 0.433, 0.451, 0.451, 0.455, 0.463, 0.463, 0.499, 0.551, 0.572, 0.588, 0.618, 0.638]
 tol = 0.00051
-script = ""
-run = "collaborator/jarvis_evaluation/run_e6_sweep_10k.py"
+script = "collaborator/jarvis_evaluation/make_normalized_mae_summary.py"
+run = "python collaborator/jarvis_evaluation/make_normalized_mae_summary.py; inputs results/summary_metrics_10k.csv (collaborator/jarvis_evaluation/run_e6_sweep_10k.py), data/locked_subset_jids.json and the JARVIS-DFT CSV (LARGE_DATA.md)"
 env = "ML39"
 notes = "Composition-only Global is 0.4625 (printed 0.463)."
 
@@ -652,8 +652,8 @@ key = "count(metric startswith 'xtaldist')"
 extract = "int(df.metric.str.startswith('xtaldist').sum())"
 check = "eq"
 expected = 183
-script = ""
-run = "collaborator/jarvis_evaluation/run_e6_sweep_10k.py"
+script = "collaborator/jarvis_evaluation/make_normalized_mae_summary.py"
+run = "python collaborator/jarvis_evaluation/make_normalized_mae_summary.py; inputs results/summary_metrics_10k.csv (collaborator/jarvis_evaluation/run_e6_sweep_10k.py), data/locked_subset_jids.json and the JARVIS-DFT CSV (LARGE_DATA.md)"
 env = "ML39"
 notes = "Paper says 191 AAMD configurations and thirteen baselines; the summary has 183 xtaldist rows and 14 others (8 structural/learned + 6 composition-only), plus ElMD separately. Check whether 8 configurations are missing or the count is wrong."
 
@@ -692,8 +692,8 @@ extract = "(lambda s: [round(100 * (s[b] - s['xtaldist_global_pca15_matrix_finge
 check = "approx"
 expected = [20.5, 22.6, 28.8, 26.5]
 tol = 0.05
-script = ""
-run = "derived from normalized_mae_summary.csv"
+script = "collaborator/jarvis_evaluation/make_normalized_mae_summary.py"
+run = "python collaborator/jarvis_evaluation/make_normalized_mae_summary.py; inputs results/summary_metrics_10k.csv (collaborator/jarvis_evaluation/run_e6_sweep_10k.py), data/locked_subset_jids.json and the JARVIS-DFT CSV (LARGE_DATA.md)"
 env = ""
 notes = "Write 20-23% and 29%, 27% (or 26.5%)."
 
@@ -721,6 +721,7 @@ notes = "PCA-15 MF draws with PCA-15/NMF-15 comp-only on 18-20/29. Better than u
 
 [[claim]]
 id = "linearity_paths"
+printed_tex = ['1{,}000$ Alex-MP-20 parents', '6{,}000', '17{,}998', '13{,}525$ paths']
 section = "Property locality and linearity"
 v6 = "si"
 paper_line = 889
@@ -25386,3 +25387,43 @@ script = "inversion/latent/uma_lemat.py"
 run = "latfix_20261207/seed_uma.py; uma_lemat.py collect/novelty/refs (xtaldist_env), relax (uma_env, latfix_20261207/uma_relax_node.sh), hull on the flow overlay -> results/20261210_uma/summary.json"
 env = "uma_env"
 job = "prep 17332526, relax 17332527_0-3 + 17337791 + 17337792, hull 17332528"
+
+# ───────── 2026-12-11: GM review, Table 5 solid-solution interval ─────────
+
+[[claim]]
+id = "v7t5_ss_rate_lo"
+section = "Inversion / generation comparison (v7, 2026-12-11)"
+v6 = "none"
+v7 = "main"
+quantity = 'Table 5 solid-solution row: rate per sampled vector, 95% CI lower bound (%)'
+printed = "41.8"
+value = "41.8"
+status = "match"
+data = "inversion/results/20261210/generator_comparison.json"
+key = "100*d['flow_search']['solid_solution']['residual']['rate_union_ci'][0]"
+extract = "100*d['flow_search']['solid_solution']['residual']['rate_union_ci'][0]"
+check = "approx"
+expected = 41.81818181818181
+tol = 0.051
+script = "inversion/latfix_20261207/run_flow_summaries.sh"
+run = "MODE=new bash inversion/latfix_20261207/run_flow_summaries.sh"
+env = "orb_env"
+
+[[claim]]
+id = "v7t5_ss_rate_hi"
+section = "Inversion / generation comparison (v7, 2026-12-11)"
+v6 = "none"
+v7 = "main"
+quantity = 'Table 5 solid-solution row: rate per sampled vector, 95% CI upper bound (%)'
+printed = "47.2"
+value = "47.2"
+status = "match"
+data = "inversion/results/20261210/generator_comparison.json"
+key = "100*d['flow_search']['solid_solution']['residual']['rate_union_ci'][1]"
+extract = "100*d['flow_search']['solid_solution']['residual']['rate_union_ci'][1]"
+check = "approx"
+expected = 47.196969696969695
+tol = 0.051
+script = "inversion/latfix_20261207/run_flow_summaries.sh"
+run = "MODE=new bash inversion/latfix_20261207/run_flow_summaries.sh"
+env = "orb_env"
