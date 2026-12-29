@@ -1,0 +1,28 @@
+amd 1.6.1
+
+# 1. reference: xtaldist compute_amd (w_chem = 0) vs amd.AMD
+Nb3Ir.cif            n=  8 k= 20 max|diff|=8.88e-16 rel=2.87e-16
+Nb3Ir.cif            n=  8 k=100 max|diff|=1.78e-15 rel=3.00e-16
+mp-19845.cif         n=  5 k= 20 max|diff|=8.88e-16 rel=3.03e-16
+mp-19845.cif         n=  5 k=100 max|diff|=1.78e-15 rel=3.44e-16
+mp-20459.cif         n=  5 k= 20 max|diff|=8.88e-16 rel=2.32e-16
+mp-20459.cif         n=  5 k=100 max|diff|=1.78e-15 rel=3.53e-16
+mp-1068577.cif       n=  5 k= 20 max|diff|=8.88e-16 rel=2.86e-16
+mp-1068577.cif       n=  5 k=100 max|diff|=1.78e-15 rel=2.88e-16
+mp-20337.cif         n= 10 k= 20 max|diff|=1.78e-15 rel=4.20e-16
+mp-20337.cif         n= 10 k=100 max|diff|=2.66e-15 rel=4.20e-16
+mp-4651.cif          n= 20 k= 20 max|diff|=2.22e-15 rel=7.61e-16
+mp-4651.cif          n= 20 k=100 max|diff|=6.22e-15 rel=1.03e-15
+mp-5229.cif          n=  5 k= 20 max|diff|=4.44e-16 rel=1.54e-16
+mp-5229.cif          n=  5 k=100 max|diff|=1.78e-15 rel=2.90e-16
+random_0             n=  5 k= 20 max|diff|=1.33e-15 rel=3.39e-16
+random_0             n=  5 k=100 max|diff|=1.78e-15 rel=4.14e-16
+random_1             n=  5 k= 20 max|diff|=1.33e-15 rel=3.85e-16
+random_1             n=  5 k=100 max|diff|=2.66e-15 rel=4.73e-16
+random_2             n=  5 k= 20 max|diff|=1.78e-15 rel=3.84e-16
+random_2             n=  5 k=100 max|diff|=2.66e-15 rel=4.03e-16
+structures 10, cases 20, largest |diff| 6.22e-15
+
+# 2. skewed bases: AMD of a skewed basis vs the original basis (one point per cell)
+amd 1.6.1: wrong 107/120, largest relative error 1.82
+xtaldist: wrong 0/120
